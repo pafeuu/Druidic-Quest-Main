@@ -23,6 +23,7 @@ ItemEvents.rightClicked(event => {
 
 	StrippedWoodCutting("minecraft:pale_oak_planks","minecraft:stripped_pale_oak_log")
     StrippedWoodCutting("minecraft:oak_planks","minecraft:stripped_oak_log")
+	StrippedWoodCutting("minecraft:poplar_planks","minecraft:stripped_poplar_log")
 	StrippedWoodCutting("minecraft:spruce_planks","minecraft:stripped_spruce_log")
 	StrippedWoodCutting("minecraft:birch_planks","minecraft:stripped_birch_log")
 	StrippedWoodCutting("minecraft:jungle_planks","minecraft:stripped_jungle_log")
@@ -33,7 +34,6 @@ ItemEvents.rightClicked(event => {
 	StrippedWoodCutting("minecraft:mangrove_planks","minecraft:stripped_mangrove_log")
 	StrippedWoodCutting("minecraft:cherry_planks","minecraft:stripped_cherry_log")
 	StrippedWoodCutting("minecraft:bamboo_planks","minecraft:stripped_bamboo_block")
-	//StrippedWoodCutting("architects_palette:twisted_planks","architects_palette:stripped_twisted_log")
 	StrippedWoodCutting("ancient_aether:highsproot_planks","ancient_aether:stripped_highsproot_log")
 	StrippedWoodCutting("ancient_aether:sakura_planks","ancient_aether:stripped_sakura_log")
 	StrippedWoodCutting("deep_aether:yagroot_planks","deep_aether:stripped_yagroot_log")
@@ -96,7 +96,9 @@ ItemEvents.rightClicked(event => {
 		StrippedWoodCutting(`natures_spirit:${woodType}_planks`,`natures_spirit:stripped_${woodType}_wood`)	
 	});
 
+	StrippedWoodCutting("minecraft:poplar_planks","minecraft:stripped_poplar_wood")
 	StrippedWoodCutting("minecraft:oak_planks","minecraft:stripped_oak_wood")
+	StrippedWoodCutting("minecraft:pale_oak_planks","minecraft:stripped_pale_oak_wood")
 	StrippedWoodCutting("minecraft:spruce_planks","minecraft:stripped_spruce_wood")
 	StrippedWoodCutting("minecraft:birch_planks","minecraft:stripped_birch_wood")
 	StrippedWoodCutting("minecraft:jungle_planks","minecraft:stripped_jungle_wood")

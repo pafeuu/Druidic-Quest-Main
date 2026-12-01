@@ -178,6 +178,8 @@ ServerEvents.recipes(event => {
 
 		event.remove({ output: planks, type: "minecraft:crafting_shapeless" }) // Removes default shapeless recipe recipe
 	}
+	
+	CuttingLogs("minecraft:poplar_planks", "minecraft:stripped_poplar_log")
 	CuttingLogs("minecraft:pale_oak_planks", "minecraft:stripped_pale_oak_log")
 	CuttingLogs("minecraft:oak_planks", "minecraft:stripped_oak_log")
 	CuttingLogs("minecraft:spruce_planks", "minecraft:stripped_spruce_log")
@@ -246,7 +248,9 @@ ServerEvents.recipes(event => {
 
 
 
+	CuttingLogs("minecraft:poplar_planks", "minecraft:stripped_poplar_wood")
 	CuttingLogs("minecraft:oak_planks", "minecraft:stripped_oak_wood")
+	CuttingLogs("minecraft:pale_oak_planks", "minecraft:stripped_pale_oak_wood")
 	CuttingLogs("minecraft:spruce_planks", "minecraft:stripped_spruce_wood")
 	CuttingLogs("minecraft:birch_planks", "minecraft:stripped_birch_wood")
 	CuttingLogs("minecraft:jungle_planks", "minecraft:stripped_jungle_wood")
@@ -287,7 +291,8 @@ ServerEvents.recipes(event => {
 	CuttingLogs("naturesaura:ancient_planks", "naturesaura:stripped_ancient_bark")
 	CuttingLogs("wizards_reborn:cork_bamboo_planks", "wizards_reborn:cork_bamboo_block")
 
-	SlabsAndStairs("minecraft","pale_oak")
+	SlabsAndStairs("minecraft", "poplar")
+	SlabsAndStairs("minecraft", "pale_oak")
 	SlabsAndStairs("minecraft", "oak")
 	SlabsAndStairs("minecraft", "spruce")
 	SlabsAndStairs("minecraft", "birch")

@@ -35,6 +35,7 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
             }
 
     }
+	StrippedWoodCutting("minecraft:poplar_planks","minecraft:stripped_poplar_log")
 	StrippedWoodCutting("minecraft:pale_oak_planks","minecraft:stripped_pale_oak_log")
     StrippedWoodCutting("minecraft:oak_planks","minecraft:stripped_oak_log")
 	StrippedWoodCutting("minecraft:spruce_planks","minecraft:stripped_spruce_log")
@@ -109,7 +110,8 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
 		StrippedWoodCutting(`natures_spirit:${woodType}_planks`,`natures_spirit:stripped_${woodType}_wood`)	
 	});
 	
-
+	StrippedWoodCutting("minecraft:poplar_planks","minecraft:stripped_poplar_wood")
+	StrippedWoodCutting("minecraft:pale_oak_planks","minecraft:stripped_pale_oak_wood")
 	StrippedWoodCutting("minecraft:oak_planks","minecraft:stripped_oak_wood")
 	StrippedWoodCutting("minecraft:spruce_planks","minecraft:stripped_spruce_wood")
 	StrippedWoodCutting("minecraft:birch_planks","minecraft:stripped_birch_wood")
