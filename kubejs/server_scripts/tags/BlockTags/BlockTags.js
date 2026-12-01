@@ -1,4 +1,32 @@
 ServerEvents.tags("block", (event) => {
+
+  event.add("dq:uranium_crater_cannot_replace",["minecraft:features_cannot_replace","air"])
+  event.add("minecraft:features_cannot_replace",[
+    'minecraft:nether_bricks',
+    'minecraft:nether_brick_fence',
+    'quark:lootr_nether_brick_chest',
+    'minecraft:polished_blackstone',
+    'minecraft:polished_blackstone_bricks',
+    'minecraft:cracked_polished_blackstone_bricks',
+    'supplementaries:blackstone_tile',
+    'minecraft:blackstone',
+    'quark:blackstone_bricks',
+    'rubinated_nether:rubinated_blackstone',
+    'minecraft:gilded_blackstone',
+    'minecraft:blackstone_stairs',
+    'minecraft:polished_blackstone_stairs',
+    'minecraft:polished_blackstone_brick_stairs',
+    'supplementaries:blackstone_tile_stairs',
+    'immersive_weathering:cracked_polished_blackstone_brick_stairs',
+    'quark:blackstone_bricks_stairs',
+    'minecraft:blackstone_slab',
+    'minecraft:polished_blackstone_slab',
+    'minecraft:polished_blackstone_brick_slab',
+    'supplementaries:blackstone_tile_slab',
+    'immersive_weathering:cracked_polished_blackstone_brick_slab',
+    'quark:blackstone_bricks_slab'
+  ])
+
   event.add("minecraft:mineable/pickaxe", [
     "mbd2:elemental_binder",
     "mbd2:elemental_evaporator",
