@@ -1,0 +1,12 @@
+{
+    "target": "minecraft:cave_spider",
+    "properties": [
+        {
+            "property": "attribute_modifier",
+            "attribute": "minecraft:generic.max_health",
+            "modifier_name": "cave spider health",
+            "amount": -0.5,
+            "operation": "multiply_total"
+        }
+    ]
+}

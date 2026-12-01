@@ -21,8 +21,7 @@ EntityJSEvents.modifyEntity((event) => {
 EntityJSEvents.attributes(event => {
     
     const BaseHealthChange = [
-        ["minecraft:zombie",30],
-        ["minecraft:creeper",15]
+        ["minecraft:zombie",30]
     ]
     
     BaseHealthChange.forEach(([mobId,health]) => {
