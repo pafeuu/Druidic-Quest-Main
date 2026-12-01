@@ -41,7 +41,7 @@ JEIEvents.information(event => {
     event.addItem("irons_spellbooks:mithril_ore", ["Found near y-20 in the twilight forest"])
     event.addItem("thermal:cinnabar_ore", ["Found in Nether Geodes"])
     event.addItem("rubinated_nether:molten_ruby_ore", ["Found in Nether Geodes and Magma Veins"])
-    event.addItem("druidic_quest_core:uranium_ore", ["Found in Uranium Pillars in Nether Wastes Biome"])
+    event.addItem("druidic_quest_core:uranium_ore", ["Found in Uranium Craters in Nether Wastes Biome around y65"])
     event.addItem("thermal:sulfur_ore", ["Found in Basalt Deltas"])
 
     event.addItem('supplementaries:music_disc_heave_ho', ["Obtained by killing a Creeper with a Cannonball"])
