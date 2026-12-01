@@ -275,6 +275,174 @@
     "kubejs:sky_rod": {
       "key": "item.kubejs.sky_rod",
       "name": "Skysteel Rod"
+    },
+    "botania:mana_string": {
+      "key": "item.botania.mana_string",
+      "name": "Source Infused String"
+    },
+    "minecraft:chiseled_tuff_bricks": {
+      "key": "block.minecraft.chiseled_tuff_bricks",
+      "name": "Chiseled Tuff Pillar"
+    },
+    "enigmaticlegacy:infinimeal": {
+      "key": "item.enigmaticlegacy.infinimeal",
+      "name": "Eternal Fertilizer"
+    },
+    "enigmaticlegacy:evil_essence": {
+      "key": "item.enigmaticlegacy.evil_essence",
+      "name": "Aspect of Evil"
+    },
+    "enigmaticlegacy:ender_rod": {
+      "key": "item.enigmaticlegacy.ender_rod",
+      "name": "Ender Tool Handle"
+    },
+    "enigmaticlegacy:cursed_ring": {
+      "key": "item.enigmaticlegacy.cursed_ring",
+      "name": "Ring of the Six Curses"
+    },
+    "enigmaticlegacy:golden_ring": {
+      "key": "item.enigmaticlegacy.golden_ring",
+      "name": "Improved Golden Ring"
+    },
+    "enigmaticlegacy:thicc_scroll": {
+      "key": "item.enigmaticlegacy.thicc_scroll",
+      "name": "Thicc Scroll"
+    },
+    "irons_spellbooks:arcane_essence": {
+      "key": "item.irons_spellbooks.arcane_essence",
+      "name": "Mystic Dust"
+    },
+    "irons_spellbooks:arcane_ingot": {
+      "key": "item.irons_spellbooks.arcane_ingot",
+      "name": "Mystic Ingot"
+    },
+    "kubejs:arcane_leather": {
+      "key": "item.kubejs.arcane_leather",
+      "name": "Mystic Leather"
+    },
+    "irons_spellbooks:cinder_essence": {
+      "key": "item.irons_spellbooks.cinder_essence",
+      "name": "Cinder Dust"
+    },
+    "twilightforest:borer_essence": {
+      "key": "item.twilightforest.borer_essence",
+      "name": "Borer Dust"
+    },
+    "quark:pipe": {
+      "key": "block.quark.pipe",
+      "name": "Copper Item Pipe"
+    },
+    "wizards_reborn:fluid_pipe": {
+      "key": "block.wizards_reborn.fluid_pipe",
+      "name": "Wisestone Fluid Pipe"
+    },
+    "alexsmobs:poison_bottle": {
+      "key": "item.alexsmobs.poison_bottle",
+      "name": "Poison Bottle"
+    },
+    "wizards_reborn:fluid_extractor": {
+      "key": "block.wizards_reborn.fluid_extractor",
+      "name": "Wisestone Fluid Extractor"
+    },
+    "naturesaura:gold_powder": {
+      "key": "block.naturesaura.gold_powder",
+      "name": "Gold Leaf Powder"
+    },
+    "immersive_weathering:permafrost": {
+      "key": "block.immersive_weathering.permafrost",
+      "name": "Gray Permafrost"
+    },
+    "immersive_weathering:grassy_permafrost": {
+      "key": "block.immersive_weathering.grassy_permafrost",
+      "name": "Grassy Gray Permafrost"
+    },
+    "thermal:coal_coke": {
+      "key": "item.thermal.coal_coke",
+      "name": "Coal Coke"
+    },
+    "thermal:coal_coke_block": {
+      "key": "block.thermal.coal_coke_block",
+      "name": "Block of Coal Coke"
+    },
+    "constructionwand:stone_wand": {
+      "key": "item.constructionwand.stone_wand",
+      "name": "Primitive Building Wand"
+    },
+    "constructionwand:iron_wand": {
+      "key": "item.constructionwand.iron_wand",
+      "name": "Basic Building Wand"
+    },
+    "constructionwand:diamond_wand": {
+      "key": "item.constructionwand.diamond_wand",
+      "name": "Sturdy Building Wand"
+    },
+    "constructionwand:infinity_wand": {
+      "key": "item.constructionwand.infinity_wand",
+      "name": "Advanced Building Wand"
+    },
+    "enigmaticlegacy:iron_ring": {
+      "key": "item.enigmaticlegacy.iron_ring",
+      "name": "Improved Iron Ring"
+    },
+    "aether:blue_berry": {
+      "key": "item.aether.blue_berry",
+      "name": "Skyberry"
+    },
+    "aether:enchanted_berry": {
+      "key": "item.aether.enchanted_berry",
+      "name": "Enchanted Skyberry"
+    },
+    "waystones:bound_scroll": {
+      "key": "item.waystones.bound_scroll",
+      "name": "Waystone Bound Scroll"
+    },
+    "waystones:return_scroll": {
+      "key": "item.waystones.return_scroll",
+      "name": "Waystone Return Scroll"
+    },
+    "waystones:warp_scroll": {
+      "key": "item.waystones.warp_scroll",
+      "name": "Waystone Warp Scroll"
+    },
+    "quark:cocoa_beans_sack": {
+      "key": "block.quark.cocoa_beans_sack",
+      "name": "Cocoa Bean Crate"
+    },
+    "quark:nether_wart_sack": {
+      "key": "block.quark.nether_wart_sack",
+      "name": "Nether Wart Crate"
+    },
+    "quark:glowberry_sack": {
+      "key": "block.quark.glowberry_sack",
+      "name": "Glow Berry Crate"
+    },
+    "ars_nouveau:sourceberry_sack": {
+      "key": "block.ars_nouveau.sourceberry_sack",
+      "name": "Sourceberry Crate"
+    },
+    "quark:berry_sack": {
+      "key": "block.quark.berry_sack",
+      "name": "Sweet Berry Crate"
+    },
+    "thermal:sulfur": {
+      "key": "item.thermal.sulfur",
+      "name": "Sulfur Gem"
+    },
+    "thermal:sulfur_block": {
+      "key": "block.thermal.sulfur_block",
+      "name": "Block of Sulfur Gem"
+    },
+    "thermal:cinnabar": {
+      "key": "item.thermal.cinnabar",
+      "name": "Cinnabar Gem"
+    },
+    "thermal:cinnabar_block": {
+      "key": "block.thermal.cinnabar_block",
+      "name": "Block of Cinnabar Gem"
+    },
+    "quark:chiseled_tuff_bricks": {
+      "key": "block.quark.chiseled_tuff_bricks",
+      "name": "Chiseled Tuff Panel"
     }
   }
 }
