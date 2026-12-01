@@ -1,0 +1,60 @@
+{
+    "remaps": [
+        {
+            "source": "quark:tuff_wall",
+            "target": "minecraft:tuff_wall",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_slab",
+            "target": "minecraft:tuff_slab",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_stairs",
+            "target": "minecraft:tuff_stairs",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:polished_tuff",
+            "target": "minecraft:polished_tuff",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:polished_tuff_slab",
+            "target": "minecraft:polished_tuff_slab",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:polished_tuff_stairs",
+            "target": "minecraft:polished_tuff_stairs",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_bricks",
+            "target": "minecraft:tuff_bricks",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_bricks_slab",
+            "target": "minecraft:tuff_brick_slab",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_bricks_stairs",
+            "target": "minecraft:tuff_brick_stairs",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_bricks_wall",
+            "target": "minecraft:tuff_brick_wall",
+            "types": ["item","block"]
+        },
+        {
+            "source": "quark:tuff_pillar",
+            "target": "minecraft:tuff_pillar",
+            "types": ["item","block"]
+        }
+    
+    ]
+}
