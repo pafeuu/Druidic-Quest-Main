@@ -1,4 +1,4 @@
-// priority: 0
+// priority: 99
 LootJS.modifiers(event=>{
 
     event.addLootTableModifier("minecraft:chests/ancient_city")
