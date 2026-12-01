@@ -1,5 +1,10 @@
 {
   "title": "Questbook",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "You dont need a questbook, you can open quests by pressing \\`",
     "Quests are not required to progress, but offer some nice rewards.",

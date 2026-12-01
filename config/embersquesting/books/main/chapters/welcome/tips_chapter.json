@@ -1,5 +1,10 @@
 {
   "title": "Tips Chapter",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "If this is somehow your first modpack, you are §nreally§r gonna need to read the §aTips§r chapter.",
     "",

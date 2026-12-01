@@ -1,5 +1,11 @@
 {
   "title": "Welcome",
+  "progression": "flexible",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "✨ Welcome to §2Druidic Quest!§r ✨",
     "",

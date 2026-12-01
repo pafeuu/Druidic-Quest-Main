@@ -1,5 +1,10 @@
 {
   "title": "Options and Keybinds",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "Remember to set your keybinds!",
     "",

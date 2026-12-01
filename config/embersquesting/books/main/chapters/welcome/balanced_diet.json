@@ -1,5 +1,10 @@
 {
   "title": "Balanced Diet",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "This modpack uses both Spice of Life: Onion and Carrot Editions.",
     "",

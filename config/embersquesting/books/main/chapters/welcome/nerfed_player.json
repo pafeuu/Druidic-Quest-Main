@@ -1,5 +1,10 @@
 {
   "title": "Nerfed Player",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "As you may or may not have realized, many player attributes have been nerfed, including:",
     "",

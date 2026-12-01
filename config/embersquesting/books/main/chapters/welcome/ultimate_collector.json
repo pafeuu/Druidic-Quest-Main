@@ -1,5 +1,10 @@
 {
   "title": "Ultimate Collector",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "Many chapters have nothing to do with progression.",
     "",

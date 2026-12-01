@@ -1,5 +1,10 @@
 {
   "title": "Cursed Mode",
+  "notify": {
+      "unlock": "none",
+      "complete": "none",
+      "fail": "none"
+  },
   "description": [
     "Not for the Faint at Heart",
     "§4§lTHIS IS NOT RECOMMENDED FOR A FIRST PLAYTHROUGH§r§r",

@@ -7,11 +7,6 @@
   "group": "main_questline",
   "defaults": {
     "progression": "linear",
-    "visibility": "full",
-    "notify": {
-      "unlock": "none",
-      "complete": "none",
-      "fail": "none"
-    }
+    "visibility": "full" 
   }
 }
