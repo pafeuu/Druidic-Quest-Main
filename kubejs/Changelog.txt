@@ -5664,9 +5664,42 @@ Patch 6.0.0
     -Added more options for Starting Biome
     
 
-TODO - More Spawn Biomes
+# Patch 6.0.3
+
+### Quests:
+    -Disabled completion notification for the welcome quest chapter
+    -Fixed lack of notification on tier 0 quests
+
+### Recipes:
+    -Fixed Recipes for poplar wood type
+    -Shelf Mushroom is now compostible
+
+### Other:
+    -Reversed Bundle controls so it matches the Seed pouch
+    -Fixed Duplicate Tuff Blocks
+    -Fixed Lang changes
+
+# Patch 6.1.0
+
+### Loot:
+    -Reworked loot in the Mangrove Hut
+    -Reworked loot in the Pyromancer Tower
+
+### Worldgen:
+    -Added Uranium Craters in the nether spawning around y60
+    -Ruby Geodes now spawn above y80
+
+### Mob Balance:
+    -Witches are now slower and spawn with less hp
+    -Cave Spiders now spawn with half hp
+    -Creepers are back to their original health
+
+### Other:
+    -Fixed lack of lang files for custom armor sets
+
+
+
 TODO - Balance Source Alloy tools and armor
-TODO - Rework Dendrologist chapter
 TODO - Add Terra Plate Ponder
 TODO - New outdoors panorama for main menu and indoor panorama for world selection
-TODO - Uranium pillars redesign
+TODO - Add a trashcan mod

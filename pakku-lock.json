@@ -635,8 +635,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6461/960/Apotheosis-1.20.1-7.4.8.jar",
@@ -647,9 +647,9 @@
                         "md5": "db02304c99d20ff51d4c2427d33c9044"
                     },
                     "required_dependencies": [
-                        "283644",
+                        "898963",
                         "306770",
-                        "898963"
+                        "283644"
                     ],
                     "size": 2803994,
                     "date_published": "2025-04-25T05:20:15.390Z"
@@ -679,8 +679,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5634/71/ApothicAttributes-1.20.1-1.3.7.jar",
@@ -946,8 +946,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6265/696/ars_creo-1.20.1-4.3.0.jar",
@@ -983,8 +983,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6688/854/ars_nouveau-1.20.1-4.12.7-all.jar",
@@ -1374,8 +1374,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5723/247/betterfpsdist-1.20.1-6.0.jar",
@@ -1730,8 +1730,8 @@
                         "1.20"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5281/700/caelus-forge-3.2.0+1.20.1.jar",
@@ -2110,8 +2110,8 @@
                         "1.20"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5503/516/comforts-forge-6.4.0+1.20.1.jar",
@@ -3210,8 +3210,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6101/745/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
@@ -3244,7 +3244,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "embersquesting-forge-1.20.1-1.10.0.jar",
+                    "file_name": "embersquesting-forge-1.20.1-1.11.0.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3252,18 +3252,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9726/730/embersquesting-forge-1.20.1-1.10.0.jar",
-                    "id": "9726730",
+                    "url": "https://edge.forgecdn.net/files/9918/72/embersquesting-forge-1.20.1-1.11.0.jar",
+                    "id": "9918072",
                     "parent_id": "1752806",
                     "hashes": {
-                        "sha1": "2a693b69d2da038845609887fe07801b378f54e3",
-                        "md5": "700236ec92f9a11bea0fbc7aa5702fa0"
+                        "sha1": "ea77184a15134b611abcdfb6990b18954df8397c",
+                        "md5": "10661d0b838e1cdfff94424a80d41d83"
                     },
                     "required_dependencies": [
                         "351264"
                     ],
-                    "size": 11690043,
-                    "date_published": "2026-11-21T02:40:47.203Z"
+                    "size": 11720742,
+                    "date_published": "2026-11-29T19:52:02.560Z"
                 }
             ]
         },
@@ -3680,8 +3680,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6935/203/fastasyncworldsave-1.20.1-2.6.jar",
@@ -3955,7 +3955,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "fragmentum-5.4.0+1.20.1-forge.jar",
+                    "file_name": "fragmentum-5.5.0-1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3963,16 +3963,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9202/572/fragmentum-5.4.0+1.20.1-forge.jar",
-                    "id": "9202572",
+                    "url": "https://edge.forgecdn.net/files/9938/76/fragmentum-5.5.0-1.20.1-forge.jar",
+                    "id": "9938076",
                     "parent_id": "1123970",
                     "hashes": {
-                        "sha1": "3d01f31aa7caf604d275a029a8dfb11be5993427",
-                        "md5": "4f468c98ea1071aecefc4ec93a39bc34"
+                        "sha1": "699cd973225dd837acb5be48422c15b7ba86d234",
+                        "md5": "dae546b3cbeab0967eb2c9ac1d3a6f4c"
                     },
                     "required_dependencies": [],
-                    "size": 8597690,
-                    "date_published": "2026-10-16T01:11:01.917Z"
+                    "size": 8852275,
+                    "date_published": "2026-11-30T21:05:34.163Z"
                 }
             ]
         },
@@ -4152,7 +4152,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "geckolib-forge-1.20.1-4.8.5.jar",
+                    "file_name": "geckolib-forge-1.20.1-4.8.6.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4160,16 +4160,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9730/442/geckolib-forge-1.20.1-4.8.5.jar",
-                    "id": "9730442",
+                    "url": "https://edge.forgecdn.net/files/9842/853/geckolib-forge-1.20.1-4.8.6.jar",
+                    "id": "9842853",
                     "parent_id": "388172",
                     "hashes": {
-                        "sha1": "a117dc87ce46a5ea0da0f549199d2e80e81a26fe",
-                        "md5": "7a60c77fd7733b959ff5302b2c508519"
+                        "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+                        "md5": "877dcd3bb3e750f285385249690a3e91"
                     },
                     "required_dependencies": [],
-                    "size": 1044857,
-                    "date_published": "2026-11-21T10:02:22.950Z"
+                    "size": 1045192,
+                    "date_published": "2026-11-27T08:17:22.390Z"
                 }
             ]
         },
@@ -4308,14 +4308,14 @@
                     "file_name": "HopoBetterMineshaft-[1.20.1-1.20.4]-1.2.2d.jar",
                     "mc_versions": [
                         "1.20.2",
-                        "1.20.3",
                         "1.20.1",
-                        "1.20.4"
+                        "1.20.4",
+                        "1.20.3"
                     ],
                     "loaders": [
                         "fabric",
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6631/774/HopoBetterMineshaft-[1.20.1-1.20.4]-1.2.2d.jar",
@@ -4387,8 +4387,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5838/149/Iceberg-1.20.1-forge-1.1.25.jar",
@@ -4907,8 +4907,8 @@
                         "1.20"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4985/588/Highlighter-1.20.1-forge-1.1.9.jar",
@@ -5174,8 +5174,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4587/24/JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
@@ -5847,8 +5847,8 @@
                         "1.20"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4892/299/lmft-1.0.4+1.20.1-forge.jar",
@@ -5882,7 +5882,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "loot_journal-forge-1.20.1-6.2.2.jar",
+                    "file_name": "loot_journal-7.0.0-1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -5890,18 +5890,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8922/47/loot_journal-forge-1.20.1-6.2.2.jar",
-                    "id": "8922047",
+                    "url": "https://edge.forgecdn.net/files/9938/458/loot_journal-7.0.0-1.20.1-forge.jar",
+                    "id": "9938458",
                     "parent_id": "700723",
                     "hashes": {
-                        "sha1": "e9bf2830f3ee8adaacd4b951aaf27c0d28e25090",
-                        "md5": "ecc0e72533e308319f7124b7d0497d0b"
+                        "sha1": "186d90f00ead8def8cea2039061a2cee63395b32",
+                        "md5": "d686491e7e86a308e61f20c41de5900c"
                     },
                     "required_dependencies": [
                         "1123970"
                     ],
-                    "size": 940024,
-                    "date_published": "2026-09-19T15:54:08.147Z"
+                    "size": 582920,
+                    "date_published": "2026-11-30T21:26:38.293Z"
                 }
             ]
         },
@@ -6333,7 +6333,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-forge-5.28.8-mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.28.9-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -6341,16 +6341,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9791/665/modernfix-forge-5.28.8-mc1.20.1.jar",
-                    "id": "9791665",
+                    "url": "https://edge.forgecdn.net/files/9861/334/modernfix-forge-5.28.9-mc1.20.1.jar",
+                    "id": "9861334",
                     "parent_id": "790626",
                     "hashes": {
-                        "sha1": "cd3f8766aeb138e344a752ac6479f98980344464",
-                        "md5": "e47edc77e82b81a2a1f9157be504e5b6"
+                        "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
+                        "md5": "c46ac369764c1b0b09d3602f64dae20b"
                     },
                     "required_dependencies": [],
-                    "size": 1045652,
-                    "date_published": "2026-11-24T14:25:19.640Z"
+                    "size": 1045690,
+                    "date_published": "2026-11-28T02:07:13.210Z"
                 }
             ]
         },
@@ -6640,8 +6640,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4963/590/NaturesAura-39.4.jar",
@@ -6720,8 +6720,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6615/496/narenderfix-1.20.1-1.0.0.jar",
@@ -6918,8 +6918,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5760/231/Not Enough Recipe Book-FORGE-0.4.1+1.20.1.jar",
@@ -6990,7 +6990,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "open-parties-and-claims-forge-1.20.1-0.33.0.jar",
+                    "file_name": "open-parties-and-claims-forge-1.20.1-0.34.1.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
@@ -6999,16 +6999,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9221/982/open-parties-and-claims-forge-1.20.1-0.33.0.jar",
-                    "id": "9221982",
+                    "url": "https://edge.forgecdn.net/files/9927/807/open-parties-and-claims-forge-1.20.1-0.34.1.jar",
+                    "id": "9927807",
                     "parent_id": "636608",
                     "hashes": {
-                        "sha1": "181438fbafb28bbde07c2879da6d688f943c0a9f",
-                        "md5": "8ed2a76e551c2ed0d9634dd05f224c6d"
+                        "sha1": "f4282730ca767fa75a865964df7656913e120400",
+                        "md5": "4da60e2eef1f8f179baab1b1069d7e24"
                     },
                     "required_dependencies": [],
-                    "size": 1906788,
-                    "date_published": "2026-10-17T11:30:29.247Z"
+                    "size": 2054971,
+                    "date_published": "2026-11-30T07:47:29.450Z"
                 }
             ]
         },
@@ -7151,8 +7151,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "beta",
                     "url": "https://edge.forgecdn.net/files/5393/101/Pehkui-3.8.2+1.20.1-forge.jar",
@@ -7188,8 +7188,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/6274/231/Placebo-1.20.1-8.6.3.jar",
@@ -7383,8 +7383,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5227/399/probejs-6.0.1-forge.jar",
@@ -8622,7 +8622,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.20.1-1.5.41.2500.jar",
+                    "file_name": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8631,16 +8631,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9806/985/sophisticatedcore-1.20.1-1.5.41.2500.jar",
-                    "id": "9806985",
+                    "url": "https://edge.forgecdn.net/files/9893/429/sophisticatedcore-1.20.1-1.5.42.2509.jar",
+                    "id": "9893429",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6",
-                        "md5": "33c2a0745c24476c398b0a0a5339f228"
+                        "sha1": "9e7eff323116c0fe976f929a0397a7836cb50120",
+                        "md5": "f997f044e7725702e708b80d1fcd2d54"
                     },
                     "required_dependencies": [],
-                    "size": 1786223,
-                    "date_published": "2026-11-25T08:16:36.953Z"
+                    "size": 1786642,
+                    "date_published": "2026-11-29T13:08:07.370Z"
                 }
             ]
         },
@@ -8740,7 +8740,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedstorage-1.20.1-1.5.23.2248.jar",
+                    "file_name": "sophisticatedstorage-1.20.1-1.5.25.2254.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8749,18 +8749,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9807/21/sophisticatedstorage-1.20.1-1.5.23.2248.jar",
-                    "id": "9807021",
+                    "url": "https://edge.forgecdn.net/files/9922/509/sophisticatedstorage-1.20.1-1.5.25.2254.jar",
+                    "id": "9922509",
                     "parent_id": "619320",
                     "hashes": {
-                        "sha1": "c0544b262d94d6ba88594d24fa2df66aa3c3f75e",
-                        "md5": "f1728b7a11ee3b796a9f68fdfae822a9"
+                        "sha1": "7694304a5d3659e4c4491f37aba5b21968db0464",
+                        "md5": "3a7e5dcc4527c58415d9c7b0683dfe3b"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 2106442,
-                    "date_published": "2026-11-25T08:24:10.980Z"
+                    "size": 2121106,
+                    "date_published": "2026-11-30T00:45:54.960Z"
                 }
             ]
         },
@@ -8782,7 +8782,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedstoragecreateintegration-1.20.1-0.1.27.251.jar",
+                    "file_name": "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8791,20 +8791,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9806/989/sophisticatedstoragecreateintegration-1.20.1-0.1.27.251.jar",
-                    "id": "9806989",
+                    "url": "https://edge.forgecdn.net/files/9922/502/sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
+                    "id": "9922502",
                     "parent_id": "1226755",
                     "hashes": {
-                        "sha1": "64fc0b89cbfd87658a3c8cf1132f5b9cd66c712d",
-                        "md5": "29c8d420d14a24d59b219f6c4f348104"
+                        "sha1": "91716fd5db74ad79c646379fabf9c3cfc55993f3",
+                        "md5": "7c7a91bc82e3b975c0a88f1bd4f00298"
                     },
                     "required_dependencies": [
-                        "328085",
                         "619320",
-                        "618298"
+                        "618298",
+                        "328085"
                     ],
-                    "size": 146488,
-                    "date_published": "2026-11-25T08:17:46.980Z"
+                    "size": 177317,
+                    "date_published": "2026-11-30T00:45:30.650Z"
                 }
             ]
         },
@@ -8864,8 +8864,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5816/336/SoLOnion_FORGE_v1.4.5_mc1.20.1.jar",
@@ -9358,8 +9358,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
@@ -9547,8 +9547,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4711/316/ToastControl-1.20.1-8.0.3.jar",
@@ -9697,17 +9697,17 @@
                     "type": "curseforge",
                     "file_name": "Torchmaster Remaster.zip",
                     "mc_versions": [
-                        "1.20.2",
-                        "1.20.5",
                         "1.20.2-Snapshot",
                         "1.20.5-Snapshot",
-                        "1.20.3-Snapshot",
-                        "1.20.3",
+                        "1.20.2",
+                        "1.20.5",
                         "1.20.1",
                         "1.20",
                         "1.20.6",
+                        "1.20-Snapshot",
                         "1.20.4",
-                        "1.20-Snapshot"
+                        "1.20.3-Snapshot",
+                        "1.20.3"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4893/379/Torchmaster Remaster.zip",
@@ -9848,8 +9848,8 @@
                     "type": "curseforge",
                     "file_name": "Twilight JAPPA Pack 1.0.0.zip",
                     "mc_versions": [
-                        "1.20.2",
                         "1.20.2-Snapshot",
+                        "1.20.2",
                         "1.20.1",
                         "1.20",
                         "1.20-Snapshot"
@@ -9888,8 +9888,8 @@
                         "1.20.1"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4768/252/umbral_skies-1.3.jar",
@@ -9900,8 +9900,8 @@
                         "md5": "23d669cbae817c3945459c0f08876759"
                     },
                     "required_dependencies": [
-                        "255308",
-                        "227639"
+                        "227639",
+                        "255308"
                     ],
                     "size": 206699,
                     "date_published": "2023-09-25T10:34:49.220Z"
@@ -10007,8 +10007,8 @@
                         "1.20"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/5481/492/veinmining-forge-1.5.0+1.20.1.jar",
@@ -10688,8 +10688,8 @@
                         "1.20"
                     ],
                     "loaders": [
-                        "neoforge",
-                        "forge"
+                        "forge",
+                        "neoforge"
                     ],
                     "release_type": "release",
                     "url": "https://edge.forgecdn.net/files/4884/976/gpumemleakfix-1.20.1-1.8.jar",
