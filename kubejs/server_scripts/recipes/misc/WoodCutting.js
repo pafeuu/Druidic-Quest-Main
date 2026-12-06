@@ -13,7 +13,7 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
                 player.damageHeldItem()
                 player.addExhaustion(0.15)
 
-				server.runCommandSilent(`/execute at ${player.username} run playsound sawmill:ui.sawmill.take_result player ${player.username}`);
+				server.runCommandSilent(`/execute at ${player.username} run playsound create:saw_activate_wood player ${player.username}`);
                 player.addItemCooldown(player.mainHandItem.id,4)
                 event.cancel()     
             }
@@ -29,7 +29,7 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
                 player.damageHeldItem()
                 player.addExhaustion(0.15)
 
-				server.runCommandSilent(`/execute at ${player.username} run playsound sawmill:ui.sawmill.take_result player ${player.username}`);
+				server.runCommandSilent(`/execute at ${player.username} run playsound create:saw_activate_wood player ${player.username}`);
                 player.addItemCooldown(player.mainHandItem.id,4)
                 event.cancel()     
             }

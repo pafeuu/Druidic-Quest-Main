@@ -15,7 +15,7 @@ ItemEvents.rightClicked(event => {
                 player.damageHeldItem()
 
                 player.addItemCooldown(player.mainHandItem.id,6)
-				server.runCommandSilent(`/execute at ${player.username} run playsound sawmill:ui.sawmill.take_result player ${player.username}`);
+				server.runCommandSilent(`/execute at ${player.username} run playsound create:saw_activate_wood player ${player.username}`);
                 player.addExhaustion(0.25)
                 event.cancel()     
             }

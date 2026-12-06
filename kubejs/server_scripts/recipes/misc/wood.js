@@ -1,4 +1,4 @@
-ServerEvents.recipes(event => {
+/*ServerEvents.recipes(event => {
 
 	function SlabsAndStairs(mod, woodtype) {
 		event.custom({
@@ -698,4 +698,4 @@ ServerEvents.recipes(event => {
 	});
 
 
-})
+})*/

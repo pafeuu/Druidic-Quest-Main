@@ -525,7 +525,7 @@ ServerEvents.recipes(event => {
 			},
 			{
 				type: "execute",
-				command: "playsound sawmill:ui.sawmill.take_result neutral @p",
+				command: "playsound create:saw_activate_wood neutral @p",
 				hide: true
 			}
 		]
@@ -2210,21 +2210,6 @@ ServerEvents.recipes(event => {
 		{
 			P: '#forge:glass/tinted',
 			X: 'supplementaries:jar'
-		}
-	)
-
-	event.remove({ output: 'sawmill:sawmill' })
-	event.shaped(
-		Item.of('sawmill:sawmill'),
-		[
-			'SSS',
-			'SBS',
-			'PPP'
-		],
-		{
-			B: 'thermal:saw_blade',
-			P: 'botania:livingwood_planks',
-			S: 'botania:livingwood_twig'
 		}
 	)
 

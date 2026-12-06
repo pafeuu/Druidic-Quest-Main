@@ -5,6 +5,10 @@ ServerEvents.tags("item", (event) => {
   event.add("embersquesting:obtainable",["alexsmobs:shrimp_fried_rice","mynethersdelight:plate_of_ghasta_with_cream","create:chocolate_glazed_berries","sophisticatedbackpacks:tank_upgrade"])
   event.removeAllTagsFrom(["ancient_aether:highsproot_wood_wall", "ancient_aether:stripped_sakura_log_wall", "ancient_aether:sakura_log_wall", "ancient_aether:stripped_sakura_wood_wall", "ancient_aether:sakura_wood_wall", "ancient_aether:stripped_highsproot_wood_wall", "ancient_aether:stripped_highsproot_log_wall", "ancient_aether:highsproot_log_wall"])
 
+  event.remove("minecraft:stairs",[
+    "kubejs:incomplete_arcane_bricks",
+    "kubejs:incomplete_soul_core"
+  ])
   event.add("quark:stone_tool_materials","#minecraft:stone_tool_materials")
   event.removeAll('botania:petals')
   event.add("connectiblechains:chain_connectible",[

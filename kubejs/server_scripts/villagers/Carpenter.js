@@ -1,4 +1,4 @@
-MoreJSEvents.villagerTrades((event) => {
+/*MoreJSEvents.villagerTrades((event) => {
     
 	event.addTrade("sawmill:carpenter",1, "12x mangrove_log", "thermal:copper_coin");
 	event.addTrade("sawmill:carpenter",1, "12x oak_log", "thermal:copper_coin");
@@ -17,4 +17,4 @@ MoreJSEvents.villagerTrades((event) => {
 	event.addTrade("sawmill:carpenter",5,"3x thermal:netherite_coin",
         Item.of('kubejs:lumber_axe', 
         '{AttributeModifiers:[{Amount:0.6d,AttributeName:"attributeslib:mining_speed",Name:"generic.max_health",Operation:2,Slot:"mainhand",UUID:[I;-585840180,349193464,-1489034464,-1287431813]}]}').enchant('minecraft:efficiency', 3))
-})
+})*/

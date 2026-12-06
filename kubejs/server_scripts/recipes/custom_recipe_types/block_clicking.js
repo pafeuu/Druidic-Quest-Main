@@ -134,7 +134,7 @@ ServerEvents.recipes(event => {
     "post": [
       { "type": "place", "block": "naturesaura:wood_stand" },
       { "type": "damage_item", "damage": 1, "target": "/item_in/0" },
-      { "type": "execute", "command": "playsound sawmill:ui.sawmill.take_result neutral @p", "hide": true },
+      { "type": "execute", "command": "playsound create:saw_activate_wood neutral @p", "hide": true },
       { "type": "execute", "command": "advancement grant @p only naturesaura:wood_stand", "hide": true },
       { "type": "execute", "command": "ftbquests change_progress @p complete 5A3EA25913807A1A", "hide": true }
     ],
