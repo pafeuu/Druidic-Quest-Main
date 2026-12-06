@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:saxaul_pressure_plate"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:saxaul_slab",
+		"count": 1
+	}
+}

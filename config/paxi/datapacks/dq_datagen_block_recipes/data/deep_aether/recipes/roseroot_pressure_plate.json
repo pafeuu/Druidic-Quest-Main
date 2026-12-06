@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "deep_aether:roseroot_slab"
+		}
+	],
+	"result": {
+		"item": "deep_aether:roseroot_pressure_plate",
+		"count": 1
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:olive_planks"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:olive_stairs",
+		"count": 4
+	}
+}

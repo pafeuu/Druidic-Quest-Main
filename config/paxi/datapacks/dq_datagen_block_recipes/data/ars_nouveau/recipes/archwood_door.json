@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "ars_nouveau:archwood_slab"
+		}
+	},
+	"result": {
+		"item": "ars_nouveau:archwood_door",
+		"count": 3
+	}
+}

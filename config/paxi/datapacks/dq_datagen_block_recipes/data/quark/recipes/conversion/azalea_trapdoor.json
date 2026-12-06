@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "quark:azalea_trapdoor"
+		}
+	],
+	"result": {
+		"item": "quark:azalea_slab",
+		"count": 1
+	}
+}

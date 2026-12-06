@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "twilightforest:canopy_trapdoor"
+		}
+	],
+	"result": {
+		"item": "twilightforest:canopy_slab",
+		"count": 1
+	}
+}

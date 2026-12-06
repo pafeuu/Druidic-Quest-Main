@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:cypress_planks"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:cypress_stairs",
+		"count": 4
+	}
+}

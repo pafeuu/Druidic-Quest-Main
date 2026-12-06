@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "mynethersdelight:powdery_slab"
+		}
+	},
+	"result": {
+		"item": "mynethersdelight:powdery_door",
+		"count": 3
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"###",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "quark:azalea_slab"
+		}
+	},
+	"result": {
+		"item": "quark:azalea_trapdoor",
+		"count": 6
+	}
+}

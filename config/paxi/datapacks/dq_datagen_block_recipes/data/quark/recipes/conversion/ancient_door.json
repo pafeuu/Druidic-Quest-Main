@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "quark:ancient_door"
+		}
+	],
+	"result": {
+		"item": "quark:ancient_slab",
+		"count": 2
+	}
+}

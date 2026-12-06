@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "twilightforest:sorting_slab"
+		}
+	],
+	"result": {
+		"item": "twilightforest:sorting_pressure_plate",
+		"count": 1
+	}
+}

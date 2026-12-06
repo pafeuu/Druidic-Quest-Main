@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "thermal:rubberwood_pressure_plate"
+		}
+	],
+	"result": {
+		"item": "thermal:rubberwood_slab",
+		"count": 1
+	}
+}

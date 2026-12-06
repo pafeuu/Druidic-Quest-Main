@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:redwood_door"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:redwood_slab",
+		"count": 2
+	}
+}

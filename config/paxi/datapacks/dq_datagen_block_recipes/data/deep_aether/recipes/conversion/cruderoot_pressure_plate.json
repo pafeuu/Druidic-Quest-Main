@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "deep_aether:cruderoot_pressure_plate"
+		}
+	],
+	"result": {
+		"item": "deep_aether:cruderoot_slab",
+		"count": 1
+	}
+}

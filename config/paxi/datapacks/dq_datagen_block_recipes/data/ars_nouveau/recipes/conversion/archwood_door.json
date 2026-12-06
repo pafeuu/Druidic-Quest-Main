@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "ars_nouveau:archwood_door"
+		}
+	],
+	"result": {
+		"item": "ars_nouveau:archwood_slab",
+		"count": 2
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"###",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:yagroot_slab"
+		}
+	},
+	"result": {
+		"item": "deep_aether:yagroot_trapdoor",
+		"count": 6
+	}
+}

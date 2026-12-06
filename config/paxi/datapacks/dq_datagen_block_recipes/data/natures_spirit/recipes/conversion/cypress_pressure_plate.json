@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:cypress_pressure_plate"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:cypress_slab",
+		"count": 1
+	}
+}

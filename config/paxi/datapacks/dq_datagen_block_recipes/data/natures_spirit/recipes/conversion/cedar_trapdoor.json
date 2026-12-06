@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:cedar_trapdoor"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:cedar_slab",
+		"count": 1
+	}
+}

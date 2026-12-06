@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "mynethersdelight:powdery_planks"
+		}
+	},
+	"result": {
+		"item": "mynethersdelight:powdery_slab",
+		"count": 4
+	}
+}

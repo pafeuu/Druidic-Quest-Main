@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:palo_verde_trapdoor"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:palo_verde_slab",
+		"count": 1
+	}
+}

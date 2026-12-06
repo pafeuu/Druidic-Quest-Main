@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "mynethersdelight:powdery_slab"
+		}
+	],
+	"result": {
+		"item": "mynethersdelight:powdery_pressure_plate",
+		"count": 1
+	}
+}

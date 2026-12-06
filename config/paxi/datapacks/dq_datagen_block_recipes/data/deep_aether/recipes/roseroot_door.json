@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:roseroot_slab"
+		}
+	},
+	"result": {
+		"item": "deep_aether:roseroot_door",
+		"count": 3
+	}
+}

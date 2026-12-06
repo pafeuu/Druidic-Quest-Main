@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "ancient_aether:highsproot_trapdoor"
+		}
+	],
+	"result": {
+		"item": "ancient_aether:highsproot_slab",
+		"count": 1
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "deep_aether:sunroot_trapdoor"
+		}
+	],
+	"result": {
+		"item": "deep_aether:sunroot_slab",
+		"count": 1
+	}
+}

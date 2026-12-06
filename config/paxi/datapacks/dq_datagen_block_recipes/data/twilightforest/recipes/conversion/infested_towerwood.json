@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "twilightforest:infested_towerwood"
+		}
+	],
+	"result": {
+		"item": "twilightforest:infested_towerwood",
+		"count": 1
+	}
+}

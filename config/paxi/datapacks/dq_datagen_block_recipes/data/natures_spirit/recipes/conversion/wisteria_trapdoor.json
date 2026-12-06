@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:wisteria_trapdoor"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:wisteria_slab",
+		"count": 1
+	}
+}

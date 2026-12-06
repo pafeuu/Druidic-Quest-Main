@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "twilightforest:mangrove_slab"
+		}
+	},
+	"result": {
+		"item": "twilightforest:mangrove_door",
+		"count": 3
+	}
+}

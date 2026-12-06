@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "thermal:rubberwood_slab"
+		}
+	},
+	"result": {
+		"item": "thermal:rubberwood_door",
+		"count": 3
+	}
+}

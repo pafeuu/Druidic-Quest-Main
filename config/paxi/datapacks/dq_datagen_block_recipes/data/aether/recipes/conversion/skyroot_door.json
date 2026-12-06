@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "aether:skyroot_door"
+		}
+	],
+	"result": {
+		"item": "aether:skyroot_slab",
+		"count": 2
+	}
+}

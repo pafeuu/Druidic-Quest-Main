@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "wizards_reborn:cork_bamboo_slab"
+		}
+	],
+	"result": {
+		"item": "wizards_reborn:cork_bamboo_pressure_plate",
+		"count": 1
+	}
+}

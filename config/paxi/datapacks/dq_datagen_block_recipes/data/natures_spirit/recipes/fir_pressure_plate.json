@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:fir_slab"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:fir_pressure_plate",
+		"count": 1
+	}
+}

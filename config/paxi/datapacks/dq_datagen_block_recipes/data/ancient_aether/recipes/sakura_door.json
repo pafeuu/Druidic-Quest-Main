@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "ancient_aether:sakura_slab"
+		}
+	},
+	"result": {
+		"item": "ancient_aether:sakura_door",
+		"count": 3
+	}
+}

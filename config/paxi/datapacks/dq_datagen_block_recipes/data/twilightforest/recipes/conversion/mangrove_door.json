@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "twilightforest:mangrove_door"
+		}
+	],
+	"result": {
+		"item": "twilightforest:mangrove_slab",
+		"count": 2
+	}
+}

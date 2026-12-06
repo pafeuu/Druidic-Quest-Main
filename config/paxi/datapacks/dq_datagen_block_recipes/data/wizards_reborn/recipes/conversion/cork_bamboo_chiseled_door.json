@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "wizards_reborn:cork_bamboo_chiseled_door"
+		}
+	],
+	"result": {
+		"item": "wizards_reborn:cork_bamboo_chiseled_slab",
+		"count": 2
+	}
+}

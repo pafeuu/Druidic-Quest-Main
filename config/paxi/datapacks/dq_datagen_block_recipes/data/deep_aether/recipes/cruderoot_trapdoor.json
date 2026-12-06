@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"###",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:cruderoot_slab"
+		}
+	},
+	"result": {
+		"item": "deep_aether:cruderoot_trapdoor",
+		"count": 6
+	}
+}

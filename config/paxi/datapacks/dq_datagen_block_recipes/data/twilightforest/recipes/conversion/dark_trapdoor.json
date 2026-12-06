@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "twilightforest:dark_trapdoor"
+		}
+	],
+	"result": {
+		"item": "twilightforest:dark_slab",
+		"count": 1
+	}
+}

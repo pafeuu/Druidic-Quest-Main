@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "natures_spirit:mahogany_trapdoor"
+		}
+	],
+	"result": {
+		"item": "natures_spirit:mahogany_slab",
+		"count": 1
+	}
+}

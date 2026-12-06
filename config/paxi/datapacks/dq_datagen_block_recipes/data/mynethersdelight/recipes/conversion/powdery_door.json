@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "mynethersdelight:powdery_door"
+		}
+	],
+	"result": {
+		"item": "mynethersdelight:powdery_slab",
+		"count": 2
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "ancient_aether:highsproot_pressure_plate"
+		}
+	],
+	"result": {
+		"item": "ancient_aether:highsproot_slab",
+		"count": 1
+	}
+}

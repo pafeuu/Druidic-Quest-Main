@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"###",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "twilightforest:infested_towerwood"
+		}
+	},
+	"result": {
+		"item": "twilightforest:infested_towerwood",
+		"count": 6
+	}
+}

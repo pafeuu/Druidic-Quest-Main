@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "minecraft:poplar_slab"
+		}
+	],
+	"result": {
+		"item": "minecraft:poplar_pressure_plate",
+		"count": 1
+	}
+}

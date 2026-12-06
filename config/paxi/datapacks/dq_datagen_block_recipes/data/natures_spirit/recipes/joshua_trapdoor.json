@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"###",
+		"###"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:joshua_slab"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:joshua_trapdoor",
+		"count": 6
+	}
+}

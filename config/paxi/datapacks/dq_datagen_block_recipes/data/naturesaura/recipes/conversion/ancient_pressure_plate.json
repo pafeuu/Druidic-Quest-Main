@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "naturesaura:ancient_pressure_plate"
+		}
+	],
+	"result": {
+		"item": "naturesaura:ancient_slab",
+		"count": 1
+	}
+}
