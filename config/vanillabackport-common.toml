@@ -97,7 +97,7 @@
 
 ["Chaos Cubed"]
 	#allow Sulfur Cave biomes to generate
-	has_sulfur_caves = true
+	has_sulfur_caves = false
 	#allow Sulfur Springs to generate in Sulfur Caves
 	has_sulfur_springs = true
 	#allow Potent Sulfur blocks to generate Geysers
