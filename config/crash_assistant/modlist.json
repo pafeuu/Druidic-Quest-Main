@@ -653,6 +653,22 @@
     "curseForgeHash": 4281946638,
     "modrinthHash": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
   },
+  "embersatlas-forge-1.20.1-1.0.0.jar": {
+    "jarName": "embersatlas-forge-1.20.1-1.0.0.jar",
+    "modId": "embersatlas",
+    "name": "Ember\u0027s Atlas",
+    "version": "1.0.0",
+    "curseForgeHash": 1477690098,
+    "modrinthHash": "06adf6427f4524b5900bb28c173d0f07cc7f2858"
+  },
+  "embersclaims-forge-1.20.1-1.0.0.jar": {
+    "jarName": "embersclaims-forge-1.20.1-1.0.0.jar",
+    "modId": "embersclaims",
+    "name": "Ember\u0027s Teams and Claims",
+    "version": "1.0.0",
+    "curseForgeHash": 3518518834,
+    "modrinthHash": "6719d4d8fe4ac62deecc63308394748be3917ee7"
+  },
   "embersquesting-forge-1.20.1-1.11.0.jar": {
     "jarName": "embersquesting-forge-1.20.1-1.11.0.jar",
     "modId": "embersquesting",
@@ -1410,14 +1426,6 @@
     "curseForgeHash": 516527841,
     "modrinthHash": "984f774e71790deaec674c7587bd24e0711871b2"
   },
-  "open-parties-and-claims-forge-1.20.1-0.34.1.jar": {
-    "jarName": "open-parties-and-claims-forge-1.20.1-0.34.1.jar",
-    "modId": "openpartiesandclaims",
-    "name": "Open Parties and Claims",
-    "version": "0.34.1",
-    "curseForgeHash": 461742303,
-    "modrinthHash": "f4282730ca767fa75a865964df7656913e120400"
-  },
   "OverflowingBars-v8.0.1-1.20.1-Forge.jar": {
     "jarName": "OverflowingBars-v8.0.1-1.20.1-Forge.jar",
     "modId": "overflowingbars",
@@ -1586,13 +1594,13 @@
     "curseForgeHash": 1110424526,
     "modrinthHash": "90da604b0e08ba7387152ea4f506fe0ca29ab427"
   },
-  "reliable_remover-3.9.4-1.20.1-forge.jar": {
-    "jarName": "reliable_remover-3.9.4-1.20.1-forge.jar",
+  "reliable_remover-3.9.5-1.20.1-forge.jar": {
+    "jarName": "reliable_remover-3.9.5-1.20.1-forge.jar",
     "modId": "reliable_remover",
     "name": "Reliable Remover",
-    "version": "3.9.4+1.20.1",
-    "curseForgeHash": 767910620,
-    "modrinthHash": "379ced3a6efd7e0bc2fc15cda7c0a76719aa522b"
+    "version": "3.9.5+1.20.1",
+    "curseForgeHash": 4253203406,
+    "modrinthHash": "5c4da229c3f6b36356943bc3ef568d96146d2fd5"
   },
   "reliable_replacer-1.9.1-1.20.1-forge.jar": {
     "jarName": "reliable_replacer-1.9.1-1.20.1-forge.jar",
@@ -1681,14 +1689,6 @@
     "version": "18.0.4",
     "curseForgeHash": 2158342034,
     "modrinthHash": "b74cf19aa180a1dcf9e3f079d571c9c160e11ae3"
-  },
-  "sawmill-1.20-1.4.11.jar": {
-    "jarName": "sawmill-1.20-1.4.11.jar",
-    "modId": "sawmill",
-    "name": "Universal Sawmill",
-    "version": "1.20-1.4.11",
-    "curseForgeHash": 3653131389,
-    "modrinthHash": "7d597a52617e775b6e8ae1a371af7e22e4f8bc31"
   },
   "Searchables-forge-1.20.1-1.0.3.jar": {
     "jarName": "Searchables-forge-1.20.1-1.0.3.jar",
@@ -1970,6 +1970,14 @@
     "curseForgeHash": 1441746516,
     "modrinthHash": "9a7f4ffdfe0dfe0a8071ac6501e52b1b4e208758"
   },
+  "trashslot-forge-1.20.1-15.1.5.jar": {
+    "jarName": "trashslot-forge-1.20.1-15.1.5.jar",
+    "modId": "trashslot",
+    "name": "TrashSlot",
+    "version": "15.1.5",
+    "curseForgeHash": 403189694,
+    "modrinthHash": "80cb7633f57f485ccf10b4e9248ee6ce02d0e69e"
+  },
   "treasuredistance-1.20-1.2.jar": {
     "jarName": "treasuredistance-1.20-1.2.jar",
     "modId": "treasuredistance",
@@ -2089,22 +2097,6 @@
     "version": "1.20.1-1.6.0.1",
     "curseForgeHash": 1552879784,
     "modrinthHash": "9f5214d27734a8c433a66579c28322a25a3f8858"
-  },
-  "xaerominimap-forge-1.20.1-26.6.0.jar": {
-    "jarName": "xaerominimap-forge-1.20.1-26.6.0.jar",
-    "modId": "xaerominimap",
-    "name": "Xaero\u0027s Minimap",
-    "version": "26.6.0",
-    "curseForgeHash": 4003633569,
-    "modrinthHash": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa"
-  },
-  "xaeroworldmap-forge-1.20.1-1.47.0.jar": {
-    "jarName": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
-    "modId": "xaeroworldmap",
-    "name": "Xaero\u0027s World Map",
-    "version": "1.47.0",
-    "curseForgeHash": 2128417363,
-    "modrinthHash": "6715c1d3758a3805589d82c41dc581537fe185cd"
   },
   "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar": {
     "jarName": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
