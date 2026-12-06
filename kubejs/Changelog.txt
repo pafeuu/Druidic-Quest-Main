@@ -5698,6 +5698,28 @@ Patch 6.0.0
     -Fixed lack of lang files for custom armor sets
 
 
+# Patch 6.2.0
+
+### Updated Mods:
+    -ReliableReliable
+
+### Removed Mods:
+    -XaeroWorldMap
+    -XaeroMinimap
+    -OpenPartiesAndClaims
+    -UniversalSawmill
+
+### Added Mods:
+    -EmbersAtlas
+    -EmbersTeamsAndClaims
+    -TrashSlot
+
+### Worldgen:
+    -Removed Sulfur Caves
+
+### Quests:
+    -"Harvest your Wheat" now requires 5 wheat instead of 4
+
 
 TODO - Balance Source Alloy tools and armor
 TODO - Add Terra Plate Ponder
