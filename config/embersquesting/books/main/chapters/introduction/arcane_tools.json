@@ -16,7 +16,7 @@
     {
       "tag": "forge:tools/arcane_wood",
       "type": "item",
-      "title": "Any #forge:tools/arcane_wood"
+      "title": "Any Arcane Wood Tool"
     }
   ],
   "rewards": [
@@ -26,7 +26,7 @@
       "type": "item"
     }
   ],
-  "invisible_until_deps_visible": true,
   "progression": "linear",
-  "shape": "circle"
+  "shape": "circle",
+  "invisible_until_deps_visible": true
 }

@@ -16,7 +16,7 @@
   "tasks": [
     {
       "item": "minecraft:wheat",
-      "count": 4,
+      "count": 5,
       "type": "item"
     }
   ],
@@ -27,7 +27,7 @@
       "type": "item"
     }
   ],
-  "invisible_until_deps_visible": true,
   "progression": "linear",
-  "shape": "rsquare"
+  "shape": "rsquare",
+  "invisible_until_deps_visible": true
 }
