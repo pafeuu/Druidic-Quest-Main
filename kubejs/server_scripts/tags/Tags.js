@@ -2,16 +2,16 @@
 
 ServerEvents.tags("item", (event) => {
 
-  event.add("embersquesting:obtainable",["alexsmobs:shrimp_fried_rice","mynethersdelight:plate_of_ghasta_with_cream","create:chocolate_glazed_berries","sophisticatedbackpacks:tank_upgrade"])
+  event.add("embersquesting:obtainable", ["alexsmobs:shrimp_fried_rice", "mynethersdelight:plate_of_ghasta_with_cream", "create:chocolate_glazed_berries", "sophisticatedbackpacks:tank_upgrade"])
   event.removeAllTagsFrom(["ancient_aether:highsproot_wood_wall", "ancient_aether:stripped_sakura_log_wall", "ancient_aether:sakura_log_wall", "ancient_aether:stripped_sakura_wood_wall", "ancient_aether:sakura_wood_wall", "ancient_aether:stripped_highsproot_wood_wall", "ancient_aether:stripped_highsproot_log_wall", "ancient_aether:highsproot_log_wall"])
 
-  event.remove("minecraft:stairs",[
+  event.remove("minecraft:stairs", [
     "kubejs:incomplete_arcane_bricks",
     "kubejs:incomplete_soul_core"
   ])
-  event.add("quark:stone_tool_materials","#minecraft:stone_tool_materials")
+  event.add("quark:stone_tool_materials", "#minecraft:stone_tool_materials")
   event.removeAll('botania:petals')
-  event.add("connectiblechains:chain_connectible",[
+  event.add("connectiblechains:chain_connectible", [
     "#c:chains",
     "#minecraft:walls",
     "#forge:fences",
@@ -20,8 +20,8 @@ ServerEvents.tags("item", (event) => {
   ])
   event.add("forge:stripped_blocks", ["#forge:stripped_logs", "#forge:stripped_wood"])
 
-  event.add("naturesaura_plus:oven_hammer","druidic_quest_core:arcanist_hammer")
-  event.remove("quark:stone_tool_materials","flint")
+  event.add("naturesaura_plus:oven_hammer", "druidic_quest_core:arcanist_hammer")
+  event.remove("quark:stone_tool_materials", "flint")
 
   event.add("forge:stripped_logs", [
     'aether:stripped_skyroot_log',
@@ -100,7 +100,7 @@ ServerEvents.tags("item", (event) => {
   ]);
   event.add("c:barrels/wooden", "#forge:barrels/wooden");
   event.add("c:chests/wooden", "#forge:chests/wooden");
-  
+
   event.add("farmersdelight:offhand_equipment", "#forge:tools/totems");
   event.add("lychee:dispenser_placement", "minecraft:iron_block");
   event.add("aether:treated_as_aether_item", "#forge:tools");
@@ -206,7 +206,7 @@ ServerEvents.tags("item", (event) => {
     "deep_aether:conberry_planks",
     "deep_aether:sunroot_planks"
   ]);
-  
+
   event.add("forge:ingots/andesite_alloy", "create:andesite_alloy");
   event.add("forge:ingots", [
     'irons_spellbooks:arcane_ingot',
@@ -464,7 +464,28 @@ ServerEvents.tags("item", (event) => {
     "#forge:tools/netherite",
   ]);
 
+  event.add("ars_nouveau:archwood_logs", [
+    'ars_nouveau:blue_archwood_log',
+    'ars_nouveau:blue_archwood_wood',
+    'ars_nouveau:red_archwood_log',
+    'ars_nouveau:red_archwood_wood',
+    'ars_nouveau:purple_archwood_log',
+    'ars_nouveau:purple_archwood_wood',
+    'ars_nouveau:green_archwood_log',
+    'ars_nouveau:green_archwood_wood',
+    'ars_nouveau:stripped_blue_archwood_log',
+    'ars_nouveau:stripped_blue_archwood_wood',
+    'ars_nouveau:stripped_green_archwood_log',
+    'ars_nouveau:stripped_green_archwood_wood',
+    'ars_nouveau:stripped_red_archwood_log',
+    'ars_nouveau:stripped_red_archwood_wood',
+    'ars_nouveau:stripped_purple_archwood_log',
+    'ars_nouveau:stripped_purple_archwood_wood'
+  ])
+
   event.add("minecraft:stairs", [
+    "natures_spirit:xeric_thatch_stairs",
+    "#minecraft:concrete_stairs",
     "twigs:cobblestone_brick_stairs",
     "twigs:mossy_cobblestone_brick_stairs",
     "twigs:polished_tuff_stairs",
@@ -690,6 +711,40 @@ ServerEvents.tags("item", (event) => {
     "immersive_weathering:snowy_stone_slab",
     "immersive_weathering:mossy_stone_slab",
     "immersive_weathering:charred_slab",
+    'natures_spirit:kaolin_brick_slab',
+    'natures_spirit:white_kaolin_brick_slab',
+    'natures_spirit:light_gray_kaolin_brick_slab',
+    'natures_spirit:gray_kaolin_brick_slab',
+    'natures_spirit:black_kaolin_brick_slab',
+    'natures_spirit:brown_kaolin_brick_slab',
+    'natures_spirit:red_kaolin_brick_slab',
+    'natures_spirit:orange_kaolin_brick_slab',
+    'natures_spirit:yellow_kaolin_brick_slab',
+    'natures_spirit:lime_kaolin_brick_slab',
+    'natures_spirit:green_kaolin_brick_slab',
+    'natures_spirit:cyan_kaolin_brick_slab',
+    'natures_spirit:light_blue_kaolin_brick_slab',
+    'natures_spirit:blue_kaolin_brick_slab',
+    'natures_spirit:purple_kaolin_brick_slab',
+    'natures_spirit:magenta_kaolin_brick_slab',
+    'natures_spirit:pink_kaolin_brick_slab',
+    'minecraft:white_concrete_slab',
+    'minecraft:light_gray_concrete_slab',
+    'minecraft:gray_concrete_slab',
+    'minecraft:black_concrete_slab',
+    'minecraft:brown_concrete_slab',
+    'minecraft:red_concrete_slab',
+    'minecraft:orange_concrete_slab',
+    'minecraft:yellow_concrete_slab',
+    'minecraft:lime_concrete_slab',
+    'minecraft:green_concrete_slab',
+    'minecraft:cyan_concrete_slab',
+    'minecraft:light_blue_concrete_slab',
+    'minecraft:blue_concrete_slab',
+    'minecraft:purple_concrete_slab',
+    'minecraft:magenta_concrete_slab',
+    'minecraft:pink_concrete_slab',
+    'natures_spirit:xeric_thatch_slab'
   ]);
 
   event.add("minecraft:walls", [
