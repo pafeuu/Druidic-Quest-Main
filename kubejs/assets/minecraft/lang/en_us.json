@@ -1,4 +1,7 @@
 {
   "block.minecraft.chiseled_tuff_bricks": "Chiseled Tuff Pillar",
-  "block.minecraft.stonecutter": "Blockcutter"
+  "block.minecraft.stonecutter": "Blockcutter",
+  "container.stonecutter": "Blockcutter",
+  "stat.minecraft.interact_with_stonecutter": "Interactions with Blockcutter",
+  "subtitles.ui.stonecutter.take_result": "Blockcutter used"
 }
