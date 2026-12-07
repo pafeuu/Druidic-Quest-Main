@@ -443,6 +443,38 @@
     "quark:chiseled_tuff_bricks": {
       "key": "block.quark.chiseled_tuff_bricks",
       "name": "Chiseled Tuff Panel"
+    },
+    "twigs:cracked_polished_tuff_bricks": {
+      "key": "block.twigs.cracked_polished_tuff_bricks",
+      "name": "Cracked Roughly Polished Tuff Bricks"
+    },
+    "twigs:polished_tuff_brick_stairs": {
+      "key": "block.twigs.polished_tuff_brick_stairs",
+      "name": "Roughly Polished Tuff Brick Stairs"
+    },
+    "twigs:polished_tuff_brick_slab": {
+      "key": "block.twigs.polished_tuff_brick_slab",
+      "name": "Roughly Polished Tuff Brick Slab"
+    },
+    "twigs:polished_tuff": {
+      "key": "block.twigs.polished_tuff",
+      "name": "Roughly Polished Tuff"
+    },
+    "twigs:polished_tuff_brick_wall": {
+      "key": "block.twigs.polished_tuff_brick_wall",
+      "name": "Roughly Polished Tuff Brick Wall"
+    },
+    "twigs:polished_tuff_bricks": {
+      "key": "block.twigs.polished_tuff_bricks",
+      "name": "Roughly Polished Tuff Bricks"
+    },
+    "twigs:polished_tuff_slab": {
+      "key": "block.twigs.polished_tuff_slab",
+      "name": "Roughly Polished Tuff Slab"
+    },
+    "twigs:polished_tuff_stairs": {
+      "key": "block.twigs.polished_tuff_stairs",
+      "name": "Roughly Polished Tuff Stairs"
     }
   }
 }

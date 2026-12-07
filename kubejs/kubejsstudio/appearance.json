@@ -475,6 +475,26 @@
     "twigs:polished_tuff_stairs": {
       "key": "block.twigs.polished_tuff_stairs",
       "name": "Roughly Polished Tuff Stairs"
+    },
+    "crafting_on_a_stick:stonecutter": {
+      "key": "item.crafting_on_a_stick.stonecutter",
+      "name": "Blockcutter on a Stick"
+    },
+    "minecraft:stonecutter": {
+      "key": "block.minecraft.stonecutter",
+      "name": "Blockcutter"
+    },
+    "sophisticatedbackpacks:stonecutter_upgrade": {
+      "key": "item.sophisticatedbackpacks.stonecutter_upgrade",
+      "name": "Blockcutter Upgrade"
+    },
+    "sophisticatedstorage:stonecutter_upgrade": {
+      "key": "item.sophisticatedstorage.stonecutter_upgrade",
+      "name": "Blockcutter Upgrade"
+    },
+    "starbunclemania:stonecutting_wixie_cauldron": {
+      "key": "block.starbunclemania.stonecutting_wixie_cauldron",
+      "name": "Wixie's Blockcutter"
     }
   }
 }
