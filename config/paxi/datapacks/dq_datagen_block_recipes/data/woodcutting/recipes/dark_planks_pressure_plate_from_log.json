@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "twilightforest:dark_logs"
+	},
+	"result": "twilightforest:dark_pressure_plate"
+}

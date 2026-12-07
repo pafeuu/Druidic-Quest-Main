@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "twilightforest:twilight_oak_logs"
+	},
+	"result": "twilightforest:twilight_oak_fence_gate"
+}

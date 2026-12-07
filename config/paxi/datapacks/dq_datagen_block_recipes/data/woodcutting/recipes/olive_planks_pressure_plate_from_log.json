@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "natures_spirit:olive_logs"
+	},
+	"result": "natures_spirit:olive_pressure_plate"
+}

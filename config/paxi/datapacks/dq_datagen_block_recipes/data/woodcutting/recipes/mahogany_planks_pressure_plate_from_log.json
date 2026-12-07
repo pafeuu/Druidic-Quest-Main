@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "natures_spirit:mahogany_logs"
+	},
+	"result": "natures_spirit:mahogany_pressure_plate"
+}

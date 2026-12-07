@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "natures_spirit:coconut_logs"
+	},
+	"result": "natures_spirit:coconut_fence_gate"
+}

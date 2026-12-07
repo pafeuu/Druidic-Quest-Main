@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "twilightforest:time_logs"
+	},
+	"result": "twilightforest:time_fence_gate"
+}

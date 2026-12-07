@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "twilightforest:twilight_oak_logs"
+	},
+	"result": "twilightforest:twilight_oak_door"
+}

@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "natures_spirit:willow_logs"
+	},
+	"result": "natures_spirit:willow_fence_gate"
+}

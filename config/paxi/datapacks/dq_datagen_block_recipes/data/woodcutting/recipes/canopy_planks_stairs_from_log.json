@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "twilightforest:canopy_logs"
+	},
+	"result": "twilightforest:canopy_stairs"
+}

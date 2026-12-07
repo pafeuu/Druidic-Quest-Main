@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "deep_aether:cruderoot_logs"
+	},
+	"result": "deep_aether:cruderoot_fence_gate"
+}

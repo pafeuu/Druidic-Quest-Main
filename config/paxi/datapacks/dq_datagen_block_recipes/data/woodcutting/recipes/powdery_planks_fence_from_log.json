@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "mynethersdelight:powdery_logs"
+	},
+	"result": "mynethersdelight:powdery_fence"
+}

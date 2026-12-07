@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "deep_aether:conberry_logs"
+	},
+	"result": "deep_aether:conberry_pressure_plate"
+}

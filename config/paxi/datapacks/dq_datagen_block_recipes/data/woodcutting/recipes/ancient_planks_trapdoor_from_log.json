@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "quark:ancient_logs"
+	},
+	"result": "quark:ancient_trapdoor"
+}

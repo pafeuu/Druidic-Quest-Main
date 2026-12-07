@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "minecraft:poplar_logs"
+	},
+	"result": "minecraft:poplar_fence_gate"
+}

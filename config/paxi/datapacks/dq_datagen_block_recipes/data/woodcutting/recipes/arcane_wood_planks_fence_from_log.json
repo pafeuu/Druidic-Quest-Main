@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "wizards_reborn:arcane_wood_logs"
+	},
+	"result": "wizards_reborn:arcane_wood_fence"
+}

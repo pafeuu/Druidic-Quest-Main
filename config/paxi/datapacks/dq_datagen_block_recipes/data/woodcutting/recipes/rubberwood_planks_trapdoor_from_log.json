@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "thermal:rubberwood_logs"
+	},
+	"result": "thermal:rubberwood_trapdoor"
+}

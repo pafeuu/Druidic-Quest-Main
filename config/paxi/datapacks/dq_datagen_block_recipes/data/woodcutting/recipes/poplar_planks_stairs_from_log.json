@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "minecraft:poplar_logs"
+	},
+	"result": "minecraft:poplar_stairs"
+}

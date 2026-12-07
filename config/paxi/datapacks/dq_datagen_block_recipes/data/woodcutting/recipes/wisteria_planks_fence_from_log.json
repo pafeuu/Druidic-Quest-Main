@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:wisteria_logs"
+	},
+	"result": "natures_spirit:wisteria_fence"
+}

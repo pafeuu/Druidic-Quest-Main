@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "deep_aether:conberry_logs"
+	},
+	"result": "deep_aether:conberry_stairs"
+}

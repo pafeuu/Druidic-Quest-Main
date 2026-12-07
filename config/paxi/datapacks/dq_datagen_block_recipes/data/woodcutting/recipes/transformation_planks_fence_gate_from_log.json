@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "twilightforest:transformation_logs"
+	},
+	"result": "twilightforest:transformation_fence_gate"
+}

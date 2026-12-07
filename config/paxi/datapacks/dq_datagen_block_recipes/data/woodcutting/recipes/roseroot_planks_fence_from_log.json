@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "deep_aether:roseroot_logs"
+	},
+	"result": "deep_aether:roseroot_fence"
+}
