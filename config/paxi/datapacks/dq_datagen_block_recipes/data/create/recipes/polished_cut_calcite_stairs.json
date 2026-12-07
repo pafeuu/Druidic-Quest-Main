@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "create:polished_cut_calcite"
+		}
+	},
+	"result": {
+		"item": "create:polished_cut_calcite_stairs",
+		"count": 4
+	}
+}

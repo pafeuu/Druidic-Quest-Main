@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "create:cut_scorchia"
+		}
+	},
+	"result": {
+		"item": "create:cut_scorchia_stairs",
+		"count": 4
+	}
+}

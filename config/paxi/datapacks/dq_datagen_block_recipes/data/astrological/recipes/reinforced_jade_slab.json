@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "astrological:reinforced_jade"
+		}
+	},
+	"result": {
+		"item": "astrological:reinforced_jade_slab",
+		"count": 4
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "create:cut_veridium"
+		}
+	},
+	"result": {
+		"item": "create:cut_veridium_slab",
+		"count": 4
+	}
+}

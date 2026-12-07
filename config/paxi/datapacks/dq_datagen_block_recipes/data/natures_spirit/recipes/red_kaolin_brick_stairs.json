@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:red_kaolin_bricks"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:red_kaolin_brick_stairs",
+		"count": 4
+	}
+}

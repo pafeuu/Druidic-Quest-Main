@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "wizards_reborn:chiseled_wisestone"
+		}
+	},
+	"result": {
+		"item": "wizards_reborn:chiseled_wisestone_stairs",
+		"count": 4
+	}
+}

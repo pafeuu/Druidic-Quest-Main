@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:nimbus"
+		}
+	},
+	"result": {
+		"item": "deep_aether:nimbus_stairs",
+		"count": 4
+	}
+}

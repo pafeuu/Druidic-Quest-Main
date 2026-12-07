@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:light_gray_kaolin"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:light_gray_kaolin_stairs",
+		"count": 4
+	}
+}

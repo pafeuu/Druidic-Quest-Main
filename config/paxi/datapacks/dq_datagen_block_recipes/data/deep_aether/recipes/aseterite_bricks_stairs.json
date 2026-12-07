@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:aseterite_brickss"
+		}
+	},
+	"result": {
+		"item": "deep_aether:aseterite_bricks_stairs",
+		"count": 4
+	}
+}

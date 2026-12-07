@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "quark:purple_shingles"
+		}
+	},
+	"result": {
+		"item": "quark:purple_shingles_stairs",
+		"count": 4
+	}
+}

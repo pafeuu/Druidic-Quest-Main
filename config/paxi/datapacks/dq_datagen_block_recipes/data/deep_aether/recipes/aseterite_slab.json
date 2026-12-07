@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:aseterite"
+		}
+	},
+	"result": {
+		"item": "deep_aether:aseterite_slab",
+		"count": 4
+	}
+}

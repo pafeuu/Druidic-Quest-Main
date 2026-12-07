@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "botania:polished_livingrock"
+		}
+	},
+	"result": {
+		"item": "botania:polished_livingrock_stairs",
+		"count": 4
+	}
+}

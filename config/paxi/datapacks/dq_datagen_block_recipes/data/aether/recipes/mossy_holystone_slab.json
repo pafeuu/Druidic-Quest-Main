@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "aether:mossy_holystone"
+		}
+	},
+	"result": {
+		"item": "aether:mossy_holystone_slab",
+		"count": 4
+	}
+}

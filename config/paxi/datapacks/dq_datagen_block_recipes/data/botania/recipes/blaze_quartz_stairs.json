@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "botania:blaze_quartz"
+		}
+	},
+	"result": {
+		"item": "botania:blaze_quartz_stairs",
+		"count": 4
+	}
+}

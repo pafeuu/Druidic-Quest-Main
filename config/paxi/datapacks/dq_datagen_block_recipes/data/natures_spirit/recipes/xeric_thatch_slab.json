@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:xeric_thatch"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:xeric_thatch_slab",
+		"count": 4
+	}
+}

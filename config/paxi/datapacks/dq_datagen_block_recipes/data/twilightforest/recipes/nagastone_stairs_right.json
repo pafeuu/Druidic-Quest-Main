@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "twilightforest:nagastone_right"
+		}
+	},
+	"result": {
+		"item": "twilightforest:nagastone_stairs_right",
+		"count": 4
+	}
+}

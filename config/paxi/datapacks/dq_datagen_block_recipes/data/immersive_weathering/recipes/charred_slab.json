@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "immersive_weathering:charred"
+		}
+	},
+	"result": {
+		"item": "immersive_weathering:charred_slab",
+		"count": 4
+	}
+}

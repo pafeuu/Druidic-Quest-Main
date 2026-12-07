@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:polished_clorite"
+		}
+	},
+	"result": {
+		"item": "deep_aether:polished_clorite_slab",
+		"count": 4
+	}
+}

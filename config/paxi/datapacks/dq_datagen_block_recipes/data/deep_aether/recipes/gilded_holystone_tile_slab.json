@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:gilded_holystone_tile"
+		}
+	},
+	"result": {
+		"item": "deep_aether:gilded_holystone_tile_slab",
+		"count": 4
+	}
+}

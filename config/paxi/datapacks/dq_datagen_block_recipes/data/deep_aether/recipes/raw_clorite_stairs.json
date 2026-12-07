@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:raw_clorite"
+		}
+	},
+	"result": {
+		"item": "deep_aether:raw_clorite_stairs",
+		"count": 4
+	}
+}

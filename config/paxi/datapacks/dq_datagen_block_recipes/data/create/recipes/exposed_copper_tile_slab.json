@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "create:exposed_copper_tile"
+		}
+	},
+	"result": {
+		"item": "create:exposed_copper_tile_slab",
+		"count": 4
+	}
+}

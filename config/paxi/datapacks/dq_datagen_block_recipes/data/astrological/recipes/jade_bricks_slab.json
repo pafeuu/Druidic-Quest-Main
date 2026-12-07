@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "astrological:jade_brickss"
+		}
+	},
+	"result": {
+		"item": "astrological:jade_bricks_slab",
+		"count": 4
+	}
+}

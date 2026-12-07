@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "quark:permafrost"
+		}
+	},
+	"result": {
+		"item": "quark:permafrost_slab",
+		"count": 4
+	}
+}

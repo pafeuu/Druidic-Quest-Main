@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:yellow_chalk"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:yellow_chalk_stairs",
+		"count": 4
+	}
+}

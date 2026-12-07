@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "quark:raw_copper_bricks"
+		}
+	},
+	"result": {
+		"item": "quark:raw_copper_bricks_slab",
+		"count": 4
+	}
+}

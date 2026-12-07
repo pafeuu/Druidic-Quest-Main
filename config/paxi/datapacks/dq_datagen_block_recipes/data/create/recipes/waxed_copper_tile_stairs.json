@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "create:waxed_copper_tile"
+		}
+	},
+	"result": {
+		"item": "create:waxed_copper_tile_stairs",
+		"count": 4
+	}
+}

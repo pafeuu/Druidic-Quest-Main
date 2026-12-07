@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "twilightforest:encased_castle_bricks"
+		}
+	},
+	"result": {
+		"item": "twilightforest:encased_castle_brick_stairs",
+		"count": 4
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "twilightforest:mangrove_logs"
+	},
+	"result": "twilightforest:mangrove_planks"
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "create:polished_cut_scoria"
+		}
+	},
+	"result": {
+		"item": "create:polished_cut_scoria_stairs",
+		"count": 4
+	}
+}

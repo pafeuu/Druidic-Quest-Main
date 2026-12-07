@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "mynethersdelight:powdery_mosaic"
+		}
+	},
+	"result": {
+		"item": "mynethersdelight:powdery_mosaic_stairs",
+		"count": 4
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "quark:limestone_bricks"
+		}
+	},
+	"result": {
+		"item": "quark:limestone_bricks_stairs",
+		"count": 4
+	}
+}

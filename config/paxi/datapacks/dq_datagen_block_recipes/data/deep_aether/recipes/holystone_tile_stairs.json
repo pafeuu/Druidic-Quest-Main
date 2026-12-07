@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "deep_aether:holystone_tile"
+		}
+	},
+	"result": {
+		"item": "deep_aether:holystone_tile_stairs",
+		"count": 4
+	}
+}

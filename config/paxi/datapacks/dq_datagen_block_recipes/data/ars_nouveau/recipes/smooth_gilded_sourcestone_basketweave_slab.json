@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "ars_nouveau:smooth_gilded_sourcestone_basketweave"
+		}
+	},
+	"result": {
+		"item": "ars_nouveau:smooth_gilded_sourcestone_basketweave_slab",
+		"count": 4
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"# ",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "natures_spirit:chert"
+		}
+	},
+	"result": {
+		"item": "natures_spirit:chert_stairs",
+		"count": 4
+	}
+}

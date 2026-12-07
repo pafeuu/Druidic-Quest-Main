@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "botania:metamorphic_taiga_cobblestone"
+		}
+	},
+	"result": {
+		"item": "botania:metamorphic_taiga_cobblestone_slab",
+		"count": 4
+	}
+}
