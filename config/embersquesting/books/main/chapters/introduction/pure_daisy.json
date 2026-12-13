@@ -2,7 +2,15 @@
   "title": "Pure Daisy",
   "description": [
     "Magic Wood",
-    "The Pure Daisy will convert placed logs around it (including diagonally) into arcane wood logs after 1 minute."
+    "The Pure Daisy will convert placed logs around it (including diagonally) into arcane wood logs after 1 minute.",
+    "",
+    {
+      "recipe": {
+        "id": "botania:pure_daisy/livingwood",
+        "category": "botania:pure_daisy"
+      },
+      "type": "recipe"
+    }
   ],
   "icon": "botania:pure_daisy",
   "x": 19,
@@ -34,7 +42,7 @@
       "type": "item"
     }
   ],
-  "invisible_until_deps_visible": true,
   "progression": "linear",
-  "shape": "rsquare"
+  "shape": "rsquare",
+  "invisible_until_deps_visible": true
 }
