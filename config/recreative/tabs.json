@@ -181,7 +181,8 @@
       "minecraft:combat",
       "alexsmobs:alexsmobs",
       "thermal:thermal.tools",
-      "minecraft:natural_blocks"
+      "minecraft:natural_blocks",
+      "sawmill_on_a_stick:sawmill_on_a_stick_tab"
     ]
   },
   {
@@ -6393,8 +6394,61 @@
       "comforts:hammock_green",
       "comforts:hammock_red",
       "comforts:hammock_black",
-      "minecraft:crying_obsidian",
-      "rubinated_nether:bleeding_obsidian"
+      "minecraft:copper_golem_statue",
+      "minecraft:weathered_copper_golem_statue",
+      "minecraft:exposed_copper_golem_statue",
+      "minecraft:oxidized_copper_golem_statue",
+      "minecraft:waxed_copper_golem_statue",
+      "minecraft:waxed_weathered_copper_golem_statue",
+      "minecraft:waxed_exposed_copper_golem_statue",
+      "minecraft:waxed_oxidized_copper_golem_statue",
+      "irons_lib:player_statue",
+      "alexsmobs:straddlite_block",
+      "alexsmobs:leafcutter_anthill",
+      "alexsmobs:leafcutter_ant_chamber",
+      "alexsmobs:rainbow_glass",
+      "alexsmobs:bison_fur_block",
+      "alexsmobs:bison_carpet",
+      "alexsmobs:ender_residue",
+      "alexsmobs:banana_slug_slime_block",
+      "alexsmobs:crystalized_banana_slug_mucus",
+      "ancient_aether:ancient_obelisk",
+      "ancient_aether:powered_obelisk",
+      "ancient_aether:holystone_vase",
+      "ancient_aether:mossy_holystone_vase",
+      "ancient_aether:frozen_holystone_vase",
+      "ancient_aether:sentry_vase",
+      "ancient_aether:angelic_vase",
+      "ancient_aether:hellfire_vase",
+      "ancient_aether:aerogetic_vase",
+      "botania:abstruse_platform",
+      "botania:spectral_platform",
+      "deep_aether:squall_block",
+      "minecraft:big_dripleaf",
+      "naturesaura:ancient_log",
+      "naturesaura:ancient_bark",
+      "naturesaura:ancient_planks",
+      "naturesaura:ancient_stairs",
+      "naturesaura:ancient_slab",
+      "naturesaura:gold_powder",
+      "naturesaura:infused_stone",
+      "naturesaura:infused_stairs",
+      "naturesaura:infused_slab",
+      "naturesaura:infused_brick",
+      "naturesaura:infused_brick_stairs",
+      "naturesaura:infused_brick_slab",
+      "naturesaura:infused_iron_block",
+      "naturesaura:nether_wart_mushroom",
+      "naturesaura:tainted_gold_block",
+      "naturesaura:nether_grass",
+      "naturesaura:lower_limiter",
+      "naturesaura:sky_ingot_block",
+      "naturesaura:depth_ingot_block",
+      "deep_aether:mossy_holystone_brick_slab",
+      "deep_aether:mossy_holystone_brick_stairs",
+      "deep_aether:mossy_holystone_brick_wall",
+      "deep_aether:mossy_holystone_bricks",
+      "deep_aether:mossy_holystone_tile_slab"
     ],
     "order": []
   },
@@ -7610,7 +7664,22 @@
       "farmersdelight:cabbage",
       "farmersdelight:tomato",
       "farmersdelight:onion",
-      "farmersdelight:fried_egg"
+      "farmersdelight:fried_egg",
+      "create:dough",
+      "create:blaze_cake",
+      "create:bar_of_chocolate",
+      "create:sweet_roll",
+      "create:chocolate_glazed_berries",
+      "create:honeyed_apple",
+      "create:builders_tea",
+      "irons_spellbooks:prepared_ice_spider_egg",
+      "wizards_reborn:mor",
+      "wizards_reborn:elder_mor",
+      "wizards_reborn:pitcher_dew",
+      "wizards_reborn:pitcher_turnip",
+      "wizards_reborn:underground_grape",
+      "alexsmobs:boiled_emu_egg",
+      "wizards_reborn:feral_fruit"
     ],
     "order": []
   },
@@ -8253,113 +8322,73 @@
       "botania:avatar",
       "botania:cocoon",
       "minecraft:spawner",
-      "rubinated_nether:ruby_brazier",
-      "irons_spellbooks:bone_vault",
-      "irons_spellbooks:cinderous_vault",
-      "botania:pure_daisy",
-      "botania:floating_pure_daisy",
-      "botania:manastar",
-      "botania:floating_manastar",
-      "botania:hydroangeas",
-      "botania:floating_hydroangeas",
-      "botania:endoflame",
-      "botania:floating_endoflame",
-      "botania:thermalily",
-      "botania:floating_thermalily",
-      "botania:rosa_arcana",
-      "botania:floating_rosa_arcana",
-      "botania:munchdew",
-      "botania:floating_munchdew",
-      "botania:entropinnyum",
-      "botania:floating_entropinnyum",
-      "botania:kekimurus",
-      "botania:floating_kekimurus",
-      "botania:gourmaryllis",
-      "botania:floating_gourmaryllis",
-      "botania:narslimmus",
-      "botania:floating_narslimmus",
-      "botania:spectrolus",
-      "botania:floating_spectrolus",
-      "botania:dandelifeon",
-      "botania:floating_dandelifeon",
-      "botania:rafflowsia",
-      "botania:floating_rafflowsia",
-      "botania:shulk_me_not",
-      "botania:floating_shulk_me_not",
-      "botania:bellethorn",
-      "botania:bellethorn_chibi",
-      "botania:floating_bellethorn",
-      "botania:floating_bellethorn_chibi",
-      "botania:bergamute",
-      "botania:floating_bergamute",
-      "botania:dreadthorn",
-      "botania:floating_dreadthorn",
-      "botania:heisei_dream",
-      "botania:floating_heisei_dream",
-      "botania:tigerseye",
-      "botania:floating_tigerseye",
-      "botania:jaded_amaranthus",
-      "botania:floating_jaded_amaranthus",
-      "botania:orechid",
-      "botania:floating_orechid",
-      "botania:fallen_kanade",
-      "botania:floating_fallen_kanade",
-      "botania:exoflame",
-      "botania:floating_exoflame",
-      "botania:agricarnation",
-      "botania:agricarnation_chibi",
-      "botania:floating_agricarnation",
-      "botania:floating_agricarnation_chibi",
-      "botania:hopperhock",
-      "botania:hopperhock_chibi",
-      "botania:floating_hopperhock",
-      "botania:floating_hopperhock_chibi",
-      "botania:tangleberrie",
-      "botania:tangleberrie_chibi",
-      "botania:floating_tangleberrie",
-      "botania:floating_tangleberrie_chibi",
-      "botania:jiyuulia",
-      "botania:jiyuulia_chibi",
-      "botania:floating_jiyuulia",
-      "botania:floating_jiyuulia_chibi",
-      "botania:rannuncarpus",
-      "botania:rannuncarpus_chibi",
-      "botania:floating_rannuncarpus",
-      "botania:floating_rannuncarpus_chibi",
-      "botania:hyacidus",
-      "botania:floating_hyacidus",
-      "botania:pollidisiac",
-      "botania:floating_pollidisiac",
-      "botania:clayconia",
-      "botania:clayconia_chibi",
-      "botania:floating_clayconia",
-      "botania:floating_clayconia_chibi",
-      "botania:loonium",
-      "botania:floating_loonium",
-      "botania:daffomill",
-      "botania:floating_daffomill",
-      "botania:vinculotus",
-      "botania:floating_vinculotus",
-      "botania:spectranthemum",
-      "botania:floating_spectranthemum",
-      "botania:medumone",
-      "botania:floating_medumone",
-      "botania:marimorphosis",
-      "botania:marimorphosis_chibi",
-      "botania:floating_marimorphosis",
-      "botania:floating_marimorphosis_chibi",
-      "botania:bubbell",
-      "botania:bubbell_chibi",
-      "botania:floating_bubbell",
-      "botania:floating_bubbell_chibi",
-      "botania:solegnolia",
-      "botania:solegnolia_chibi",
-      "botania:floating_solegnolia",
-      "botania:floating_solegnolia_chibi",
-      "botania:orechid_ignem",
-      "botania:floating_orechid_ignem",
-      "botania:labellia",
-      "botania:floating_labellia"
+      "naturesaura:nature_altar",
+      "naturesaura:wood_stand",
+      "naturesaura:furnace_heater",
+      "naturesaura:aura_detector",
+      "naturesaura:conversion_catalyst",
+      "naturesaura:crushing_catalyst",
+      "naturesaura:flower_generator",
+      "naturesaura:placer",
+      "naturesaura:hopper_upgrade",
+      "naturesaura:field_creator",
+      "naturesaura:oak_generator",
+      "naturesaura:offering_table",
+      "naturesaura:pickup_stopper",
+      "naturesaura:spawn_lamp",
+      "naturesaura:animal_generator",
+      "naturesaura:grated_chute",
+      "naturesaura:animal_spawner",
+      "naturesaura:auto_crafter",
+      "naturesaura:moss_generator",
+      "naturesaura:time_changer",
+      "naturesaura:generator_limit_remover",
+      "naturesaura:powder_placer",
+      "naturesaura:firework_generator",
+      "naturesaura:projectile_generator",
+      "naturesaura:blast_furnace_booster",
+      "naturesaura:animal_container",
+      "naturesaura:snow_creator",
+      "naturesaura:item_distributor",
+      "naturesaura:chorus_generator",
+      "naturesaura:aura_timer",
+      "naturesaura:slime_split_generator",
+      "naturesaura:spring",
+      "naturesaura:weather_changer",
+      "naturesaura:chunk_loader",
+      "botania:mana_spreader",
+      "botania:redstone_spreader",
+      "botania:elven_spreader",
+      "botania:gaia_spreader",
+      "botania:alchemy_catalyst",
+      "botania:conjuration_catalyst",
+      "naturesaura_plus:auric_oven_brick",
+      "alexsmobs:gustmaker",
+      "supplementaries:pedestal",
+      "supplementaries:blackboard",
+      "supplementaries:notice_board",
+      "irons_spellbooks:pedestal",
+      "thermal:lightning_tnt",
+      "thermal:nuke_tnt",
+      "thermal:phyto_tnt",
+      "thermal:earth_tnt",
+      "thermal:ice_tnt",
+      "thermal:ender_tnt",
+      "minecraft:oak_button",
+      "minecraft:stone_button",
+      "quark:gold_button",
+      "quark:iron_button",
+      "minecraft:oak_pressure_plate",
+      "minecraft:stone_pressure_plate",
+      "minecraft:light_weighted_pressure_plate",
+      "minecraft:heavy_weighted_pressure_plate",
+      "quark:obsidian_pressure_plate",
+      "minecraft:sculk_sensor",
+      "minecraft:calibrated_sculk_sensor",
+      "minecraft:sculk_shrieker",
+      "minecraft:daylight_detector",
+      "supplementaries:wind_vane",
+      "quark:ender_watcher"
     ],
     "order": []
   },
@@ -8910,6 +8939,86 @@
       {
         "item": "wizards_reborn:innocent_wood_hoe",
         "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_pickaxe",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_axe",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_shovel",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_hoe",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "naturesaura:sky_pickaxe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:sky_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:sky_shovel",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:sky_hoe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:depth_pickaxe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:depth_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:depth_shovel",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:depth_hoe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "minecraft:copper_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "minecraft:copper_pickaxe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "minecraft:copper_shovel",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "minecraft:copper_hoe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:infused_iron_pickaxe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:infused_iron_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:infused_iron_shovel",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:infused_iron_hoe",
+        "nbt": "{Damage:0}"
       }
     ],
     "order": []
@@ -9675,7 +9784,11 @@
       "deep_aether:short_golden_grass",
       "deep_aether:medium_golden_grass",
       "deep_aether:tall_golden_grass",
-      "minecraft:glow_lichen"
+      "naturesaura:aura_bloom",
+      "naturesaura:aura_cactus",
+      "naturesaura:warped_aura_mushroom",
+      "naturesaura:crimson_aura_mushroom",
+      "naturesaura:aura_mushroom"
     ],
     "order": []
   },
@@ -10265,7 +10378,32 @@
       "ars_nouveau:amulet_of_mana_boost",
       "ars_nouveau:amulet_of_mana_regen",
       "ars_nouveau:dull_trinket",
-      "create:goggles"
+      "create:goggles",
+      "rubinated_nether:ruby_lens",
+      "twilightforest:charm_of_life_1",
+      "twilightforest:charm_of_life_2",
+      "naturesaura:eye",
+      "naturesaura:eye_improved",
+      "naturesaura:aura_cache",
+      {
+        "item": "naturesaura:aura_cache",
+        "nbt": "{aura:400000}"
+      },
+      "naturesaura:aura_trove",
+      {
+        "item": "naturesaura:aura_trove",
+        "nbt": "{aura:1200000}"
+      },
+      "naturesaura:shockwave_creator",
+      "naturesaura:death_ring",
+      {
+        "item": "naturesaura_plus:aura_mana_holder",
+        "nbt": "{displayMode:\"aura\"}"
+      },
+      {
+        "item": "naturesaura_plus:aura_mana_holder",
+        "nbt": "{aura:1200000,creative:1b,displayMode:\"aura\",mana:2000000}"
+      }
     ],
     "order": []
   },
@@ -10722,6 +10860,46 @@
       },
       {
         "item": "wizards_reborn:arcane_gold_sword",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_axe",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "naturesaura:depth_sword",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:sky_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:depth_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:infused_iron_sword",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:sky_sword",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_sword",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "minecraft:copper_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "naturesaura:infused_iron_axe",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_knife",
         "nbt": "{Damage:0,arcaneEnchantments:{}}"
       }
     ],
@@ -11351,7 +11529,79 @@
       "farmersdelight:milk_bottle",
       "farmersdelight:hot_cocoa",
       "farmersdelight:apple_cider",
-      "farmersdelight:melon_juice"
+      "farmersdelight:melon_juice",
+      {
+        "item": "wizards_reborn:sweet_berries_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:sweet_berries_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:glow_berries_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:glow_berries_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:underground_grape_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:underground_grape_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:pitcher_dew_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:pitcher_dew_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:shiny_clover_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:shiny_clover_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:mor_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:mor_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:elder_mor_jam_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:elder_mor_jam_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:honey_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:honey_flask",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:chocolate_vial",
+        "nbt": "{uses:0}"
+      },
+      {
+        "item": "wizards_reborn:chocolate_flask",
+        "nbt": "{uses:0}"
+      }
     ],
     "order": []
   },
@@ -11928,23 +12178,101 @@
       "wizards_reborn:innocent_wood_smoking_pipe",
       "wizards_reborn:bamboo_smoking_pipe",
       "wizards_reborn:cork_bamboo_smoking_pipe",
-      "botania:horn_grass",
-      "botania:horn_leaves",
-      "botania:horn_snow",
-      "botania:vine_ball",
-      "botania:open_bucket",
-      "botania:spawner_mover",
-      "botania:ender_hand",
-      "botania:crafting_halo",
-      "botania:auto_crafting_halo",
-      "botania:flower_bag",
-      "botania:black_hole_talisman",
-      "botania:slime_bottle",
-      "botania:sextant",
-      "botania:astrolabe",
       "botania:bauble_box",
-      "botania:virus_necrodermal",
-      "botania:virus_nullodermal"
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:11,color2:10}"
+      },
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:0,color2:3}"
+      },
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:3,color2:6}"
+      },
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:14,color2:14}"
+      },
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:5,color2:4}"
+      },
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:6,color2:0}"
+      },
+      {
+        "item": "botania:twig_wand",
+        "nbt": "{color1:6,color2:7}"
+      },
+      "torchmaster:frozen_pearl",
+      "waystones:return_scroll",
+      "waystones:bound_scroll",
+      "waystones:warp_scroll",
+      {
+        "item": "waystones:warp_stone",
+        "nbt": "{Damage:0}"
+      },
+      "quark:bottled_cloud",
+      "supplementaries:soap",
+      "minecraft:fire_charge",
+      "minecraft:bone_meal",
+      "minecraft:writable_book",
+      "quark:diamond_heart",
+      "quark:soul_bead",
+      "minecraft:ender_pearl",
+      "minecraft:ender_eye",
+      {
+        "item": "minecraft:firework_rocket",
+        "nbt": "{Fireworks:{Flight:1b}}"
+      },
+      {
+        "item": "minecraft:firework_rocket",
+        "nbt": "{Fireworks:{Flight:2b}}"
+      },
+      {
+        "item": "minecraft:firework_rocket",
+        "nbt": "{Fireworks:{Flight:3b}}"
+      },
+      "supplementaries:confetti_popper",
+      "solcarrot:food_book",
+      "alexsmobs:chorus_on_a_stick",
+      "naturesaura:range_visualizer",
+      "naturesaura:fortress_finder",
+      "naturesaura:end_city_finder",
+      "naturesaura:outpost_finder",
+      "naturesaura:pet_reviver",
+      "naturesaura:netherite_finder",
+      {
+        "item": "wizards_reborn:arcane_wood_fishing_rod",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_shears",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      "alexsmobs:maraca",
+      {
+        "item": "alexsmobs:echolocator",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "alexsmobs:endolocator",
+        "nbt": "{Damage:0}"
+      },
+      "alexsmobs:falconry_glove",
+      "alexsmobs:squid_grapple",
+      {
+        "item": "alexsmobs:pupfish_locator",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "patchouli:guide_book",
+        "nbt": "{\"patchouli:book\":\"naturesaura:book\"}"
+      },
+      "naturesaura:color_changer"
     ],
     "order": []
   },
@@ -11957,11 +12285,15 @@
     "icon": "minecraft:shield",
     "remove_items": [],
     "add_items": [
+      "druidic_quest_core:primitive_shield",
+      {
+        "item": "minecraft:shield",
+        "nbt": "{Damage:0}"
+      },
       {
         "item": "twilightforest:knightmetal_shield",
         "nbt": "{Damage:0}"
       },
-      "druidic_quest_core:primitive_shield",
       "kubejs:roadrunner_totem",
       "kubejs:bunny_totem",
       "kubejs:tiger_totem",
@@ -11979,7 +12311,8 @@
       "kubejs:metal_crucifix",
       "kubejs:bejeweled_crucifix",
       "wizards_reborn:arcane_wood_cane",
-      "create:extendo_grip"
+      "create:extendo_grip",
+      "minecraft:totem_of_undying"
     ],
     "order": []
   },
@@ -12962,6 +13295,54 @@
       {
         "item": "minecraft:elytra",
         "nbt": "{Damage:0}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_helmet",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_chestplate",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_leggings",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_gold_boots",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_fortress_helmet",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_fortress_chestplate",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_fortress_leggings",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_fortress_boots",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:inventor_wizard_hat",
+        "nbt": "{arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:inventor_wizard_costume",
+        "nbt": "{arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:inventor_wizard_trousers",
+        "nbt": "{arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:inventor_wizard_boots",
+        "nbt": "{arcaneEnchantments:{}}"
       }
     ],
     "order": []
@@ -14416,22 +14797,6 @@
       "twilightforest:borer_essence",
       "twilightforest:carminite",
       "twilightforest:tower_key",
-      "botania:rune_water",
-      "botania:rune_fire",
-      "botania:rune_earth",
-      "botania:rune_air",
-      "botania:rune_spring",
-      "botania:rune_summer",
-      "botania:rune_autumn",
-      "botania:rune_winter",
-      "botania:rune_mana",
-      "botania:rune_lust",
-      "botania:rune_gluttony",
-      "botania:rune_greed",
-      "botania:rune_sloth",
-      "botania:rune_wrath",
-      "botania:rune_envy",
-      "botania:rune_pride",
       "alexsmobs:bear_fur",
       "alexsmobs:roadrunner_feather",
       "twilightforest:torchberries",
@@ -14443,7 +14808,190 @@
       "wizards_reborn:innocent_wood_branch",
       "wizards_reborn:alchemy_vial",
       "wizards_reborn:alchemy_flask",
-      "wizards_reborn:alchemy_bottle"
+      "wizards_reborn:alchemy_bottle",
+      "aether:ambrosium_shard",
+      "aether:swet_ball",
+      "minecraft:redstone",
+      "wizards_reborn:arcanum_seed",
+      "wizards_reborn:earth_crystal_seed",
+      "wizards_reborn:water_crystal_seed",
+      "wizards_reborn:air_crystal_seed",
+      "wizards_reborn:fire_crystal_seed",
+      "wizards_reborn:void_crystal_seed",
+      {
+        "item": "wizards_reborn:fractured_earth_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:fractured_water_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:fractured_air_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:fractured_fire_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:fractured_void_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:earth_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:water_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:air_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:fire_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:void_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:faceted_earth_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:faceted_water_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:faceted_air_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:faceted_fire_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:faceted_void_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:advanced_earth_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:advanced_water_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:advanced_air_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:advanced_fire_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:advanced_void_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:masterful_earth_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:masterful_water_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:masterful_air_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:masterful_fire_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:masterful_void_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:pure_earth_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:pure_water_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:pure_air_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:pure_fire_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      {
+        "item": "wizards_reborn:pure_void_crystal",
+        "nbt": "{randomStats:1b}"
+      },
+      "waystones:warp_dust",
+      "idas:disc_fragment_slither",
+      "ancient_aether:ancient_rune",
+      "naturesaura:gold_leaf",
+      "naturesaura:infused_iron",
+      "naturesaura:sky_ingot",
+      "naturesaura:tainted_gold",
+      "naturesaura:depth_ingot",
+      "minecraft:armadillo_scute",
+      "minecraft:resin_clump",
+      "minecraft:resin_brick",
+      {
+        "item": "naturesaura:aura_bottle",
+        "nbt": "{stored_type:\"naturesaura:nether\"}"
+      },
+      {
+        "item": "naturesaura:aura_bottle",
+        "nbt": "{stored_type:\"naturesaura:other\"}"
+      },
+      {
+        "item": "naturesaura:aura_bottle",
+        "nbt": "{stored_type:\"naturesaura:overworld\"}"
+      },
+      {
+        "item": "naturesaura:aura_bottle",
+        "nbt": "{stored_type:\"naturesaura:end\"}"
+      },
+      "naturesaura:birth_spirit",
+      "naturesaura:vacuum_bottle",
+      "alexsmobs:lava_bottle",
+      "alexsmobs:ambergris",
+      "alexsmobs:cachalot_whale_tooth",
+      "alexsmobs:tarantula_hawk_wing_fragment",
+      "alexsmobs:tarantula_hawk_wing",
+      "alexsmobs:fish_bones",
+      "alexsmobs:skreecher_soul",
+      "alexsmobs:elastic_tendon",
+      "alexsmobs:banana_slug_slime",
+      "alexsmobs:banana_peel",
+      "create:wheat_flour",
+      "create:cinder_flour",
+      "create:rose_quartz",
+      "create:polished_rose_quartz",
+      "create:powdered_obsidian",
+      "create:sturdy_sheet",
+      "create:propeller",
+      "create:whisk",
+      "create:brass_hand",
+      "create:crafter_slot_cover",
+      "create:electron_tube",
+      "create:transmitter",
+      "create:pulp",
+      "create:cardboard",
+      "create:precision_mechanism"
     ],
     "order": []
   },
@@ -14578,6 +15126,10 @@
       "minecraft:powered_rail",
       "minecraft:detector_rail",
       "minecraft:activator_rail",
+      "naturesaura:dimension_rail_overworld",
+      "naturesaura:dimension_rail_nether",
+      "naturesaura:dimension_rail_end",
+      "naturesaura:mover_cart",
       "minecraft:minecart",
       "minecraft:hopper_minecart",
       "minecraft:chest_minecart",
@@ -14619,27 +15171,14 @@
     "icon": "minecraft:name_tag",
     "remove_items": [],
     "add_items": [
-      {
-        "item": "minecraft:shield",
-        "nbt": "{Damage:0}"
-      },
-      "minecraft:totem_of_undying",
       "minecraft:tnt",
       "minecraft:end_crystal",
-      "alexsmobs:banner_pattern_bear",
-      "alexsmobs:banner_pattern_australia_0",
-      "alexsmobs:banner_pattern_australia_1",
-      "alexsmobs:banner_pattern_new_mexico",
-      "alexsmobs:banner_pattern_brazil",
       "alexsmobs:animal_dictionary",
-      "alexsmobs:lava_bottle",
       "alexsmobs:ancient_dart",
       "alexsmobs:mosquito_proboscis",
-      "alexsmobs:chorus_on_a_stick",
       "alexsmobs:komodo_spit_bottle",
       "alexsmobs:poison_bottle",
       "alexsmobs:mimicream",
-      "alexsmobs:maraca",
       {
         "item": "alexsmobs:pocket_sand",
         "nbt": "{Damage:0}"
@@ -14652,24 +15191,10 @@
         "item": "alexsmobs:straddleboard",
         "nbt": "{Damage:0}"
       },
-      "alexsmobs:boiled_emu_egg",
-      "alexsmobs:ambergris",
-      "alexsmobs:cachalot_whale_tooth",
-      {
-        "item": "alexsmobs:echolocator",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "alexsmobs:endolocator",
-        "nbt": "{Damage:0}"
-      },
       "alexsmobs:gongylidia",
       "alexsmobs:leafcutter_ant_pupa",
       "alexsmobs:enderiophage_rocket",
-      "alexsmobs:falconry_glove",
       "alexsmobs:falconry_hood",
-      "alexsmobs:tarantula_hawk_wing_fragment",
-      "alexsmobs:tarantula_hawk_wing",
       "alexsmobs:mysterious_worm",
       "alexsmobs:void_worm_mandible",
       "alexsmobs:void_worm_eye",
@@ -14682,50 +15207,23 @@
       "alexsmobs:pigshoes",
       "alexsmobs:straddle_helmet",
       "alexsmobs:straddle_saddle",
-      "alexsmobs:potted_flutter",
-      "alexsmobs:squid_grapple",
-      "alexsmobs:devils_hole_pupfish_bucket",
-      {
-        "item": "alexsmobs:pupfish_locator",
-        "nbt": "{Damage:0}"
-      },
       "alexsmobs:large_catfish_bucket",
       {
         "item": "alexsmobs:flying_fish_boots",
         "nbt": "{Damage:0}"
       },
-      "alexsmobs:fish_bones",
-      "alexsmobs:mudskipper_bucket",
       "alexsmobs:farseer_arm",
-      "alexsmobs:skreecher_soul",
-      "alexsmobs:elastic_tendon",
       {
         "item": "alexsmobs:tendon_whip",
         "nbt": "{Damage:0}"
       },
       "alexsmobs:stink_bottle",
-      "alexsmobs:banana_slug_slime",
-      "alexsmobs:music_disc_thime",
-      "alexsmobs:music_disc_daze",
-      "alexsmobs:banana_peel",
       "alexsmobs:hummingbird_feeder",
-      "alexsmobs:crocodile_egg",
-      "alexsmobs:gustmaker",
-      "alexsmobs:straddlite_block",
-      "alexsmobs:platypus_egg",
-      "alexsmobs:leafcutter_anthill",
-      "alexsmobs:leafcutter_ant_chamber",
       "alexsmobs:void_worm_beak",
       "alexsmobs:void_worm_effigy",
       "alexsmobs:terrapin_egg",
-      "alexsmobs:rainbow_glass",
-      "alexsmobs:bison_fur_block",
-      "alexsmobs:bison_carpet",
-      "alexsmobs:ender_residue",
       "alexsmobs:transmutation_table",
       "alexsmobs:sculk_boomer",
-      "alexsmobs:banana_slug_slime_block",
-      "alexsmobs:crystalized_banana_slug_mucus",
       "starbunclemania:star_hat",
       "starbunclemania:wyrm_degree",
       "starbunclemania:star_bucket",
@@ -14735,90 +15233,14 @@
       "starbunclemania:fluid_scroll_allow",
       "starbunclemania:fluid_scroll_deny",
       "aether:treasure_chest",
-      "ancient_aether:ancient_obelisk",
-      "ancient_aether:powered_obelisk",
-      "ancient_aether:slider_prototype",
       "deep_aether:skyjade_chain",
       "aether:skyroot_bed",
-      "ancient_aether:holystone_vase",
-      "ancient_aether:mossy_holystone_vase",
-      "ancient_aether:frozen_holystone_vase",
-      "ancient_aether:sentry_vase",
-      "ancient_aether:angelic_vase",
-      "ancient_aether:hellfire_vase",
-      "ancient_aether:aerogetic_vase",
       "aether:chest_mimic",
       "aether:present",
       {
         "item": "minecraft:black_banner",
         "nbt": "{BlockEntityTag:{Patterns:[{Color:9,Pattern:\"dls\"},{Color:9,Pattern:\"bs\"},{Color:9,Pattern:\"ls\"},{Color:15,Pattern:\"hh\"},{Color:9,Pattern:\"sc\"},{Color:0,Pattern:\"bo\"},{Color:3,Pattern:\"gru\"},{Color:3,Pattern:\"gra\"}],id:\"minecraft:banner\"},HideFlags:32,display:{Name:\u0027{\"color\":\"gold\",\"translate\":\"aether.block.aether.swet_banner\"}\u0027}}"
       },
-      "torchmaster:frozen_pearl",
-      "waystones:return_scroll",
-      "waystones:bound_scroll",
-      "waystones:warp_scroll",
-      {
-        "item": "waystones:warp_stone",
-        "nbt": "{Damage:0}"
-      },
-      "waystones:warp_dust",
-      "quark:bottled_cloud",
-      "supplementaries:soap",
-      "minecraft:fire_charge",
-      "minecraft:bone_meal",
-      "rubinated_nether:ruby_lens",
-      "minecraft:writable_book",
-      "quark:diamond_heart",
-      "quark:soul_bead",
-      "minecraft:ender_pearl",
-      "minecraft:ender_eye",
-      {
-        "item": "minecraft:firework_rocket",
-        "nbt": "{Fireworks:{Flight:1b}}"
-      },
-      {
-        "item": "minecraft:firework_rocket",
-        "nbt": "{Fireworks:{Flight:2b}}"
-      },
-      {
-        "item": "minecraft:firework_rocket",
-        "nbt": "{Fireworks:{Flight:3b}}"
-      },
-      "supplementaries:confetti_popper",
-      "minecraft:music_disc_13",
-      "minecraft:music_disc_cat",
-      "minecraft:music_disc_blocks",
-      "minecraft:music_disc_chirp",
-      "minecraft:music_disc_far",
-      "minecraft:music_disc_mall",
-      "minecraft:music_disc_mellohi",
-      "minecraft:music_disc_stal",
-      "minecraft:music_disc_strad",
-      "minecraft:music_disc_ward",
-      "minecraft:music_disc_11",
-      "minecraft:music_disc_wait",
-      "minecraft:music_disc_otherside",
-      "minecraft:music_disc_5",
-      "minecraft:music_disc_pigstep",
-      "rubinated_nether:shimmer_disc",
-      "minecraft:music_disc_relic",
-      "quark:music_disc_endermosh",
-      "quark:music_disc_chatter",
-      "quark:music_disc_crickets",
-      "quark:music_disc_clock",
-      "quark:music_disc_fire",
-      "quark:music_disc_wind",
-      "quark:music_disc_rain",
-      "quark:music_disc_ocean",
-      "quark:music_disc_drips",
-      "minecraft:music_disc_tears",
-      "minecraft:music_disc_lava_chicken",
-      "minecraft:music_disc_bounce",
-      "supplementaries:music_disc_heave_ho",
-      "solcarrot:food_book",
-      "supplementaries:pedestal",
-      "supplementaries:blackboard",
-      "supplementaries:notice_board",
       "supplementaries:goblet",
       "supplementaries:jar",
       "supplementaries:cage",
@@ -14826,17 +15248,7 @@
       "minecraft:straw_bed",
       "minecraft:dragon_egg",
       "minecraft:end_portal_frame",
-      "minecraft:copper_golem_statue",
-      "minecraft:weathered_copper_golem_statue",
-      "minecraft:exposed_copper_golem_statue",
-      "minecraft:oxidized_copper_golem_statue",
-      "minecraft:waxed_copper_golem_statue",
-      "minecraft:waxed_weathered_copper_golem_statue",
-      "minecraft:waxed_exposed_copper_golem_statue",
-      "minecraft:waxed_oxidized_copper_golem_statue",
-      "irons_lib:player_statue",
       "comforts:rope_and_nail",
-      "irons_spellbooks:pedestal",
       "irons_spellbooks:armor_pile",
       "irons_spellbooks:firefly_jar",
       "lootr:trophy",
@@ -14845,246 +15257,31 @@
       "twilightforest:ore_map",
       "twilightforest:moon_dial",
       "twilightforest:fiery_blood",
-      "twilightforest:charm_of_life_1",
-      "twilightforest:charm_of_life_2",
       "twilightforest:red_thread",
       "twilightforest:magic_beans",
       "twilightforest:cube_talisman",
-      "twilightforest:music_disc_thread",
-      "twilightforest:music_disc_findings",
-      "twilightforest:music_disc_radiance",
-      "twilightforest:music_disc_steps",
-      "twilightforest:music_disc_motion",
-      "twilightforest:music_disc_wayfarer",
-      "twilightforest:music_disc_home",
-      "twilightforest:music_disc_maker",
-      "twilightforest:music_disc_superstitious",
-      "twilightforest:naga_banner_pattern",
-      "twilightforest:lich_banner_pattern",
-      "twilightforest:minoshroom_banner_pattern",
-      "twilightforest:hydra_banner_pattern",
-      "twilightforest:knight_phantom_banner_pattern",
-      "twilightforest:ur_ghast_banner_pattern",
-      "twilightforest:alpha_yeti_banner_pattern",
-      "twilightforest:snow_queen_banner_pattern",
-      "twilightforest:quest_ram_banner_pattern",
-      "idas:disc_fragment_slither",
-      "idas:music_disc_slither",
-      "idas:music_disc_calidum",
-      "aether:ambrosium_shard",
-      "aether:swet_ball",
-      "ancient_aether:ancient_rune",
-      "aether:music_disc_aether_tune",
-      "aether:music_disc_ascending_dawn",
-      "aether:music_disc_sliders_wrath",
-      "deep_aether:music_disc_a_morning_wish",
-      "deep_aether:music_disc_nabooru",
-      "deep_aether:music_disc_cyclone",
-      "deep_aether:music_disc_above_the_rain",
-      "deep_aether:music_disc_atta",
-      "deep_aether:music_disc_faent",
-      "deep_aether:music_disc_himininn",
       "aether:aether_portal_frame",
-      "minecraft:redstone",
-      "thermal:lightning_tnt",
-      "thermal:nuke_tnt",
-      "thermal:phyto_tnt",
-      "thermal:earth_tnt",
-      "thermal:earth_grenade",
-      "thermal:phyto_grenade",
-      "thermal:nuke_grenade",
-      "thermal:explosive_grenade",
-      "thermal:lightning_grenade",
-      "thermal:ender_grenade",
-      "thermal:ice_grenade",
-      "thermal:ice_tnt",
-      "thermal:ender_tnt",
-      "deep_aether:squall_block",
-      "minecraft:oak_button",
-      "minecraft:stone_button",
-      "quark:gold_button",
-      "quark:iron_button",
-      "minecraft:oak_pressure_plate",
-      "minecraft:stone_pressure_plate",
-      "minecraft:light_weighted_pressure_plate",
-      "minecraft:heavy_weighted_pressure_plate",
-      "quark:obsidian_pressure_plate",
-      "minecraft:sculk_sensor",
-      "minecraft:calibrated_sculk_sensor",
-      "minecraft:sculk_shrieker",
       "minecraft:amethyst_block",
-      "minecraft:white_wool",
       "minecraft:tripwire_hook",
       "minecraft:string",
-      "minecraft:daylight_detector",
-      "supplementaries:wind_vane",
-      "minecraft:slime_block",
-      "minecraft:honey_block",
-      "minecraft:chiseled_bookshelf",
-      "minecraft:oak_shelf",
-      "minecraft:oak_door",
-      "minecraft:iron_door",
-      "supplementaries:gold_door",
-      "supplementaries:netherite_door",
-      "supplementaries:iron_gate",
-      "minecraft:oak_fence_gate",
-      "minecraft:oak_trapdoor",
-      "minecraft:iron_trapdoor",
-      "supplementaries:gold_trapdoor",
-      "supplementaries:netherite_trapdoor",
-      "minecraft:big_dripleaf",
-      "minecraft:redstone_ore",
       "mbd2:mbd_gadgets",
-      "quark:ender_watcher",
       "quark:gravisand",
       "wizards_reborn:arcanemicon",
       "wizards_reborn:arcane_linen_seeds",
       "wizards_reborn:arcane_linen",
-      "wizards_reborn:mor",
       "wizards_reborn:mor_colony",
-      "wizards_reborn:elder_mor",
       "wizards_reborn:elder_mor_colony",
-      "wizards_reborn:pitcher_dew",
-      "wizards_reborn:pitcher_turnip",
       "wizards_reborn:shiny_clover_seed",
       "wizards_reborn:shiny_clover",
       "wizards_reborn:underground_grape_vine",
-      "wizards_reborn:underground_grape",
       "wizards_reborn:centurial_hop_seed",
       "wizards_reborn:centurial_hop_cone",
       "wizards_reborn:feral_gossypium_seed",
       "wizards_reborn:feral_cotton",
-      "wizards_reborn:feral_fruit",
       "wizards_reborn:rotten_feral_fruit",
       "wizards_reborn:old_roots",
       "wizards_reborn:flower_fertilizer",
       "wizards_reborn:bunch_of_things",
-      "wizards_reborn:arcanum_seed",
-      "wizards_reborn:earth_crystal_seed",
-      "wizards_reborn:water_crystal_seed",
-      "wizards_reborn:air_crystal_seed",
-      "wizards_reborn:fire_crystal_seed",
-      "wizards_reborn:void_crystal_seed",
-      {
-        "item": "wizards_reborn:fractured_earth_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:fractured_water_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:fractured_air_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:fractured_fire_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:fractured_void_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:earth_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:water_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:air_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:fire_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:void_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:faceted_earth_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:faceted_water_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:faceted_air_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:faceted_fire_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:faceted_void_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:advanced_earth_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:advanced_water_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:advanced_air_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:advanced_fire_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:advanced_void_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:masterful_earth_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:masterful_water_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:masterful_air_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:masterful_fire_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:masterful_void_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:pure_earth_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:pure_water_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:pure_air_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:pure_fire_crystal",
-        "nbt": "{randomStats:1b}"
-      },
-      {
-        "item": "wizards_reborn:pure_void_crystal",
-        "nbt": "{randomStats:1b}"
-      },
       "wizards_reborn:arcane_pedestal",
       "wizards_reborn:innocent_pedestal",
       "wizards_reborn:cork_bamboo_pedestal",
@@ -15173,44 +15370,7 @@
       "wizards_reborn:creative_light_storage",
       "wizards_reborn:creative_fluid_storage",
       "wizards_reborn:creative_steam_storage",
-      {
-        "item": "wizards_reborn:arcane_gold_pickaxe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_axe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_shovel",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_hoe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_knife",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
       "wizards_reborn:knowledge_scroll",
-      "wizards_reborn:creative_knowledge_scroll",
-      "wizards_reborn:creative_knowledge_ancient_scroll",
-      "wizards_reborn:creative_spell_scroll",
-      "wizards_reborn:creative_spell_ancient_scroll",
-      "wizards_reborn:violence_banner_pattern",
-      "wizards_reborn:reproduction_banner_pattern",
-      "wizards_reborn:cooperation_banner_pattern",
-      "wizards_reborn:hunger_banner_pattern",
-      "wizards_reborn:survival_banner_pattern",
-      "wizards_reborn:ascension_banner_pattern",
-      "wizards_reborn:music_disc_arcanum",
-      "wizards_reborn:music_disc_mor",
-      "wizards_reborn:music_disc_reborn",
-      "wizards_reborn:music_disc_shimmer",
-      "wizards_reborn:music_disc_capitalism",
-      "wizards_reborn:music_disc_panache",
-      "wizards_reborn:music_disc_disco",
       "enigmaticlegacy:enchantment_transposer",
       "enigmaticlegacy:curse_transposer",
       "enigmaticlegacy:soul_crystal",
@@ -15361,29 +15521,7 @@
       "create:desk_bell",
       "create:brown_toolbox",
       "create:clipboard",
-      "create:wheat_flour",
-      "create:dough",
-      "create:cinder_flour",
-      "create:rose_quartz",
-      "create:polished_rose_quartz",
-      "create:powdered_obsidian",
-      "create:sturdy_sheet",
-      "create:propeller",
-      "create:whisk",
-      "create:brass_hand",
-      "create:crafter_slot_cover",
-      "create:electron_tube",
-      "create:transmitter",
-      "create:pulp",
-      "create:cardboard",
-      "create:precision_mechanism",
-      "create:blaze_cake",
       "create:creative_blaze_cake",
-      "create:bar_of_chocolate",
-      "create:sweet_roll",
-      "create:chocolate_glazed_berries",
-      "create:honeyed_apple",
-      "create:builders_tea",
       "create:cardboard_sword",
       {
         "item": "create:super_glue",
@@ -15405,7 +15543,6 @@
       "create:package_filter",
       "create:empty_schematic",
       "create:schematic_and_quill",
-      "irons_spellbooks:prepared_ice_spider_egg",
       "irons_spellbooks:dead_king_phylactery_shard",
       "irons_spellbooks:music_disc_dead_king_lullaby",
       "irons_spellbooks:music_disc_flame_still_burns",
@@ -15778,9 +15915,6 @@
         "item": "minecraft:wolf_armor",
         "nbt": "{Damage:0}"
       },
-      "minecraft:armadillo_scute",
-      "minecraft:resin_clump",
-      "minecraft:resin_brick",
       "minecraft:brown_egg",
       "minecraft:blue_egg",
       "minecraft:copper_golem_spawn_egg",
@@ -15788,151 +15922,17 @@
         "item": "minecraft:copper_sword",
         "nbt": "{Damage:0}"
       },
-      {
-        "item": "minecraft:copper_axe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "minecraft:copper_pickaxe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "minecraft:copper_shovel",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "minecraft:copper_hoe",
-        "nbt": "{Damage:0}"
-      },
       "minecraft:copper_nugget",
       "minecraft:sulfur_cube_bucket",
       "farmersdelight:rotten_tomato",
       "runelic:runelic_pattern",
-      {
-        "item": "patchouli:guide_book",
-        "nbt": "{\"patchouli:book\":\"naturesaura:book\"}"
-      },
-      "naturesaura:ancient_log",
-      "naturesaura:ancient_bark",
-      "naturesaura:ancient_planks",
-      "naturesaura:ancient_stairs",
-      "naturesaura:ancient_slab",
-      "naturesaura:nature_altar",
-      "naturesaura:gold_powder",
-      "naturesaura:wood_stand",
-      "naturesaura:infused_stone",
-      "naturesaura:infused_stairs",
-      "naturesaura:infused_slab",
-      "naturesaura:infused_brick",
-      "naturesaura:infused_brick_stairs",
-      "naturesaura:infused_brick_slab",
-      "naturesaura:furnace_heater",
-      "naturesaura:aura_detector",
-      "naturesaura:conversion_catalyst",
-      "naturesaura:crushing_catalyst",
-      "naturesaura:flower_generator",
-      "naturesaura:placer",
-      "naturesaura:hopper_upgrade",
-      "naturesaura:field_creator",
-      "naturesaura:oak_generator",
-      "naturesaura:infused_iron_block",
-      "naturesaura:offering_table",
-      "naturesaura:pickup_stopper",
-      "naturesaura:spawn_lamp",
-      "naturesaura:animal_generator",
       "naturesaura:end_flower",
-      "naturesaura:grated_chute",
-      "naturesaura:animal_spawner",
-      "naturesaura:auto_crafter",
-      "naturesaura:moss_generator",
-      "naturesaura:time_changer",
-      "naturesaura:generator_limit_remover",
       "naturesaura:ender_crate",
-      "naturesaura:powder_placer",
-      "naturesaura:firework_generator",
-      "naturesaura:projectile_generator",
-      "naturesaura:dimension_rail_overworld",
-      "naturesaura:dimension_rail_nether",
-      "naturesaura:dimension_rail_end",
-      "naturesaura:blast_furnace_booster",
-      "naturesaura:nether_wart_mushroom",
-      "naturesaura:animal_container",
-      "naturesaura:snow_creator",
-      "naturesaura:item_distributor",
-      "naturesaura:aura_bloom",
-      "naturesaura:aura_cactus",
-      "naturesaura:warped_aura_mushroom",
-      "naturesaura:crimson_aura_mushroom",
-      "naturesaura:aura_mushroom",
-      "naturesaura:tainted_gold_block",
-      "naturesaura:nether_grass",
-      "naturesaura:chorus_generator",
-      "naturesaura:aura_timer",
-      "naturesaura:slime_split_generator",
-      "naturesaura:spring",
-      "naturesaura:weather_changer",
-      "naturesaura:chunk_loader",
-      "naturesaura:lower_limiter",
-      "naturesaura:sky_ingot_block",
-      "naturesaura:depth_ingot_block",
-      {
-        "item": "naturesaura:infused_iron_pickaxe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:infused_iron_axe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:infused_iron_shovel",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:infused_iron_hoe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:infused_iron_sword",
-        "nbt": "{Damage:0}"
-      },
-      "naturesaura:eye",
-      "naturesaura:eye_improved",
       "naturesaura:gold_fiber",
-      "naturesaura:gold_leaf",
-      "naturesaura:infused_iron",
       "naturesaura:ancient_stick",
-      "naturesaura:color_changer",
-      "naturesaura:aura_cache",
-      {
-        "item": "naturesaura:aura_cache",
-        "nbt": "{aura:400000}"
-      },
-      "naturesaura:aura_trove",
-      {
-        "item": "naturesaura:aura_trove",
-        "nbt": "{aura:1200000}"
-      },
-      "naturesaura:shockwave_creator",
       "naturesaura:multiblock_maker",
       "naturesaura:bottle_two_the_rebottling",
-      {
-        "item": "naturesaura:aura_bottle",
-        "nbt": "{stored_type:\"naturesaura:nether\"}"
-      },
-      {
-        "item": "naturesaura:aura_bottle",
-        "nbt": "{stored_type:\"naturesaura:other\"}"
-      },
-      {
-        "item": "naturesaura:aura_bottle",
-        "nbt": "{stored_type:\"naturesaura:overworld\"}"
-      },
-      {
-        "item": "naturesaura:aura_bottle",
-        "nbt": "{stored_type:\"naturesaura:end\"}"
-      },
       "naturesaura:farming_stencil",
-      "naturesaura:sky_ingot",
       "naturesaura:calling_spirit",
       {
         "item": "naturesaura:effect_powder",
@@ -15954,533 +15954,21 @@
         "item": "naturesaura:effect_powder",
         "nbt": "{effect:\"naturesaura:nether_grass\"}"
       },
-      "naturesaura:birth_spirit",
-      "naturesaura:mover_cart",
-      "naturesaura:range_visualizer",
       "naturesaura:clock_hand",
       "naturesaura:ender_access",
       "naturesaura:crimson_meal",
-      "naturesaura:death_ring",
-      "naturesaura:tainted_gold",
-      {
-        "item": "naturesaura:sky_pickaxe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:sky_axe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:sky_shovel",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:sky_hoe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:sky_sword",
-        "nbt": "{Damage:0}"
-      },
-      "naturesaura:fortress_finder",
-      "naturesaura:end_city_finder",
-      "naturesaura:outpost_finder",
-      "naturesaura:pet_reviver",
-      "naturesaura:netherite_finder",
-      "naturesaura:vacuum_bottle",
-      "naturesaura:depth_ingot",
-      {
-        "item": "naturesaura:depth_pickaxe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:depth_axe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:depth_shovel",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:depth_hoe",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "naturesaura:depth_sword",
-        "nbt": "{Damage:0}"
-      },
       "naturesaura:stripped_ancient_log",
       "naturesaura:stripped_ancient_bark",
       "naturesaura_plus:break_prevention_token",
       "naturesaura_plus:aura_coffee",
-      "naturesaura_plus:auric_oven_brick",
-      "naturesaura_plus:aura_mana_holder",
-      {
-        "item": "naturesaura_plus:aura_mana_holder",
-        "nbt": "{aura:1200000,creative:1b,mana:2000000}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_pickaxe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_axe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_shovel",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_hoe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:innocent_wood_pickaxe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:innocent_wood_axe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:innocent_wood_shovel",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:innocent_wood_hoe",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_sword",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_helmet",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_chestplate",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_leggings",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_boots",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_helmet",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_chestplate",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_leggings",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_boots",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_hat",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_costume",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_trousers",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_boots",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_bow",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_crossbow",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_fishing_rod",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_shears",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
       {
         "item": "wizards_reborn:wissen_keychain",
         "nbt": "{wissen:0}"
       },
-      {
-        "item": "wizards_reborn:sweet_berries_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:sweet_berries_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:glow_berries_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:glow_berries_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:underground_grape_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:underground_grape_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:pitcher_dew_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:pitcher_dew_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:shiny_clover_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:shiny_clover_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:mor_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:mor_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:elder_mor_jam_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:elder_mor_jam_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:honey_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:honey_flask",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:chocolate_vial",
-        "nbt": "{uses:0}"
-      },
-      {
-        "item": "wizards_reborn:chocolate_flask",
-        "nbt": "{uses:0}"
-      },
-      "botania:apothecary_default",
-      "botania:apothecary_forest",
-      "botania:apothecary_plains",
-      "botania:apothecary_mountain",
-      "botania:apothecary_fungal",
-      "botania:apothecary_swamp",
-      "botania:apothecary_desert",
-      "botania:apothecary_taiga",
-      "botania:apothecary_mesa",
-      "botania:apothecary_mossy",
-      "botania:apothecary_livingrock",
-      "botania:apothecary_deepslate",
-      "botania:mana_spreader",
-      "botania:redstone_spreader",
-      "botania:elven_spreader",
-      "botania:gaia_spreader",
-      "botania:alchemy_catalyst",
-      "botania:conjuration_catalyst",
-      "botania:runic_altar",
-      "botania:terra_plate",
-      "botania:alfheim_portal",
-      "botania:mana_pylon",
-      "botania:natura_pylon",
-      "botania:gaia_pylon",
-      "botania:mana_void",
-      "botania:mana_detector",
-      "botania:piston_relay",
-      "botania:turntable",
-      "botania:tiny_planet_block",
-      "botania:drum_wild",
-      "botania:drum_gathering",
-      "botania:drum_canopy",
-      "botania:spawner_claw",
-      "botania:prism",
-      "botania:mana_bomb",
-      "botania:bellows",
-      "botania:open_crate",
-      "botania:crafty_crate",
-      "botania:forest_eye",
-      "botania:abstruse_platform",
-      "botania:spectral_platform",
       "botania:tiny_potato",
-      "botania:ender_eye_block",
-      "botania:red_string_container",
-      "botania:red_string_dispenser",
-      "botania:red_string_fertilizer",
-      "botania:red_string_comparator",
-      "botania:red_string_relay",
-      "botania:red_string_interceptor",
-      "botania:corporea_index",
-      "botania:corporea_funnel",
-      "botania:corporea_interceptor",
-      "botania:corporea_crystal_cube",
-      "botania:corporea_retainer",
-      "botania:hourglass",
-      "botania:light_relay",
-      "botania:detector_light_relay",
-      "botania:fork_light_relay",
-      "botania:toggle_light_relay",
-      "botania:light_launcher",
-      "botania:cacophonium_block",
-      "botania:cell_block",
-      "botania:teru_teru_bozu",
-      "botania:avatar",
-      "botania:cocoon",
-      "botania:azulejo_0",
-      "botania:azulejo_1",
-      "botania:azulejo_2",
-      "botania:azulejo_3",
-      "botania:azulejo_4",
-      "botania:azulejo_5",
-      "botania:azulejo_6",
-      "botania:azulejo_7",
-      "botania:azulejo_8",
-      "botania:azulejo_9",
-      "botania:azulejo_10",
-      "botania:azulejo_11",
-      "botania:azulejo_12",
-      "botania:azulejo_13",
-      "botania:azulejo_14",
-      "botania:azulejo_15",
-      "botania:shimmerrock",
-      "botania:shimmerrock_slab",
-      "botania:shimmerrock_stairs",
-      "botania:shimmerwood_planks",
-      "botania:shimmerwood_planks_slab",
-      "botania:shimmerwood_planks_stairs",
-      "botania:dry_grass",
-      "botania:golden_grass",
-      "botania:vivid_grass",
-      "botania:scorched_grass",
-      "botania:infused_grass",
-      "botania:mutated_grass",
-      "botania:dark_quartz",
-      "botania:dark_quartz_pillar",
-      "botania:chiseled_dark_quartz",
-      "botania:dark_quartz_slab",
-      "botania:dark_quartz_stairs",
-      "botania:mana_quartz",
-      "botania:mana_quartz_pillar",
-      "botania:chiseled_mana_quartz",
-      "botania:mana_quartz_slab",
-      "botania:mana_quartz_stairs",
-      "botania:blaze_quartz",
-      "botania:blaze_quartz_pillar",
-      "botania:chiseled_blaze_quartz",
-      "botania:blaze_quartz_slab",
-      "botania:blaze_quartz_stairs",
-      "botania:lavender_quartz",
-      "botania:lavender_quartz_pillar",
-      "botania:chiseled_lavender_quartz",
-      "botania:lavender_quartz_slab",
-      "botania:lavender_quartz_stairs",
-      "botania:red_quartz",
-      "botania:red_quartz_pillar",
-      "botania:chiseled_red_quartz",
-      "botania:red_quartz_slab",
-      "botania:red_quartz_stairs",
-      "botania:elf_quartz",
-      "botania:elf_quartz_pillar",
-      "botania:chiseled_elf_quartz",
-      "botania:elf_quartz_slab",
-      "botania:elf_quartz_stairs",
-      "botania:sunny_quartz",
-      "botania:sunny_quartz_pillar",
-      "botania:chiseled_sunny_quartz",
-      "botania:sunny_quartz_slab",
-      "botania:sunny_quartz_stairs",
-      "botania:metamorphic_forest_stone",
-      "botania:metamorphic_forest_stone_slab",
-      "botania:metamorphic_forest_stone_stairs",
-      "botania:metamorphic_forest_stone_wall",
-      "botania:metamorphic_forest_bricks",
-      "botania:metamorphic_forest_bricks_slab",
-      "botania:metamorphic_forest_bricks_stairs",
-      "botania:metamorphic_forest_bricks_wall",
-      "botania:metamorphic_forest_cobblestone",
-      "botania:metamorphic_forest_cobblestone_slab",
-      "botania:metamorphic_forest_cobblestone_stairs",
-      "botania:metamorphic_forest_cobblestone_wall",
-      "botania:chiseled_metamorphic_forest_bricks",
-      "botania:metamorphic_plains_stone",
-      "botania:metamorphic_plains_stone_slab",
-      "botania:metamorphic_plains_stone_stairs",
-      "botania:metamorphic_plains_stone_wall",
-      "botania:metamorphic_plains_bricks",
-      "botania:metamorphic_plains_bricks_slab",
-      "botania:metamorphic_plains_bricks_stairs",
-      "botania:metamorphic_plains_bricks_wall",
-      "botania:metamorphic_plains_cobblestone",
-      "botania:metamorphic_plains_cobblestone_slab",
-      "botania:metamorphic_plains_cobblestone_stairs",
-      "botania:metamorphic_plains_cobblestone_wall",
-      "botania:chiseled_metamorphic_plains_bricks",
-      "botania:metamorphic_mountain_stone",
-      "botania:metamorphic_mountain_stone_slab",
-      "botania:metamorphic_mountain_stone_stairs",
-      "botania:metamorphic_mountain_stone_wall",
-      "botania:metamorphic_mountain_bricks",
-      "botania:metamorphic_mountain_bricks_slab",
-      "botania:metamorphic_mountain_bricks_stairs",
-      "botania:metamorphic_mountain_bricks_wall",
-      "botania:metamorphic_mountain_cobblestone",
-      "botania:metamorphic_mountain_cobblestone_slab",
-      "botania:metamorphic_mountain_cobblestone_stairs",
-      "botania:metamorphic_mountain_cobblestone_wall",
-      "botania:chiseled_metamorphic_mountain_bricks",
-      "botania:metamorphic_fungal_stone",
-      "botania:metamorphic_fungal_stone_slab",
-      "botania:metamorphic_fungal_stone_stairs",
-      "botania:metamorphic_fungal_stone_wall",
-      "botania:metamorphic_fungal_bricks",
-      "botania:metamorphic_fungal_bricks_slab",
-      "botania:metamorphic_fungal_bricks_stairs",
-      "botania:metamorphic_fungal_bricks_wall",
-      "botania:metamorphic_fungal_cobblestone",
-      "botania:metamorphic_fungal_cobblestone_slab",
-      "botania:metamorphic_fungal_cobblestone_stairs",
-      "botania:metamorphic_fungal_cobblestone_wall",
-      "botania:chiseled_metamorphic_fungal_bricks",
-      "botania:metamorphic_swamp_stone",
-      "botania:metamorphic_swamp_stone_slab",
-      "botania:metamorphic_swamp_stone_stairs",
-      "botania:metamorphic_swamp_stone_wall",
-      "botania:metamorphic_swamp_bricks",
-      "botania:metamorphic_swamp_bricks_slab",
-      "botania:metamorphic_swamp_bricks_stairs",
-      "botania:metamorphic_swamp_bricks_wall",
-      "botania:metamorphic_swamp_cobblestone",
-      "botania:metamorphic_swamp_cobblestone_slab",
-      "botania:metamorphic_swamp_cobblestone_stairs",
-      "botania:metamorphic_swamp_cobblestone_wall",
-      "botania:chiseled_metamorphic_swamp_bricks",
-      "botania:metamorphic_desert_stone",
-      "botania:metamorphic_desert_stone_slab",
-      "botania:metamorphic_desert_stone_stairs",
-      "botania:metamorphic_desert_stone_wall",
-      "botania:metamorphic_desert_bricks",
-      "botania:metamorphic_desert_bricks_slab",
-      "botania:metamorphic_desert_bricks_stairs",
-      "botania:metamorphic_desert_bricks_wall",
-      "botania:metamorphic_desert_cobblestone",
-      "botania:metamorphic_desert_cobblestone_slab",
-      "botania:metamorphic_desert_cobblestone_stairs",
-      "botania:metamorphic_desert_cobblestone_wall",
-      "botania:chiseled_metamorphic_desert_bricks",
-      "botania:metamorphic_taiga_stone",
-      "botania:metamorphic_taiga_stone_slab",
-      "botania:metamorphic_taiga_stone_stairs",
-      "botania:metamorphic_taiga_stone_wall",
-      "botania:metamorphic_taiga_bricks",
-      "botania:metamorphic_taiga_bricks_slab",
-      "botania:metamorphic_taiga_bricks_stairs",
-      "botania:metamorphic_taiga_bricks_wall",
-      "botania:metamorphic_taiga_cobblestone",
-      "botania:metamorphic_taiga_cobblestone_slab",
-      "botania:metamorphic_taiga_cobblestone_stairs",
-      "botania:metamorphic_taiga_cobblestone_wall",
-      "botania:chiseled_metamorphic_taiga_bricks",
-      "botania:metamorphic_mesa_stone",
-      "botania:metamorphic_mesa_stone_slab",
-      "botania:metamorphic_mesa_stone_stairs",
-      "botania:metamorphic_mesa_stone_wall",
-      "botania:metamorphic_mesa_bricks",
-      "botania:metamorphic_mesa_bricks_slab",
-      "botania:metamorphic_mesa_bricks_stairs",
-      "botania:metamorphic_mesa_bricks_wall",
-      "botania:metamorphic_mesa_cobblestone",
-      "botania:metamorphic_mesa_cobblestone_slab",
-      "botania:metamorphic_mesa_cobblestone_stairs",
-      "botania:metamorphic_mesa_cobblestone_wall",
-      "botania:chiseled_metamorphic_mesa_bricks",
-      "botania:white_pavement",
-      "botania:white_pavement_stairs",
-      "botania:white_pavement_slab",
-      "botania:black_pavement",
-      "botania:black_pavement_slab",
-      "botania:black_pavement_stairs",
-      "botania:blue_pavement",
-      "botania:blue_pavement_stairs",
-      "botania:blue_pavement_slab",
-      "botania:yellow_pavement",
-      "botania:yellow_pavement_stairs",
-      "botania:yellow_pavement_slab",
-      "botania:red_pavement",
-      "botania:red_pavement_stairs",
-      "botania:red_pavement_slab",
-      "botania:green_pavement",
-      "botania:green_pavement_stairs",
-      "botania:green_pavement_slab",
       "botania:mana_glass_pane",
       "botania:elf_glass_pane",
       "botania:bifrost_pane",
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:0,color2:0}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:11,color2:10}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:0,color2:3}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:3,color2:6}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:14,color2:14}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:5,color2:4}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:6,color2:0}"
-      },
-      {
-        "item": "botania:twig_wand",
-        "nbt": "{color1:6,color2:7}"
-      },
-      "botania:obedience_stick",
       "botania:lens_normal",
       "botania:lens_speed",
       "botania:lens_power",
@@ -16506,7 +15994,91 @@
       "botania:lens_tripwire",
       "botania:lens_storm",
       "botania:mana_gun",
-      "botania:clip"
+      "botania:clip",
+      "minecraft:music_disc_13",
+      "minecraft:music_disc_cat",
+      "minecraft:music_disc_blocks",
+      "minecraft:music_disc_chirp",
+      "minecraft:music_disc_far",
+      "minecraft:music_disc_mall",
+      "minecraft:music_disc_mellohi",
+      "minecraft:music_disc_stal",
+      "minecraft:music_disc_strad",
+      "minecraft:music_disc_ward",
+      "minecraft:music_disc_11",
+      "minecraft:music_disc_wait",
+      "minecraft:music_disc_otherside",
+      "minecraft:music_disc_5",
+      "minecraft:music_disc_pigstep",
+      "rubinated_nether:shimmer_disc",
+      "minecraft:music_disc_relic",
+      "quark:music_disc_endermosh",
+      "quark:music_disc_chatter",
+      "quark:music_disc_crickets",
+      "quark:music_disc_clock",
+      "quark:music_disc_fire",
+      "quark:music_disc_wind",
+      "quark:music_disc_rain",
+      "quark:music_disc_ocean",
+      "quark:music_disc_drips",
+      "minecraft:music_disc_tears",
+      "minecraft:music_disc_lava_chicken",
+      "minecraft:music_disc_bounce",
+      "supplementaries:music_disc_heave_ho",
+      "aether:music_disc_aether_tune",
+      "aether:music_disc_ascending_dawn",
+      "aether:music_disc_sliders_wrath",
+      "deep_aether:music_disc_a_morning_wish",
+      "deep_aether:music_disc_nabooru",
+      "deep_aether:music_disc_cyclone",
+      "deep_aether:music_disc_above_the_rain",
+      "deep_aether:music_disc_atta",
+      "deep_aether:music_disc_faent",
+      "deep_aether:music_disc_himininn",
+      "alexsmobs:music_disc_thime",
+      "alexsmobs:music_disc_daze",
+      "twilightforest:music_disc_thread",
+      "twilightforest:music_disc_findings",
+      "twilightforest:music_disc_radiance",
+      "twilightforest:music_disc_steps",
+      "twilightforest:music_disc_motion",
+      "twilightforest:music_disc_wayfarer",
+      "twilightforest:music_disc_home",
+      "idas:music_disc_slither",
+      "idas:music_disc_calidum",
+      "twilightforest:music_disc_maker",
+      "twilightforest:music_disc_superstitious",
+      "wizards_reborn:music_disc_arcanum",
+      "wizards_reborn:music_disc_mor",
+      "wizards_reborn:music_disc_reborn",
+      "wizards_reborn:music_disc_shimmer",
+      "wizards_reborn:music_disc_capitalism",
+      "wizards_reborn:music_disc_panache",
+      "wizards_reborn:music_disc_disco",
+      "twilightforest:naga_banner_pattern",
+      "twilightforest:lich_banner_pattern",
+      "twilightforest:minoshroom_banner_pattern",
+      "twilightforest:hydra_banner_pattern",
+      "twilightforest:knight_phantom_banner_pattern",
+      "twilightforest:ur_ghast_banner_pattern",
+      "twilightforest:alpha_yeti_banner_pattern",
+      "twilightforest:snow_queen_banner_pattern",
+      "twilightforest:quest_ram_banner_pattern",
+      "alexsmobs:banner_pattern_bear",
+      "alexsmobs:banner_pattern_australia_0",
+      "alexsmobs:banner_pattern_australia_1",
+      "alexsmobs:banner_pattern_new_mexico",
+      "alexsmobs:banner_pattern_brazil",
+      "wizards_reborn:creative_knowledge_scroll",
+      "wizards_reborn:creative_knowledge_ancient_scroll",
+      "wizards_reborn:creative_spell_scroll",
+      "wizards_reborn:creative_spell_ancient_scroll",
+      "wizards_reborn:violence_banner_pattern",
+      "wizards_reborn:reproduction_banner_pattern",
+      "wizards_reborn:cooperation_banner_pattern",
+      "wizards_reborn:hunger_banner_pattern",
+      "wizards_reborn:survival_banner_pattern",
+      "wizards_reborn:ascension_banner_pattern"
     ],
     "order": []
   },
@@ -16697,7 +16269,10 @@
       "create:chocolate_bucket",
       "alexsmobs:lobster_bucket",
       "alexsmobs:blobfish_bucket",
-      "alexsmobs:platypus_bucket"
+      "alexsmobs:platypus_bucket",
+      "alexsmobs:mudskipper_bucket",
+      "alexsmobs:potted_flutter",
+      "alexsmobs:devils_hole_pupfish_bucket"
     ],
     "order": []
   },
@@ -16714,14 +16289,96 @@
         "item": "minecraft:bow",
         "nbt": "{Damage:0}"
       },
-      "kubejs:botanist_bow",
       {
         "item": "minecraft:crossbow",
         "nbt": "{Damage:0}"
       },
       {
+        "item": "create:potato_cannon",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "quark:flamerang",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "alexsmobs:blood_sprayer",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "alexsmobs:hemolymph_blaster",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "alexsmobs:stink_ray",
+        "nbt": "{Damage:0}"
+      },
+      "aether:golden_dart_shooter",
+      "aether:poison_dart_shooter",
+      "aether:enchanted_dart_shooter",
+      "ancient_aether:aeronautic_dart_shooter",
+      "aether:golden_dart",
+      "aether:poison_dart",
+      "aether:enchanted_dart",
+      "aether:lightning_knife",
+      {
+        "item": "aether:phoenix_bow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "deep_aether:storm_bow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "twilightforest:triple_bow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "twilightforest:seeker_bow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "twilightforest:ice_bow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "twilightforest:ender_bow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "deep_aether:afterburner",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "irons_spellbooks:autoloader_crossbow",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "wizards_reborn:arcane_wood_bow",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_wood_crossbow",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      "botania:thorn_chakram",
+      "botania:flare_chakram",
+      "kubejs:botanist_bow",
+      {
         "item": "tide:starlight_bow",
         "nbt": "{Damage:0}"
+      },
+      {
+        "item": "quark:pickarang",
+        "nbt": "{Damage:0}"
+      },
+      {
+        "item": "wizards_reborn:arcane_wood_bow",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
+      },
+      {
+        "item": "wizards_reborn:arcane_wood_crossbow",
+        "nbt": "{Damage:0,arcaneEnchantments:{}}"
       },
       {
         "item": "minecraft:firework_rocket",
@@ -16735,6 +16392,22 @@
         "item": "minecraft:firework_rocket",
         "nbt": "{Fireworks:{Flight:3b}}"
       },
+      "supplementaries:bomb",
+      "supplementaries:bomb_blue",
+      "supplementaries:cannonball",
+      "minecraft:fire_charge",
+      "amendments:dragon_charge",
+      "minecraft:snowball",
+      "minecraft:egg",
+      "minecraft:brown_egg",
+      "minecraft:blue_egg",
+      "thermal:earth_grenade",
+      "thermal:phyto_grenade",
+      "thermal:nuke_grenade",
+      "thermal:explosive_grenade",
+      "thermal:lightning_grenade",
+      "thermal:ender_grenade",
+      "thermal:ice_grenade",
       "minecraft:arrow",
       "minecraft:spectral_arrow",
       {
@@ -17189,90 +16862,7 @@
       "alexsmobs:shark_tooth_arrow",
       "kubejs:explosive_arrow",
       "kubejs:lightning_arrow",
-      "kubejs:power_arrow",
-      "supplementaries:bomb",
-      "supplementaries:bomb_blue",
-      "supplementaries:cannonball",
-      "minecraft:fire_charge",
-      "amendments:dragon_charge",
-      "minecraft:snowball",
-      "minecraft:egg",
-      "minecraft:brown_egg",
-      "minecraft:blue_egg",
-      {
-        "item": "quark:pickarang",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "quark:flamerang",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "alexsmobs:blood_sprayer",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "alexsmobs:hemolymph_blaster",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "alexsmobs:stink_ray",
-        "nbt": "{Damage:0}"
-      },
-      "aether:golden_dart_shooter",
-      "aether:poison_dart_shooter",
-      "aether:enchanted_dart_shooter",
-      "ancient_aether:aeronautic_dart_shooter",
-      "aether:golden_dart",
-      "aether:poison_dart",
-      "aether:enchanted_dart",
-      "aether:lightning_knife",
-      {
-        "item": "aether:phoenix_bow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "deep_aether:storm_bow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "twilightforest:triple_bow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "twilightforest:seeker_bow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "twilightforest:ice_bow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "twilightforest:ender_bow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "deep_aether:afterburner",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "irons_spellbooks:autoloader_crossbow",
-        "nbt": "{Damage:0}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_bow",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_wood_crossbow",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      "botania:thorn_chakram",
-      "botania:flare_chakram",
-      {
-        "item": "create:potato_cannon",
-        "nbt": "{Damage:0}"
-      }
+      "kubejs:power_arrow"
     ],
     "order": []
   },
@@ -17293,6 +16883,12 @@
         "item": "thermal:fluid_cell",
         "nbt": "{BlockEntityTag:{TankInv:[{Amount:0,Capacity:32000,FluidName:\"minecraft:empty\",Tank:0b}]}}"
       },
+      "sophisticatedstorage:tank",
+      "sophisticatedstorage:copper_tank",
+      "sophisticatedstorage:iron_tank",
+      "sophisticatedstorage:gold_tank",
+      "sophisticatedstorage:diamond_tank",
+      "sophisticatedstorage:netherite_tank",
       "starbunclemania:fluid_jar",
       "minecraft:shulker_box",
       "minecraft:white_shulker_box",
@@ -17454,10 +17050,6 @@
       {
         "item": "sophisticatedbackpacks:backpack",
         "nbt": "{inventorySlots:27,upgradeSlots:1}"
-      },
-      {
-        "item": "sophisticatedbackpacks:backpack",
-        "nbt": "{borderColor:8439583,clothColor:8439583,inventorySlots:27,upgradeSlots:1}"
       },
       {
         "item": "sophisticatedbackpacks:backpack",
@@ -37896,7 +37488,13 @@
         "item": "sophisticatedstorage:packing_tape",
         "nbt": "{Damage:0}"
       },
-      "sophisticatedstorage:upgrade_base"
+      "sophisticatedstorage:upgrade_base",
+      "sophisticatedstorage:netherite_tank",
+      "sophisticatedstorage:diamond_tank",
+      "sophisticatedstorage:gold_tank",
+      "sophisticatedstorage:iron_tank",
+      "sophisticatedstorage:copper_tank",
+      "sophisticatedstorage:tank"
     ],
     "add_items": [
       "minecraft:bedrock"
@@ -53521,6 +53119,14 @@
       {
         "item": "alexsmobs:triops_eggs",
         "after": "alexsmobs:caiman_egg"
+      },
+      {
+        "item": "alexsmobs:crocodile_egg",
+        "after": "alexsmobs:triops_eggs"
+      },
+      {
+        "item": "alexsmobs:platypus_egg",
+        "after": "alexsmobs:crocodile_egg"
       }
     ],
     "order": []

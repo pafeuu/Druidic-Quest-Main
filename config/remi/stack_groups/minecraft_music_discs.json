@@ -3,5 +3,6 @@
   "id": "minecraft:music_discs",
   "tag": "minecraft:music_discs",
   "registry": "minecraft:item",
-  "enabled": true
+  "enabled": true,
+  "exclusions": "supplementaries:pancake"
 }
