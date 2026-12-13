@@ -2,7 +2,7 @@
 [claims]
 	#Chunks each player contributes to their team's claim limit
 	#Range: 0 ~ 100000
-	base_per_player = 16
+	base_per_player = 625
 	#Multiply the claim and force load bases by the member count. When false every team gets each base once, plus bonuses
 	scale_with_members = true
 	#Hard cap per team after bonuses, 0 for none
@@ -41,10 +41,10 @@
 [forceload]
 	#Force loaded chunks each player contributes to their team's limit
 	#Range: 0 ~ 100000
-	base_per_player = 4
+	base_per_player = 25
 	#Hard cap per team after bonuses, 0 for none
 	#Range: 0 ~ 1000000
-	max_per_team = 0
+	max_per_team = 50
 	#Keep chunks loaded while every member of the team is offline
 	offline = false
 	#How much a force loaded chunk runs: FULL ticks everything, BLOCKS runs machines, furnaces, crops and redstone but freezes mobs and items, LOAD only keeps the chunk in memory
@@ -129,11 +129,11 @@
 	raid_flags = ["break", "place", "containers", "use_blocks", "explosions", "pvp"]
 	#Tell online officers and the owner when someone outside the party is blocked in their claims
 	alert_officers = true
-	#Blocks anyone may use in a claim, ids or #tags. End an entry with =break, =place or =use,break to pick what anyone may do with it. The Reset button on the Config screen puts back the default list
+	#Blocks anyone may use in a claim, ids or #tags. End an entry with =break, =place or =use,break to pick what anyone may do with it. Add @ally, @member, @officer or @owner after the id or an action to need that access instead, like minecraft:chest=use@owner. The Reset button on the Config screen puts back the default list
 	exempt_blocks = ["#minecraft:buttons", "#minecraft:pressure_plates", "minecraft:ender_chest", "minecraft:crafting_table"]
-	#Items anyone may use on blocks in a claim, ids or #tags
+	#Items anyone may use on blocks in a claim, ids or #tags. Add @ally, @member, @officer or @owner to need that access instead, like minecraft:flint_and_steel@member
 	exempt_items = []
-	#Entities anyone may attack or interact with in a claim, ids or #tags. End an entry with =use or =attack to allow only that
+	#Entities anyone may attack or interact with in a claim, ids or #tags. End an entry with =use or =attack to allow only that. Add @ally, @member, @officer or @owner after the id or an action to need that access instead, like minecraft:villager=use@member
 	exempt_entities = []
 	#Parties can keep their own lists like the three above, for their whole party or one profile, from the Exceptions button on the Flags tab or /party exempt. Off ignores the lists of player parties, server claims keep theirs
 	party_exemptions = true
@@ -348,6 +348,9 @@
 	#Longest pass in hours
 	#Range: 1 ~ 87600
 	pass_max_hours = 720
+	#Who can put chunks on the market with sell, lease, auction and pass sell: OFFICERS (party members with the sell permission) or ADMINS only. Taking a listing down and listings already up are not affected. Admins can always list server chunks
+	#Allowed Values: OFFICERS, ADMINS
+	market_listing = "OFFICERS"
 
 [pricing]
 	#Price multipliers per dimension as id=multiplier, used for claim prices and upkeep
