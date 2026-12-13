@@ -49,11 +49,6 @@
             "source": "quark:tuff_bricks_wall",
             "target": "minecraft:tuff_brick_wall",
             "types": ["item","block"]
-        },
-        {
-            "source": "quark:tuff_pillar",
-            "target": "minecraft:tuff_pillar",
-            "types": ["item","block"]
         }
     
     ]
