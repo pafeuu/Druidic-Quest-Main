@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 5,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "minecraft:crimson_planks"
+	},
+	"result": "twilightforest:crimson_banister"
+}

@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 15,
+	"ingredient": {
+		"tag": "minecraft:dark_oak_planks"
+	},
+	"result": "handcrafted:dark_oak_drawer"
+}

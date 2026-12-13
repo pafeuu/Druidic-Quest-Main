@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient_count": 5,
+	"ingredient": {
+		"tag": "aether:skyroot_logs"
+	},
+	"result": "everycomp:hc/aether/skyroot_cupboard"
+}

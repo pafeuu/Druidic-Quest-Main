@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 15,
+	"ingredient": {
+		"tag": "ancient_aether:highsproot_planks"
+	},
+	"result": "everycomp:q/ancient_aether/highsproot_chest"
+}

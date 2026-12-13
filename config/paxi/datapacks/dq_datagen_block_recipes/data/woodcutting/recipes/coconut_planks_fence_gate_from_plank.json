@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:coconut_planks"
+	},
+	"result": "natures_spirit:coconut_fence_gate"
+}

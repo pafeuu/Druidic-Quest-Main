@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "minecraft:warped_logs"
+	},
+	"result": "supplementaries:sign_post_warped"
+}

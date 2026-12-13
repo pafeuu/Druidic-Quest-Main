@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "ars_nouveau:archwood_logs"
+	},
+	"result": "supplementaries:ars_nouveau/sign_post_archwood"
+}

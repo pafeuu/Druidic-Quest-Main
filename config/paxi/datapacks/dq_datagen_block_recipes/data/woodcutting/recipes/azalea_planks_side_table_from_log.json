@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 2,
+	"ingredient": {
+		"tag": "quark:azalea_logs"
+	},
+	"result": "everycomp:hc/quark/azalea_side_table"
+}

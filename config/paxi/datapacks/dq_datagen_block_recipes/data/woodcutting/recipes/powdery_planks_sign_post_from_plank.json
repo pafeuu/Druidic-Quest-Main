@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "mynethersdelight:powdery_planks"
+	},
+	"result": "supplementaries:mynethersdelight/sign_post_powdery"
+}

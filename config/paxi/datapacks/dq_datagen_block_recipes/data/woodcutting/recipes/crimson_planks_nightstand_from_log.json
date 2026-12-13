@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 4,
+	"ingredient": {
+		"tag": "minecraft:crimson_logs"
+	},
+	"result": "handcrafted:crimson_nightstand"
+}

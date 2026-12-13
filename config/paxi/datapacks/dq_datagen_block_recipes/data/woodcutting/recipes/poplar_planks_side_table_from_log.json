@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 2,
+	"ingredient": {
+		"tag": "minecraft:poplar_logs"
+	},
+	"result": "everycomp:hc/minecraft/poplar_side_table"
+}

@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "minecraft:warped_logs"
+	},
+	"result": "handcrafted:warped_corner_trim"
+}

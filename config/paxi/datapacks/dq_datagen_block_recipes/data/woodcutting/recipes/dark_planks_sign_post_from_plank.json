@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "twilightforest:dark_planks"
+	},
+	"result": "supplementaries:twilightforest/sign_post_dark"
+}

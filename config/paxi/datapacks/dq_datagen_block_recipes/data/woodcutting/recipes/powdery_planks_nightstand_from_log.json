@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 4,
+	"ingredient": {
+		"tag": "mynethersdelight:powdery_logs"
+	},
+	"result": "everycomp:hc/mynethersdelight/powdery_nightstand"
+}

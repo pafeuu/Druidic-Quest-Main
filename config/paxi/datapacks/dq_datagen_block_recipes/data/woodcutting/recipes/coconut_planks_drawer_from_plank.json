@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 15,
+	"ingredient": {
+		"tag": "natures_spirit:coconut_planks"
+	},
+	"result": "everycomp:hc/natures_spirit/coconut_drawer"
+}

@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "minecraft:pale_oak_logs"
+	},
+	"result": "everycomp:hc/minecraft/pale_oak_desk"
+}

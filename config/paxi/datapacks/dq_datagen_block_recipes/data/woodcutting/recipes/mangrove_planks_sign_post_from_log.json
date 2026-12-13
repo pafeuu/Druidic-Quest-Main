@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "twilightforest:mangrove_logs"
+	},
+	"result": "supplementaries:twilightforest/sign_post_mangrove"
+}

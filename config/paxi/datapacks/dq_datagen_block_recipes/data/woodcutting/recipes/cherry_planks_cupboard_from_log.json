@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient_count": 5,
+	"ingredient": {
+		"tag": "minecraft:cherry_logs"
+	},
+	"result": "handcrafted:cherry_cupboard"
+}

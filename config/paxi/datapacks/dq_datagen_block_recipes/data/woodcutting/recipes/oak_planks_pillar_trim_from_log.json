@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "minecraft:oak_logs"
+	},
+	"result": "handcrafted:oak_pillar_trim"
+}

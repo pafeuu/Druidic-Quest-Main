@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 5,
+	"ingredient": {
+		"tag": "deep_aether:sunroot_logs"
+	},
+	"result": "everycomp:hc/deep_aether/sunroot_drawer"
+}

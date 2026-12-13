@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 5,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "quark:ancient_planks"
+	},
+	"result": "everycomp:tf/quark/ancient_banister"
+}

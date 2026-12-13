@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 2,
+	"ingredient": {
+		"tag": "wizards_reborn:arcane_wood_logs"
+	},
+	"result": "everycomp:hc/wizards_reborn/arcane_wood_shelf"
+}

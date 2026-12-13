@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 5,
+	"ingredient": {
+		"tag": "quark:blossom_logs"
+	},
+	"result": "quark:blossom_ladder"
+}

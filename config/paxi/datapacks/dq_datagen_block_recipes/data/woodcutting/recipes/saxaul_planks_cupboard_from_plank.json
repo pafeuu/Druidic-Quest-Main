@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 5,
+	"ingredient": {
+		"tag": "natures_spirit:saxaul_planks"
+	},
+	"result": "everycomp:hc/natures_spirit/saxaul_cupboard"
+}

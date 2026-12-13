@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "minecraft:jungle_logs"
+	},
+	"result": "handcrafted:jungle_desk"
+}

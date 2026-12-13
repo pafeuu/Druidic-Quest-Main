@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:willow_planks"
+	},
+	"result": "everycomp:vanillabackport/natures_spirit/willow_shelf"
+}

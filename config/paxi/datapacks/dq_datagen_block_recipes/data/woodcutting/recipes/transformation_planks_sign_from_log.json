@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"tag": "twilightforest:transformation_logs"
+	},
+	"result": "twilightforest:transformation_sign"
+}

@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "thermal:rubberwood_planks"
+	},
+	"result": "thermal:rubberwood_stairs"
+}

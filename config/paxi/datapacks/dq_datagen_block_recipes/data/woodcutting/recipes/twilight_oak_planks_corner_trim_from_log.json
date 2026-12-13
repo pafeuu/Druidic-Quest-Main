@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "twilightforest:twilight_oak_logs"
+	},
+	"result": "everycomp:hc/twilightforest/twilight_oak_corner_trim"
+}

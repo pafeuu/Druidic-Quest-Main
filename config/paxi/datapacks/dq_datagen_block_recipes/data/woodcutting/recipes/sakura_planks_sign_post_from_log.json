@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "ancient_aether:sakura_logs"
+	},
+	"result": "supplementaries:ancient_aether/sign_post_sakura"
+}

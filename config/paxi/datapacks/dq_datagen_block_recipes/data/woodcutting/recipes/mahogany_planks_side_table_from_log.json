@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 2,
+	"ingredient": {
+		"tag": "natures_spirit:mahogany_logs"
+	},
+	"result": "everycomp:hc/natures_spirit/mahogany_side_table"
+}

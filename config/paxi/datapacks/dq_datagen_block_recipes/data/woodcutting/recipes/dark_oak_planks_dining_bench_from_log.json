@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"tag": "minecraft:dark_oak_logs"
+	},
+	"result": "handcrafted:dark_oak_dining_bench"
+}

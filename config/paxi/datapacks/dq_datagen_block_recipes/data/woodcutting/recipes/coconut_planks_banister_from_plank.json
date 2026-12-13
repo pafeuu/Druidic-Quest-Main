@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 5,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:coconut_planks"
+	},
+	"result": "everycomp:tf/natures_spirit/coconut_banister"
+}

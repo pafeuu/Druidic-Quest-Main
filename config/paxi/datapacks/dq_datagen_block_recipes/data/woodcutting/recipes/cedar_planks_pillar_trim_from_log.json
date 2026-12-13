@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "natures_spirit:cedar_logs"
+	},
+	"result": "everycomp:hc/natures_spirit/cedar_pillar_trim"
+}

@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 5,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:larch_planks"
+	},
+	"result": "everycomp:tf/natures_spirit/larch_banister"
+}

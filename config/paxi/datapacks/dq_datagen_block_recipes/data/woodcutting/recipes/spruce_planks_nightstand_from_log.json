@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 4,
+	"ingredient": {
+		"tag": "minecraft:spruce_logs"
+	},
+	"result": "handcrafted:spruce_nightstand"
+}

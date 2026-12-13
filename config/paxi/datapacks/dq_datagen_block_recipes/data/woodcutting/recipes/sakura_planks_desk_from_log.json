@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "ancient_aether:sakura_logs"
+	},
+	"result": "everycomp:hc/ancient_aether/sakura_desk"
+}

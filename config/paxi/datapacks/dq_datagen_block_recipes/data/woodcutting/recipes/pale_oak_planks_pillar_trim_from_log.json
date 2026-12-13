@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "minecraft:pale_oak_logs"
+	},
+	"result": "everycomp:hc/minecraft/pale_oak_pillar_trim"
+}

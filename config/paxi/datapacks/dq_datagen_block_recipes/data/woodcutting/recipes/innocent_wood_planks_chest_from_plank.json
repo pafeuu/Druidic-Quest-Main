@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 15,
+	"ingredient": {
+		"tag": "wizards_reborn:innocent_wood_planks"
+	},
+	"result": "everycomp:q/wizards_reborn/innocent_wood_chest"
+}

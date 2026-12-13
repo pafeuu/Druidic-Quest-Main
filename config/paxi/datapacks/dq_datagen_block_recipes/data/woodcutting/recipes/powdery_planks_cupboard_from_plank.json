@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 5,
+	"ingredient": {
+		"tag": "mynethersdelight:powdery_planks"
+	},
+	"result": "everycomp:hc/mynethersdelight/powdery_cupboard"
+}

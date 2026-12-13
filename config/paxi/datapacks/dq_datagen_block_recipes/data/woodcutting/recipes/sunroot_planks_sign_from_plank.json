@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "deep_aether:sunroot_planks"
+	},
+	"result": "deep_aether:sunroot_sign"
+}

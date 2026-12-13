@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"tag": "minecraft:warped_logs"
+	},
+	"result": "handcrafted:warped_dining_bench"
+}

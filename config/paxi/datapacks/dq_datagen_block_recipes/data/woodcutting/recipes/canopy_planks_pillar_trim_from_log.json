@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "twilightforest:canopy_logs"
+	},
+	"result": "everycomp:hc/twilightforest/canopy_pillar_trim"
+}

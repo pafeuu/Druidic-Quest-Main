@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "twilightforest:twilight_oak_planks"
+	},
+	"result": "everycomp:vanillabackport/twilightforest/twilight_oak_shelf"
+}

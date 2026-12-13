@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:fir_planks"
+	},
+	"result": "supplementaries:natures_spirit/sign_post_fir"
+}

@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient": {
+		"tag": "minecraft:poplar_logs"
+	},
+	"result": "supplementaries:minecraft/sign_post_poplar"
+}

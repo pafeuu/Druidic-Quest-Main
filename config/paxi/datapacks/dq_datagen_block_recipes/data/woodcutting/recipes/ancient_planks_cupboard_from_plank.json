@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 5,
+	"ingredient": {
+		"tag": "quark:ancient_planks"
+	},
+	"result": "everycomp:hc/quark/ancient_cupboard"
+}

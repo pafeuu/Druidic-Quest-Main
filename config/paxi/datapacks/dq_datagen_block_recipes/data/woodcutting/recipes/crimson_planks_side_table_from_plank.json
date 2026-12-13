@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 6,
+	"ingredient": {
+		"tag": "minecraft:crimson_planks"
+	},
+	"result": "handcrafted:crimson_side_table"
+}

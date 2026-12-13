@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 4,
+	"ingredient_count": 3,
+	"ingredient": {
+		"tag": "wizards_reborn:arcane_wood_planks"
+	},
+	"result": "supplementaries:wizards_reborn/sign_post_arcane_wood"
+}

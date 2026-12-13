@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 5,
+	"ingredient": {
+		"tag": "minecraft:pale_oak_logs"
+	},
+	"result": "everycomp:tf/minecraft/pale_oak_banister"
+}

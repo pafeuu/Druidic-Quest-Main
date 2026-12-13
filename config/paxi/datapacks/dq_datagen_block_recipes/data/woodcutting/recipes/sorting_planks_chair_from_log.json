@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "twilightforest:sorting_logs"
+	},
+	"result": "everycomp:hc/twilightforest/sorting_chair"
+}

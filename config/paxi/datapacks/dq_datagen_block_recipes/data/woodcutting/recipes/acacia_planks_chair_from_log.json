@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "minecraft:acacia_logs"
+	},
+	"result": "handcrafted:acacia_chair"
+}

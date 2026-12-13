@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 6,
+	"ingredient": {
+		"tag": "minecraft:cherry_planks"
+	},
+	"result": "handcrafted:cherry_nightstand"
+}

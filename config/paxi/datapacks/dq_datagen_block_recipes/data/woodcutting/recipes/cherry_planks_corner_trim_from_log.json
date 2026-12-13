@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "minecraft:cherry_logs"
+	},
+	"result": "handcrafted:cherry_corner_trim"
+}
