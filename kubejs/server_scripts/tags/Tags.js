@@ -464,6 +464,10 @@ ServerEvents.tags("item", (event) => {
     "#forge:tools/netherite",
   ]);
 
+  event.add("twilightforest:sorting_logs","#twilightforest:sortingwood_logs")
+  event.add("twilightforest:transformation_logs","#twilightforest:transwood_logs")
+  event.add("twilightforest:time_logs","#twilightforest:timewood_logs")
+  event.add("twilightforest:dark_logs","#twilightforest:darkwood_logs")
   event.add("ars_nouveau:archwood_logs", [
     'ars_nouveau:blue_archwood_log',
     'ars_nouveau:blue_archwood_wood',
@@ -582,6 +586,10 @@ ServerEvents.tags("item", (event) => {
     "immersive_weathering:mossy_stone_stairs",
     "immersive_weathering:charred_stairs",
   ]);
+  event.remove("minecraft:stairs",[
+    "deep_aether:blightmoss_holystone_brick_stairs",
+    'deep_aether:blightmoss_holystone_tile_stairs'
+  ])
 
   event.add("minecraft:slabs", "#quark:vertical_slabs");
   event.add("minecraft:slabs", [
@@ -746,6 +754,11 @@ ServerEvents.tags("item", (event) => {
     'minecraft:pink_concrete_slab',
     'natures_spirit:xeric_thatch_slab'
   ]);
+  event.remove("minecraft:slabs",[
+    'minecraft:petrified_oak_slab',
+    'deep_aether:blightmoss_holystone_brick_slab',
+    'deep_aether:blightmoss_holystone_tile_slab'
+  ])
 
   event.add("minecraft:walls", [
     "quark:paper_wall",
