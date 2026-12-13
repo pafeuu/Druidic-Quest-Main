@@ -5702,17 +5702,18 @@ Patch 6.0.0
 
 ### Updated Mods:
     -ReliableRemover
+    -
 
 ### Removed Mods:
     -XaeroWorldMap
     -XaeroMinimap
     -OpenPartiesAndClaims
-    -UniversalSawmill
 
 ### Added Mods:
     -EmbersAtlas
     -EmbersTeamsAndClaims
     -TrashSlot
+    -SawmillOnAStick
 
 ### Worldgen:
     -Removed Sulfur Caves
@@ -5725,7 +5726,8 @@ Patch 6.0.0
     -Changed for every slab block
     -Changed for every wooden door
     -Changed for every wooden trapdoor
-    -Stonecutter now serves the same purpose as the removed universal Saw
+    -Remade all the UniversalSawmill recipes
+    -All the crafting stations on a stick now require livingwood twig instead of a zinc tool handle
 
 ### Other:
     -Added missing slabs tag to kaolin slabs

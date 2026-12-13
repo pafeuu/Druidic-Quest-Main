@@ -6,15 +6,19 @@
   ],
   "icon": "crafting_on_a_stick:crafting_table",
   "x": 7.5,
-  "y": 2.5,
+  "y": 7,
   "deps": {
     "all": [
-      "tier_2/new_equipment_opportunity"
+      "tier_1/basic_automation_material"
     ]
   },
   "tasks": [
     {
       "item": "crafting_on_a_stick:crafting_table",
+      "type": "item"
+    },
+    {
+      "item": "sawmill_on_a_stick:sawmill",
       "type": "item"
     },
     {
@@ -30,10 +34,6 @@
     {
       "item": "thermal:silver_coin",
       "count": 6,
-      "type": "item"
-    },
-    {
-      "item": "thermal:ruby",
       "type": "item"
     },
     {

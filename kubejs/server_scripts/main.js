@@ -33,7 +33,17 @@ ServerEvents.recipes(event => {
 	event.remove({output:'#minecraft:swords'})*/
 
 
-	event.replaceInput({ mod: 'crafting_on_a_stick' }, 'minecraft:stick', 'kubejs:zinc_tool_handle')
+	event.replaceInput({ mod: 'crafting_on_a_stick' }, 'minecraft:stick', "botania:livingwood_twig")
+	event.shaped("sawmill_on_a_stick:sawmill",
+		[
+			" X",
+			"S "
+		],
+		{
+			X: "sawmill:sawmill",
+			S: "botania:livingwood_twig"
+		}
+	).id("sawmill_on_a_stick:sawmill_on_a_stick")
 	event.shapeless("2x minecraft:rooted_dirt", ["minecraft:dirt", "minecraft:mangrove_roots"])
 	event.shapeless("minecraft:rooted_dirt", ["minecraft:dirt", "minecraft:hanging_roots"])
 
