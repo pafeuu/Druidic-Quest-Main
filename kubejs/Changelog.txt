@@ -5701,7 +5701,7 @@ Patch 6.0.0
 # Patch 6.2.0
 
 ### Updated Mods:
-    -ReliableReliable
+    -ReliableRemover
 
 ### Removed Mods:
     -XaeroWorldMap
@@ -5720,8 +5720,22 @@ Patch 6.0.0
 ### Quests:
     -"Harvest your Wheat" now requires 5 wheat instead of 4
 
+### Recipes:
+    -Changed for every stair block
+    -Changed for every slab block
+    -Changed for every wooden door
+    -Changed for every wooden trapdoor
+    -Stonecutter now serves the same purpose as the removed universal Saw
+
+### Other:
+    -Added missing slabs tag to kaolin slabs
+    -Added missing stairs tag to concrete stairs
+    -Renamed Handcrafted Shelves to Big Shelves
+    -Sawmill GUI now always displays a search bar
+    -Fixed some of the tuff block variants being Unobtainable
+    -Removed duplicate calcite blocks between twigs and quark
+    -Removed pancake from the emi music discs group
 
 TODO - Balance Source Alloy tools and armor
 TODO - Add Terra Plate Ponder
 TODO - New outdoors panorama for main menu and indoor panorama for world selection
-TODO - Add a trashcan mod
