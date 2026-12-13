@@ -1,10 +1,11 @@
 # Chronos Backup
 #
-# These values load once when Minecraft starts (client or dedicated server).
-# Editing this file requires a full restart. Reloading the world does not apply changes.
+# Chronos reloads this file automatically a few seconds after you save it (when autoReload is true).
+# /chronos reload forces an immediate reload. A full restart is not required for these settings.
 #
-# The name of the folder that will contain the backups.
-# Example: "chronos"
+# Single folder name under the Minecraft run directory for backups.
+# Must not contain path separators or "..". Invalid values fall back to "backups".
+# Example: "backups"
 backupFolderName = "backups"
 
 # Whether chunk pruning is enabled for backup snapshots.
@@ -27,18 +28,31 @@ scheduleBackups = true
 backupIntervalSeconds = 7200
 
 # Maximum backups kept per world.
-# After a successful backup, oldest local snapshots are removed if this would be exceeded.
-# Cloud sync also trims remote Chronos backups to this cap.
+# One number applies to both local disk and remote (cloud) retention.
+# Two numbers separated by a comma set them separately: local, remote
+# (example: "5, 10" keeps 5 locally and 10 on the remote).
+# After a successful backup, oldest local and remote Chronos backups are trimmed to their caps.
+# Not enforced when compressionMethod = "git".
 # Recommended value: 5. Values lower than 3 save space but risk losing older restore points.
-# Values below 1 disable automatic removal.
+# Values below 1 disable automatic removal for that side.
 maxStoredBackups = 3
 
-# Snapshot storage: "zip" or "none".
-# "zip" uses zip for compression. "none" stores an uncompressed folder.
+# Snapshot storage: "zip", "7z" (or "7zip"), "none", or "git".
+# "zip": writes a compressed .zip per backup.
+# "7z": writes a compressed .7z per backup (LZMA2).
+# "none": stores an uncompressed folder per backup.
+# "git": instead of multiple loose backups, keeps an incremental Git repo for Git based backups,
+# which can be managed by git (cli) and Git-clients like Github Desktop.
+# Unchanged files are skipped for speed and space-efficiency.
+# maxStoredBackups is not applied in git mode.
 compressionMethod = "zip"
 
+# When true, git-mode prefers native git on PATH if available.
+# When false, git-mode always uses bundled gitoxide.
+allowNativeGit = true
+
 # Whether backups should be uploaded to Google Drive.
-# Requires OAuth credentials to be set up. On mod startup, check the console for instructions.
+# Requires OAuth credentials to be set up. After enabling, check the console for instructions.
 googleDriveEnabled = false
 
 # When true, keep local backups after a successful cloud upload.
@@ -62,5 +76,14 @@ copyBlacklist = [
 # 4 matches highly sensitive vanilla commands (e.g. /stop), 0 allows any command source that can run commands.
 commandRequiredPermissionLevel = 4
 
+# Label shown inside [brackets] on Chronos server chat messages on Minecraft 1.13+ (/tellraw).
+# Has no effect on 1.12 and below, which use /say (vanilla already labels those as server).
+# Example: "Chronos" renders as "[Chronos] "
+chatPrefix = "Chronos"
+
+# When true, Chronos polls this file about every second and reloads it automatically.
+# /chronos reload always forces a reload regardless of this setting.
+autoReload = true
+
 # Internal: Config format version (updated automatically when the layout changes).
-configVersion = 2
+configVersion = 4

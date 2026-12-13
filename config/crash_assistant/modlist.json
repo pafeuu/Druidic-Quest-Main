@@ -189,13 +189,13 @@
     "curseForgeHash": 685417741,
     "modrinthHash": "6c23a97d771ea7ad43bee9bd71d2f2a1f2084170"
   },
-  "arsdelight-1.2.2.jar": {
-    "jarName": "arsdelight-1.2.2.jar",
+  "arsdelight-1.2.3.jar": {
+    "jarName": "arsdelight-1.2.3.jar",
     "modId": "arsdelight",
     "name": "Ars Nouveau\u0027s Flavors \u0026 Delight",
-    "version": "1.2.2",
-    "curseForgeHash": 212494659,
-    "modrinthHash": "13e1f857377d9826a8d5113b55b4adc558e0001e"
+    "version": "1.2.3",
+    "curseForgeHash": 2019266285,
+    "modrinthHash": "e536459e9323e9dc5d22e8470be23c0f07662ae7"
   },
   "astrological-1.20.1-1.7.0.jar": {
     "jarName": "astrological-1.20.1-1.7.0.jar",
@@ -357,13 +357,13 @@
     "curseForgeHash": 1661898894,
     "modrinthHash": "80582e413216eb014d83252b05c731a4a151fe9b"
   },
-  "chronosbackups-1.20.0-1.20.1-1.1.3-forge.jar": {
-    "jarName": "chronosbackups-1.20.0-1.20.1-1.1.3-forge.jar",
+  "chronosbackups-1.20.0-1.20.1-1.2.1-forge.jar": {
+    "jarName": "chronosbackups-1.20.0-1.20.1-1.2.1-forge.jar",
     "modId": "chronosbackups",
     "name": "Chronos Backups",
-    "version": "1.1.3",
-    "curseForgeHash": 1323005011,
-    "modrinthHash": "26cd53edf86441c719d48294973cfcf86ff67866"
+    "version": "1.2.1",
+    "curseForgeHash": 3898291068,
+    "modrinthHash": "d89c520b50bfd047fbcbc9c4f8b0e0af091cbff2"
   },
   "citadel-2.6.3-1.20.1.jar": {
     "jarName": "citadel-2.6.3-1.20.1.jar",
@@ -373,13 +373,13 @@
     "curseForgeHash": 1762571121,
     "modrinthHash": "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316"
   },
-  "cloth-config-11.1.136-forge.jar": {
-    "jarName": "cloth-config-11.1.136-forge.jar",
+  "cloth-config-11.1.165-forge.jar": {
+    "jarName": "cloth-config-11.1.165-forge.jar",
     "modId": "cloth_config",
     "name": "Cloth Config v10 API",
-    "version": "11.1.136",
-    "curseForgeHash": 635589968,
-    "modrinthHash": "c65d07748acc57ceb45d53b3964368b84f34d54f"
+    "version": "11.1.165",
+    "curseForgeHash": 2599940594,
+    "modrinthHash": "9649282f21d2c8c5a9b7be819b42a68f16fb4194"
   },
   "Clumps-forge-1.20.1-12.0.0.4.jar": {
     "jarName": "Clumps-forge-1.20.1-12.0.0.4.jar",
@@ -397,13 +397,13 @@
     "curseForgeHash": 3041669468,
     "modrinthHash": "6f7c0056fece31bf393df450d79482810ed444af"
   },
-  "collective-1.20.1-8.88.jar": {
-    "jarName": "collective-1.20.1-8.88.jar",
+  "collective-1.20.1-8.97.jar": {
+    "jarName": "collective-1.20.1-8.97.jar",
     "modId": "collective",
     "name": "Collective",
-    "version": "8.88",
-    "curseForgeHash": 3625614715,
-    "modrinthHash": "8f67948eaed0744bbc3731fab8d024c0445dc2d1"
+    "version": "8.97",
+    "curseForgeHash": 319082626,
+    "modrinthHash": "9193adf9fabec8aaf281a691030812716c3c569f"
   },
   "combatroll-forge-1.3.3+1.20.1.jar": {
     "jarName": "combatroll-forge-1.3.3+1.20.1.jar",
@@ -597,13 +597,13 @@
     "curseForgeHash": 4038503866,
     "modrinthHash": "5cb604061e5b085703497586e2b634ed3f25ddf3"
   },
-  "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar": {
-    "jarName": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+  "drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar": {
+    "jarName": "drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar",
     "modId": "drippyloadingscreen",
     "name": "Drippy Loading Screen",
-    "version": "3.1.5",
-    "curseForgeHash": 3920786595,
-    "modrinthHash": "a33d48809db8a2f1eb3667fe140d7a4104d80dca"
+    "version": "3.2.1",
+    "curseForgeHash": 3775184208,
+    "modrinthHash": "faa2d180913ddae586c8d67195defcd4ac57ff71"
   },
   "druidic_quest_core-0.6.3.jar": {
     "jarName": "druidic_quest_core-0.6.3.jar",
@@ -653,29 +653,37 @@
     "curseForgeHash": 4281946638,
     "modrinthHash": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
   },
-  "embersatlas-forge-1.20.1-1.0.0.jar": {
-    "jarName": "embersatlas-forge-1.20.1-1.0.0.jar",
+  "embersatlas-forge-1.20.1-1.1.1.jar": {
+    "jarName": "embersatlas-forge-1.20.1-1.1.1.jar",
     "modId": "embersatlas",
     "name": "Ember\u0027s Atlas",
-    "version": "1.0.0",
-    "curseForgeHash": 1477690098,
-    "modrinthHash": "06adf6427f4524b5900bb28c173d0f07cc7f2858"
+    "version": "1.1.1",
+    "curseForgeHash": 371006372,
+    "modrinthHash": "c9dec7757fa3f2a633f96d1eace85001aabc6a6d"
   },
-  "embersclaims-forge-1.20.1-1.0.0.jar": {
-    "jarName": "embersclaims-forge-1.20.1-1.0.0.jar",
-    "modId": "embersclaims",
-    "name": "Ember\u0027s Teams and Claims",
-    "version": "1.0.0",
-    "curseForgeHash": 3518518834,
-    "modrinthHash": "6719d4d8fe4ac62deecc63308394748be3917ee7"
-  },
-  "embersquesting-forge-1.20.1-1.11.0.jar": {
-    "jarName": "embersquesting-forge-1.20.1-1.11.0.jar",
+  "embersquesting-forge-1.20.1-1.12.0.jar": {
+    "jarName": "embersquesting-forge-1.20.1-1.12.0.jar",
     "modId": "embersquesting",
     "name": "Ember\u0027s Questing",
-    "version": "1.11.0",
-    "curseForgeHash": 473050950,
-    "modrinthHash": "ea77184a15134b611abcdfb6990b18954df8397c"
+    "version": "1.12.0",
+    "curseForgeHash": 3205015402,
+    "modrinthHash": "fdb9b2c532e38209d88a75f66738c636117c885e"
+  },
+  "embersrestrictionslib-forge-1.20.1-1.0.1.jar": {
+    "jarName": "embersrestrictionslib-forge-1.20.1-1.0.1.jar",
+    "modId": "embersrestrictionslib",
+    "name": "Ember\u0027s Restrictions Lib",
+    "version": "1.0.1",
+    "curseForgeHash": 1441209362,
+    "modrinthHash": "22d48c76fdfcf5717db56ea0d1f613c7ac4641ae"
+  },
+  "embersteamsandclaims-forge-1.20.1-2.0.0.jar": {
+    "jarName": "embersteamsandclaims-forge-1.20.1-2.0.0.jar",
+    "modId": "embersteamsandclaims",
+    "name": "Ember\u0027s Teams and Claims",
+    "version": "2.0.0",
+    "curseForgeHash": 2800678321,
+    "modrinthHash": "79ca03140861250e9a5ff770d57177d3e669466c"
   },
   "emberstextapi-forge-1.20.1-3.0.5-all.jar": {
     "jarName": "emberstextapi-forge-1.20.1-3.0.5-all.jar",
@@ -749,13 +757,13 @@
     "curseForgeHash": 2384074866,
     "modrinthHash": "025499c74e1e9305fa931b44c3832f43b1925ec7"
   },
-  "fancymenu_forge_3.11.0_MC_1.20.1.jar": {
-    "jarName": "fancymenu_forge_3.11.0_MC_1.20.1.jar",
+  "fancymenu_forge_3.11.2_MC_1.20.1.jar": {
+    "jarName": "fancymenu_forge_3.11.2_MC_1.20.1.jar",
     "modId": "fancymenu",
     "name": "FancyMenu",
-    "version": "3.11.0",
-    "curseForgeHash": 573517703,
-    "modrinthHash": "cf118071ac1aace8f032b14c99a83c175f5a3ea5"
+    "version": "3.11.2",
+    "curseForgeHash": 4190193231,
+    "modrinthHash": "ab8bbfc5bb7a00284984af02c0c6bb67320de737"
   },
   "FarmersDelight-1.20.1-1.3.4.jar": {
     "jarName": "FarmersDelight-1.20.1-1.3.4.jar",
@@ -765,13 +773,13 @@
     "curseForgeHash": 1479167034,
     "modrinthHash": "26f615fd35f652021f5b0f1cba68afa7d578fe15"
   },
-  "fastasyncworldsave-1.20.1-2.6.jar": {
-    "jarName": "fastasyncworldsave-1.20.1-2.6.jar",
+  "fastasyncworldsave-1.20.1-2.7.jar": {
+    "jarName": "fastasyncworldsave-1.20.1-2.7.jar",
     "modId": "fastasyncworldsave",
     "name": "fastasyncworldsave mod",
-    "version": "1.20.1-2.6",
-    "curseForgeHash": 1473382339,
-    "modrinthHash": "3a3180f5fc9d1209ca0ad69084afe8ee42ba44d6"
+    "version": "1.20.1-2.7",
+    "curseForgeHash": 1057151989,
+    "modrinthHash": "9ef365aadac9493668bec5a634bfa1b5cb744299"
   },
   "FastFurnace-1.20.1-8.0.2.jar": {
     "jarName": "FastFurnace-1.20.1-8.0.2.jar",
@@ -821,13 +829,13 @@
     "curseForgeHash": 1365831376,
     "modrinthHash": "120b37446033b5816c3814163c14520a63e44db2"
   },
-  "fragmentum-5.5.0-1.20.1-forge.jar": {
-    "jarName": "fragmentum-5.5.0-1.20.1-forge.jar",
+  "fragmentum-5.6.0-1.20.1-forge.jar": {
+    "jarName": "fragmentum-5.6.0-1.20.1-forge.jar",
     "modId": "fragmentum",
     "name": "Fragmentum",
-    "version": "5.5.0",
-    "curseForgeHash": 2020170735,
-    "modrinthHash": "699cd973225dd837acb5be48422c15b7ba86d234"
+    "version": "5.6.0",
+    "curseForgeHash": 1992721183,
+    "modrinthHash": "805bfa2440af5efd09bdb5396da3002f780a5e52"
   },
   "fruitsdelight-1.1.4.jar": {
     "jarName": "fruitsdelight-1.1.4.jar",
@@ -957,13 +965,13 @@
     "curseForgeHash": 53948787,
     "modrinthHash": "d89ad3793ffb97df27f415ac6cc07c61460dd9f3"
   },
-  "incontrol-1.20-9.5.1.jar": {
-    "jarName": "incontrol-1.20-9.5.1.jar",
+  "incontrol-1.20-9.5.2.jar": {
+    "jarName": "incontrol-1.20-9.5.2.jar",
     "modId": "incontrol",
     "name": "InControl",
-    "version": "1.20-9.5.1",
-    "curseForgeHash": 3089346948,
-    "modrinthHash": "57db24e561a4aa373ca6832816e010ed03bd6a1a"
+    "version": "1.20-9.5.2",
+    "curseForgeHash": 2883835034,
+    "modrinthHash": "373879c03b5342dc13f42a2d394080600d14c578"
   },
   "insanelib-1.23.4.6.jar": {
     "jarName": "insanelib-1.23.4.6.jar",
@@ -973,13 +981,13 @@
     "curseForgeHash": 1032289239,
     "modrinthHash": "cca086a7ff34c4ffadb3caf3e825acb87f7e7322"
   },
-  "integrated_api-forge-1.20.1-1.10.0.jar": {
-    "jarName": "integrated_api-forge-1.20.1-1.10.0.jar",
+  "integrated_api-forge-1.20.1-1.10.1.jar": {
+    "jarName": "integrated_api-forge-1.20.1-1.10.1.jar",
     "modId": "integrated_api",
     "name": "Integrated API",
-    "version": "1.10.0",
-    "curseForgeHash": 2120918845,
-    "modrinthHash": "e06a05c4f1b1e8d1b7703b661e3708ea503f01c7"
+    "version": "1.10.1",
+    "curseForgeHash": 3220973179,
+    "modrinthHash": "750c4070433f8f25923e88b940f8334c94749896"
   },
   "integrated_stronghold-1.1.2+1.20.1-forge.jar": {
     "jarName": "integrated_stronghold-1.1.2+1.20.1-forge.jar",
@@ -1194,13 +1202,13 @@
     "curseForgeHash": 1956694745,
     "modrinthHash": "e44a12eb51813b16faaab89b8073ec63c746c1b0"
   },
-  "loot_journal-7.0.0-1.20.1-forge.jar": {
-    "jarName": "loot_journal-7.0.0-1.20.1-forge.jar",
+  "loot_journal-7.1.0-1.20.1-forge.jar": {
+    "jarName": "loot_journal-7.1.0-1.20.1-forge.jar",
     "modId": "loot_journal",
     "name": "Loot Journal",
-    "version": "7.0.0",
-    "curseForgeHash": 604171728,
-    "modrinthHash": "186d90f00ead8def8cea2039061a2cee63395b32"
+    "version": "7.1.0",
+    "curseForgeHash": 2531085513,
+    "modrinthHash": "a756c9ca681180b83449555eaff37c2a41a3513f"
   },
   "lootjs-forge-1.20.1-2.13.1.jar": {
     "jarName": "lootjs-forge-1.20.1-2.13.1.jar",
@@ -1586,21 +1594,21 @@
     "curseForgeHash": 2761634873,
     "modrinthHash": "a1b4c35aca869c8706fb62060c36e3e6468dd503"
   },
-  "reliable_recipes-3.9.0-1.20.1-forge.jar": {
-    "jarName": "reliable_recipes-3.9.0-1.20.1-forge.jar",
+  "reliable_recipes-3.9.1-1.20.1-forge.jar": {
+    "jarName": "reliable_recipes-3.9.1-1.20.1-forge.jar",
     "modId": "reliable_recipes",
     "name": "Reliable Recipes",
-    "version": "3.9.0+1.20.1",
-    "curseForgeHash": 1110424526,
-    "modrinthHash": "90da604b0e08ba7387152ea4f506fe0ca29ab427"
+    "version": "3.9.1+1.20.1",
+    "curseForgeHash": 3533034254,
+    "modrinthHash": "d80bd77970dbdd96117749b71e929f06d91bbeed"
   },
-  "reliable_remover-3.9.5-1.20.1-forge.jar": {
-    "jarName": "reliable_remover-3.9.5-1.20.1-forge.jar",
+  "reliable_remover-3.10.1-1.20.1-forge.jar": {
+    "jarName": "reliable_remover-3.10.1-1.20.1-forge.jar",
     "modId": "reliable_remover",
     "name": "Reliable Remover",
-    "version": "3.9.5+1.20.1",
-    "curseForgeHash": 4253203406,
-    "modrinthHash": "5c4da229c3f6b36356943bc3ef568d96146d2fd5"
+    "version": "3.10.1+1.20.1",
+    "curseForgeHash": 200773269,
+    "modrinthHash": "5bc5fa6a31baca9878196c072ae0941f4eadd7e3"
   },
   "reliable_replacer-1.9.1-1.20.1-forge.jar": {
     "jarName": "reliable_replacer-1.9.1-1.20.1-forge.jar",
@@ -1626,13 +1634,13 @@
     "curseForgeHash": 2962444694,
     "modrinthHash": "1ffe0925bb597da1bab48311981b253c1f42676e"
   },
-  "remi-forge-1.20.1-4.9.0.jar": {
-    "jarName": "remi-forge-1.20.1-4.9.0.jar",
+  "remi-forge-1.20.1-4.9.3.jar": {
+    "jarName": "remi-forge-1.20.1-4.9.3.jar",
     "modId": "remi",
     "name": "Reliable EMI",
-    "version": "4.9.0",
-    "curseForgeHash": 1755119446,
-    "modrinthHash": "4bf75a87836e5611d18b9340a25306effe8ffc01"
+    "version": "4.9.3",
+    "curseForgeHash": 2083566167,
+    "modrinthHash": "5e07d5478320d05ab4cef575bde1adac56d990c3"
   },
   "resourcefulconfig-forge-1.20.1-2.1.3.jar": {
     "jarName": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
@@ -1689,6 +1697,22 @@
     "version": "18.0.4",
     "curseForgeHash": 2158342034,
     "modrinthHash": "b74cf19aa180a1dcf9e3f079d571c9c160e11ae3"
+  },
+  "sawmill-1.20-1.4.11.jar": {
+    "jarName": "sawmill-1.20-1.4.11.jar",
+    "modId": "sawmill",
+    "name": "Universal Sawmill",
+    "version": "1.20-1.4.11",
+    "curseForgeHash": 3653131389,
+    "modrinthHash": "7d597a52617e775b6e8ae1a371af7e22e4f8bc31"
+  },
+  "sawmill_on_a_stick-1.0.0.jar": {
+    "jarName": "sawmill_on_a_stick-1.0.0.jar",
+    "modId": "sawmill_on_a_stick",
+    "name": "Sawmill On A Stick",
+    "version": "1.0.0",
+    "curseForgeHash": 1060548045,
+    "modrinthHash": "248de6664da3b90b8c55d3995afbb542fb9cac26"
   },
   "Searchables-forge-1.20.1-1.0.3.jar": {
     "jarName": "Searchables-forge-1.20.1-1.0.3.jar",
@@ -1754,21 +1778,21 @@
     "curseForgeHash": 2423313053,
     "modrinthHash": "1c8a22b8e1da93feb9a1c0e5a2c57dc805db9df7"
   },
-  "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar": {
-    "jarName": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+  "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar": {
+    "jarName": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
     "modId": "sophisticatedbackpacks",
     "name": "Sophisticated Backpacks",
-    "version": "3.26.22.2264",
-    "curseForgeHash": 4197137851,
-    "modrinthHash": "0942539932930b2f3ccf2e42cdbe5aad6dd1a7fd"
+    "version": "3.26.27.2293",
+    "curseForgeHash": 3174950985,
+    "modrinthHash": "70ec713232d99a9dffccc6a5c827d22facbb3774"
   },
-  "sophisticatedcore-1.20.1-1.5.42.2509.jar": {
-    "jarName": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
+  "sophisticatedcore-1.20.1-1.5.47.2523.jar": {
+    "jarName": "sophisticatedcore-1.20.1-1.5.47.2523.jar",
     "modId": "sophisticatedcore",
     "name": "Sophisticated Core",
-    "version": "1.5.42.2509",
-    "curseForgeHash": 1354501311,
-    "modrinthHash": "9e7eff323116c0fe976f929a0397a7836cb50120"
+    "version": "1.5.47.2523",
+    "curseForgeHash": 3928543627,
+    "modrinthHash": "2c3febca1b152c49f842c4ee4a4be33f9afd3e83"
   },
   "sophisticateditemactions-1.20.1-0.4.22.447.jar": {
     "jarName": "sophisticateditemactions-1.20.1-0.4.22.447.jar",
@@ -1786,13 +1810,13 @@
     "curseForgeHash": 3223203077,
     "modrinthHash": "b4d4caae7a79ad13f10ad1948e48b17fabae90a4"
   },
-  "sophisticatedstorage-1.20.1-1.5.25.2254.jar": {
-    "jarName": "sophisticatedstorage-1.20.1-1.5.25.2254.jar",
+  "sophisticatedstorage-1.20.1-1.5.29.2277.jar": {
+    "jarName": "sophisticatedstorage-1.20.1-1.5.29.2277.jar",
     "modId": "sophisticatedstorage",
     "name": "Sophisticated Storage",
-    "version": "1.5.25.2254",
-    "curseForgeHash": 3701631843,
-    "modrinthHash": "7694304a5d3659e4c4491f37aba5b21968db0464"
+    "version": "1.5.29.2277",
+    "curseForgeHash": 2920364646,
+    "modrinthHash": "31f3278e26c2ca7af3772b9ab1323aea7bd48e5e"
   },
   "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar": {
     "jarName": "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
@@ -1802,13 +1826,13 @@
     "curseForgeHash": 1437259887,
     "modrinthHash": "91716fd5db74ad79c646379fabf9c3cfc55993f3"
   },
-  "spacecatasb-20.17.1.jar": {
-    "jarName": "spacecatasb-20.17.1.jar",
+  "spacecatasb-20.17.2.jar": {
+    "jarName": "spacecatasb-20.17.2.jar",
     "modId": "spacecatasb",
     "name": "Armor Set Bonuses",
-    "version": "20.17.1",
-    "curseForgeHash": 3474304323,
-    "modrinthHash": "b25a346dbe44ffeed7214e82a2dbb0f8ae8f993b"
+    "version": "20.17.2",
+    "curseForgeHash": 839316460,
+    "modrinthHash": "43dc75c84e2446579a05209763e5a223b3cf79d7"
   },
   "spark-1.10.53-forge.jar": {
     "jarName": "spark-1.10.53-forge.jar",
@@ -1858,13 +1882,13 @@
     "curseForgeHash": 3278746764,
     "modrinthHash": "7ba008bc067c0ace2e81fe2112327f74f95a41b5"
   },
-  "structureessentials-1.20.1-5.1.jar": {
-    "jarName": "structureessentials-1.20.1-5.1.jar",
+  "structureessentials-1.20.1-5.2.jar": {
+    "jarName": "structureessentials-1.20.1-5.2.jar",
     "modId": "structureessentials",
     "name": "Structure Essentials mod",
-    "version": "1.20.1-5.0",
-    "curseForgeHash": 4289404090,
-    "modrinthHash": "a902167c4c3009d7271f60708b9f29f5d6a9a4ca"
+    "version": "1.20.1-5.2",
+    "curseForgeHash": 1258616252,
+    "modrinthHash": "d569b96921dc09b7e291453d9b033e4fb11616ed"
   },
   "suggestion-tweaker-1.20-1.5.2-forge.jar": {
     "jarName": "suggestion-tweaker-1.20-1.5.2-forge.jar",
@@ -1946,13 +1970,13 @@
     "curseForgeHash": 3161072900,
     "modrinthHash": "b1f7f35208168d7a24f1c08c66ae358a6c2a231b"
   },
-  "tooltipoverhaul-forge-1.20.1-2.1.1.jar": {
-    "jarName": "tooltipoverhaul-forge-1.20.1-2.1.1.jar",
+  "tooltipoverhaul-forge-1.20.1-2.2.0.jar": {
+    "jarName": "tooltipoverhaul-forge-1.20.1-2.2.0.jar",
     "modId": "tooltipoverhaul",
     "name": "Tooltip Overhaul",
-    "version": "2.1.1",
-    "curseForgeHash": 1950240677,
-    "modrinthHash": "2c87f493b19458d2528efa9e480dc3d734682ad6"
+    "version": "2.2.0",
+    "curseForgeHash": 4068013931,
+    "modrinthHash": "e671dbc415f918e991b3753082a71e77236d340d"
   },
   "toomanyrecipeviewers-0.9.4-mc.20.1.jar": {
     "jarName": "toomanyrecipeviewers-0.9.4-mc.20.1.jar",
