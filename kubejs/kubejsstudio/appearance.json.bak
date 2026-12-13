@@ -478,47 +478,231 @@
     },
     "handcrafted:acacia_shelf": {
       "key": "block.handcrafted.acacia_shelf",
-      "name": "Acacia Big Shelf"
+      "name": "Big Acacia Shelf"
     },
     "handcrafted:bamboo_shelf": {
       "key": "block.handcrafted.bamboo_shelf",
-      "name": "Bamboo Big Shelf"
+      "name": "Big Bamboo Shelf"
     },
     "handcrafted:birch_shelf": {
       "key": "block.handcrafted.birch_shelf",
-      "name": "Birch Big Shelf"
+      "name": "Big Birch Shelf"
     },
     "handcrafted:cherry_shelf": {
       "key": "block.handcrafted.cherry_shelf",
-      "name": "Cherry Big Shelf"
+      "name": "Big Cherry Shelf"
     },
     "handcrafted:crimson_shelf": {
       "key": "block.handcrafted.crimson_shelf",
-      "name": "Crimson Big Shelf"
+      "name": "Big Crimson Shelf"
     },
     "handcrafted:dark_oak_shelf": {
       "key": "block.handcrafted.dark_oak_shelf",
-      "name": "Dark Oak Big Shelf"
+      "name": "Big Dark Oak Shelf"
     },
     "handcrafted:jungle_shelf": {
       "key": "block.handcrafted.jungle_shelf",
-      "name": "Jungle Big Shelf"
+      "name": "Big Jungle Shelf"
     },
     "handcrafted:mangrove_shelf": {
       "key": "block.handcrafted.mangrove_shelf",
-      "name": "Mangrove Big Shelf"
+      "name": "Big Mangrove Shelf"
     },
     "handcrafted:oak_shelf": {
       "key": "block.handcrafted.oak_shelf",
-      "name": "Oak Big Shelf"
+      "name": "Big Oak Shelf"
     },
     "handcrafted:spruce_shelf": {
       "key": "block.handcrafted.spruce_shelf",
-      "name": "Spruce Big Shelf"
+      "name": "Spruce Shelf"
     },
     "handcrafted:warped_shelf": {
       "key": "block.handcrafted.warped_shelf",
-      "name": "Warped Big Shelf"
+      "name": "Warped Shelf"
+    },
+    "everycomp:hc/aether/skyroot_shelf": {
+      "key": "block.everycomp.hc.aether.skyroot_shelf",
+      "name": "Big Skyroot Shelf"
+    },
+    "everycomp:hc/ancient_aether/highsproot_shelf": {
+      "key": "block.everycomp.hc.ancient_aether.highsproot_shelf",
+      "name": "Big Highsproot Shelf"
+    },
+    "everycomp:hc/ancient_aether/sakura_shelf": {
+      "key": "block.everycomp.hc.ancient_aether.sakura_shelf",
+      "name": "Big Sakura Shelf"
+    },
+    "everycomp:hc/ars_nouveau/archwood_shelf": {
+      "key": "block.everycomp.hc.ars_nouveau.archwood_shelf",
+      "name": "Big Archwood Shelf"
+    },
+    "everycomp:hc/botania/dreamwood_shelf": {
+      "key": "block.everycomp.hc.botania.dreamwood_shelf",
+      "name": "Big Dreamwood Shelf"
+    },
+    "everycomp:hc/botania/livingwood_shelf": {
+      "key": "block.everycomp.hc.botania.livingwood_shelf",
+      "name": "Big Livingwood Shelf"
+    },
+    "everycomp:hc/deep_aether/conberry_shelf": {
+      "key": "block.everycomp.hc.deep_aether.conberry_shelf",
+      "name": "Big Conberry Shelf"
+    },
+    "everycomp:hc/deep_aether/cruderoot_shelf": {
+      "key": "block.everycomp.hc.deep_aether.cruderoot_shelf",
+      "name": "Big Cruderoot Shelf"
+    },
+    "everycomp:hc/deep_aether/roseroot_shelf": {
+      "key": "block.everycomp.hc.deep_aether.roseroot_shelf",
+      "name": "Big Roseroot Shelf"
+    },
+    "everycomp:hc/deep_aether/sunroot_shelf": {
+      "key": "block.everycomp.hc.deep_aether.sunroot_shelf",
+      "name": "Big Sunroot Shelf"
+    },
+    "everycomp:hc/deep_aether/yagroot_shelf": {
+      "key": "block.everycomp.hc.deep_aether.yagroot_shelf",
+      "name": "Big Yagroot Shelf"
+    },
+    "everycomp:hc/minecraft/pale_oak_shelf": {
+      "key": "block.everycomp.hc.minecraft.pale_oak_shelf",
+      "name": "Big Pale Oak Shelf"
+    },
+    "everycomp:hc/minecraft/poplar_shelf": {
+      "key": "block.everycomp.hc.minecraft.poplar_shelf",
+      "name": "Big Poplar Shelf"
+    },
+    "everycomp:hc/mynethersdelight/powdery_shelf": {
+      "key": "block.everycomp.hc.mynethersdelight.powdery_shelf",
+      "name": "Big Powdery Shelf"
+    },
+    "everycomp:hc/natures_spirit/aspen_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.aspen_shelf",
+      "name": "Big Aspen Shelf"
+    },
+    "everycomp:hc/natures_spirit/cedar_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.cedar_shelf",
+      "name": "Big Cedar Shelf"
+    },
+    "everycomp:hc/natures_spirit/coconut_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.coconut_shelf",
+      "name": "Big Coconut Shelf"
+    },
+    "everycomp:hc/natures_spirit/cypress_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.cypress_shelf",
+      "name": "Big Cypress Shelf"
+    },
+    "everycomp:hc/natures_spirit/fir_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.fir_shelf",
+      "name": "Big Fir Shelf"
+    },
+    "everycomp:hc/natures_spirit/ghaf_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.ghaf_shelf",
+      "name": "Big Ghaf Shelf"
+    },
+    "everycomp:hc/natures_spirit/joshua_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.joshua_shelf",
+      "name": "Big Joshua Shelf"
+    },
+    "everycomp:hc/natures_spirit/larch_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.larch_shelf",
+      "name": "Big Larch Shelf"
+    },
+    "everycomp:hc/natures_spirit/mahogany_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.mahogany_shelf",
+      "name": "Big Mahogany Shelf"
+    },
+    "everycomp:hc/natures_spirit/maple_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.maple_shelf",
+      "name": "Big Maple Shelf"
+    },
+    "everycomp:hc/natures_spirit/olive_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.olive_shelf",
+      "name": "Big Olive Shelf"
+    },
+    "everycomp:hc/natures_spirit/palo_verde_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.palo_verde_shelf",
+      "name": "Big Palo Verde Shelf"
+    },
+    "everycomp:hc/natures_spirit/redwood_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.redwood_shelf",
+      "name": "Big Redwood Shelf"
+    },
+    "everycomp:hc/natures_spirit/saxaul_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.saxaul_shelf",
+      "name": "Big Saxaul Shelf"
+    },
+    "everycomp:hc/natures_spirit/sugi_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.sugi_shelf",
+      "name": "Big Sugi Shelf"
+    },
+    "everycomp:hc/natures_spirit/willow_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.willow_shelf",
+      "name": "Big Willow Shelf"
+    },
+    "everycomp:hc/natures_spirit/wisteria_shelf": {
+      "key": "block.everycomp.hc.natures_spirit.wisteria_shelf",
+      "name": "Big Wisteria Shelf"
+    },
+    "everycomp:hc/naturesaura/ancient_shelf": {
+      "key": "block.everycomp.hc.naturesaura.ancient_shelf",
+      "name": "Big Ancient Shelf"
+    },
+    "everycomp:hc/quark/ancient_shelf": {
+      "key": "block.everycomp.hc.quark.ancient_shelf",
+      "name": "Big Ashen Shelf"
+    },
+    "everycomp:hc/quark/azalea_shelf": {
+      "key": "block.everycomp.hc.quark.azalea_shelf",
+      "name": "Big Azalea Shelf"
+    },
+    "everycomp:hc/quark/blossom_shelf": {
+      "key": "block.everycomp.hc.quark.blossom_shelf",
+      "name": "Big Trumpet Shelf"
+    },
+    "everycomp:hc/thermal/rubberwood_shelf": {
+      "key": "block.everycomp.hc.thermal.rubberwood_shelf",
+      "name": "Big Rubberwood Shelf"
+    },
+    "everycomp:hc/twilightforest/canopy_shelf": {
+      "key": "block.everycomp.hc.twilightforest.canopy_shelf",
+      "name": "Big Canopy Shelf"
+    },
+    "everycomp:hc/twilightforest/dark_shelf": {
+      "key": "block.everycomp.hc.twilightforest.dark_shelf",
+      "name": "Big Darkwood Shelf"
+    },
+    "everycomp:hc/twilightforest/mangrove_shelf": {
+      "key": "block.everycomp.hc.twilightforest.mangrove_shelf",
+      "name": "Big Mangrove Shelf"
+    },
+    "everycomp:hc/twilightforest/mining_shelf": {
+      "key": "block.everycomp.hc.twilightforest.mining_shelf",
+      "name": "Big Mining Shelf"
+    },
+    "everycomp:hc/twilightforest/sorting_shelf": {
+      "key": "block.everycomp.hc.twilightforest.sorting_shelf",
+      "name": "Big Sortingwood Shelf"
+    },
+    "everycomp:hc/twilightforest/time_shelf": {
+      "key": "block.everycomp.hc.twilightforest.time_shelf",
+      "name": "Big Timewood Shelf"
+    },
+    "everycomp:hc/twilightforest/transformation_shelf": {
+      "key": "block.everycomp.hc.twilightforest.transformation_shelf",
+      "name": "Big Transformation Shelf"
+    },
+    "everycomp:hc/twilightforest/twilight_oak_shelf": {
+      "key": "block.everycomp.hc.twilightforest.twilight_oak_shelf",
+      "name": "Big Twilight Oak Shelf"
+    },
+    "everycomp:hc/wizards_reborn/arcane_wood_shelf": {
+      "key": "block.everycomp.hc.wizards_reborn.arcane_wood_shelf",
+      "name": "Big Arcane Wood Shelf"
+    },
+    "everycomp:hc/wizards_reborn/innocent_wood_shelf": {
+      "key": "block.everycomp.hc.wizards_reborn.innocent_wood_shelf",
+      "name": "Big Innocent Wood Shelf"
     }
   }
 }
