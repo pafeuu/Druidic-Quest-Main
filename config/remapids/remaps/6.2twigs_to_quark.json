@@ -1,0 +1,25 @@
+{
+    "remaps": [
+        {
+            "source": "twigs:calcite_slab",
+            "target": "quark:calcite_slab",
+            "types": ["item","block"]
+        },
+        {
+            "source": "twigs:polished_calcite_slab",
+            "target": "quark:polished_calcite_slab",
+            "types": ["item","block"]
+        },
+        {
+            "source": "twigs:polished_calcite_stairs",
+            "target": "quark:polished_calcite_stairs",
+            "types": ["item","block"]
+        },
+        {
+            "source": "twigs:polished_calcite",
+            "target": "quark:polished_calcite",
+            "types": ["item","block"]
+        }
+    
+    ]
+}
