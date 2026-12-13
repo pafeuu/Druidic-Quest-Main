@@ -588,7 +588,9 @@ ServerEvents.tags("item", (event) => {
   ]);
   event.remove("minecraft:stairs",[
     "deep_aether:blightmoss_holystone_brick_stairs",
-    'deep_aether:blightmoss_holystone_tile_stairs'
+    'deep_aether:blightmoss_holystone_tile_stairs',
+    'deep_aether:gilded_holystone_tile_stairs',
+    'deep_aether:gilded_holystone_brick_stairs'
   ])
 
   event.add("minecraft:slabs", "#quark:vertical_slabs");
@@ -757,7 +759,11 @@ ServerEvents.tags("item", (event) => {
   event.remove("minecraft:slabs",[
     'minecraft:petrified_oak_slab',
     'deep_aether:blightmoss_holystone_brick_slab',
-    'deep_aether:blightmoss_holystone_tile_slab'
+    'deep_aether:blightmoss_holystone_tile_slab',
+    "astrological:marbled_jade_slab",
+    "twigs:calcite_slab",
+    'deep_aether:gilded_holystone_tile_slab',
+    'deep_aether:gilded_holystone_brick_slab'
   ])
 
   event.add("minecraft:walls", [

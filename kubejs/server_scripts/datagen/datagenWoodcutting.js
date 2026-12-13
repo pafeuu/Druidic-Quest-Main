@@ -1,285 +1,649 @@
-ServerEvents.recipes(event=>{
-    if (generateNewDataFiles==false)
+ServerEvents.recipes(event => {
+    if (generateNewDataFiles == false)
         return;
 
-    Ingredient.of("#minecraft:planks").itemIds.forEach(plank=>{
+    JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/sticks_from_log.json`, {
+        "type": "sawmill:woodcutting",
+        "count": 6,
+        "ingredient": {
+            "tag": "minecraft:logs"
+        },
+        "result": "minecraft:stick"
+    })
+
+    JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/sticks_from_planks.json`, {
+        "type": "sawmill:woodcutting",
+        "count": 2,
+        "ingredient": {
+            "tag": "minecraft:planks"
+        },
+        "result": "minecraft:stick"
+    })
+
+    Ingredient.of("#minecraft:planks").itemIds.forEach(plank => {
 
         let split = plank.split(":")
         let mod_id = split[0]
         let itemName = split[1]
-        let logTag = plank.replace("planks","logs")
-        let log = plank.replace("planks","log")
-        let strippedLog = plank.replace("planks","stripped_log")
-        let wood = plank.replace("planks","wood")
-        let strippedWood = plank.replace("planks","stripped_wood")
-        let slab = plank.replace("_planks", "_slab")
-        let pressurePlate = plank.replace("_planks", "_pressure_plate")
-        let stairs = plank.replace("_planks", "_stairs")
-        let trapdoor = plank.replace("_planks", "_trapdoor")
-        let door = plank.replace("_planks", "_door")
-        
-        if (mod_id=="everycomp")
-           return;
+        let woodType = itemName.replace("_planks", "")
+        let logTag = plank.replace("planks", "logs")
+        let log = plank.replace("planks", "log")
+        let strippedLog = plank.replace("planks", "stripped_log")
+        let wood = plank.replace("planks", "wood")
+        let strippedWood = plank.replace("planks", "stripped_wood")
+        let slab = plank.replace("planks", "slab")
+        let pressurePlate = plank.replace("planks", "pressure_plate")
+        let stairs = plank.replace("planks", "stairs")
+        let trapdoor = plank.replace("planks", "trapdoor")
+        let door = plank.replace("planks", "door")
+        let fence = plank.replace("planks", "fence")
+        let fenceGate = plank.replace("planks", "fence_gate")
+        let shelf = `minecraft:${woodType}_shelf`
 
-        if (mod_id=="botania")
-           return;
-        
+        let banister = `twilightforest:${woodType}_banister`
+
+        let ladder = `quark:${woodType}_ladder`
+        let chest = `quark:${woodType}_chest`
+
+        let sign = `${mod_id}:${woodType}_sign`
+
+        let signPost = `supplementaries:sign_post_${woodType}`
+
+        let bigShelf = `handcrafted:${woodType}_shelf`
+        let chair = `handcrafted:${woodType}_chair`
+        let bench = `handcrafted:${woodType}_bench`
+        let diningBench = `handcrafted:${woodType}_dining_bench`
+        let pillarTrim = `handcrafted:${woodType}_pillar_trim`
+        let cornerTrim = `handcrafted:${woodType}_corner_trim`
+        let sideTable = `handcrafted:${woodType}_side_table`
+        let desk = `handcrafted:${woodType}_desk`
+        let nightstand = `handcrafted:${woodType}_nightstand`
+        let cupboard = `handcrafted:${woodType}_cupboard`
+        let drawer = `handcrafted:${woodType}_drawer`
+
+        if (mod_id == "everycomp")
+            return;
+
+        if (mod_id == "botania")
+            return;
+
         if (itemName.startsWith("vertical"))
             return;
-        
 
-        if(mod_id=="quark"){
-            
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_from_log.json`,{
-                "type": "minecraft:stonecutting",
-                "count": 3,
-                "ingredient": {
-                    "tag": logTag
-                },
-                "result": plank
-            })
+        if (itemName.includes("towerwood"))
+            return;
 
-            /*JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","slab")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "##"
-                ],
-                "key": {
-                    "#": {
-                    "item": plank
-                    }
-                },
-                "result": {
-                    "item": plank+"_slab",
-                    "count": 4
-                }
-            }
-            )
+        if (itemName.includes("chiseled"))
+            return;
 
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","stairs")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "# ",
-                    "##"
-                ],
-                "key": {
-                    "#": {
-                    "item": plank
-                    }
-                },
-                "result": {
-                    "item": plank+"_stairs",
-                    "count": 4
-                }
-            }
-            )
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","pressure_plate")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": plank+"_slab"
-                    }
-                ],
-                "result": {
-                    "item": pressurePlate,
-                    "count": 1
-                }
-            })
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","door")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "##",
-                    "##",
-                    "##"
-                ],
-                "key": {
-                    "#": {
-                    "item": plank+"_slab"
-                    }
-                },
-                "result": {
-                    "item": door,
-                    "count": 3
-                }
-            }
-            )
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","trapdoor")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "###",
-                    "###"
-                ],
-                "key": {
-                    "#": {
-                    "item": plank+"_slab"
-                    }
-                },
-                "result": {
-                    "item": trapdoor,
-                    "count": 6
-                }
-            }
-            )
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/conversion/${itemName}`.replace("planks","pressure_plate")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": pressurePlate
-                    }
-                ],
-                "result": {
-                    "item": plank+"_slab",
-                    "count": 1
-                }
-            })
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/conversion/${itemName}`.replace("planks","door")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": door
-                    }
-                ],
-                "result": {
-                    "item": plank+"_slab",
-                    "count": 2
-                }
-            })
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/conversion/${itemName}`.replace("planks","trapdoor")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": trapdoor
-                    }
-                ],
-                "result": {
-                    "item": plank+"_slab",
-                    "count": 1
-                }
-            })*/
+        if (mod_id !== "minecraft") {
+            shelf = `everycomp:vanillabackport/${mod_id}/${woodType}_shelf`
+            bigShelf = `everycomp:hc/${mod_id}/${woodType}_shelf`
+            chair = `everycomp:hc/${mod_id}/${woodType}_chair`
+            bench = `everycomp:hc/${mod_id}/${woodType}_bench`
+            diningBench = `everycomp:hc/${mod_id}/${woodType}_dining_bench`
+            pillarTrim = `everycomp:hc/${mod_id}/${woodType}_pillar_trim`
+            cornerTrim = `everycomp:hc/${mod_id}/${woodType}_corner_trim`
+            sideTable = `everycomp:hc/${mod_id}/${woodType}_side_table`
+            desk = `everycomp:hc/${mod_id}/${woodType}_desk`
+            nightstand = `everycomp:hc/${mod_id}/${woodType}_nightstand`
+            cupboard = `everycomp:hc/${mod_id}/${woodType}_cupboard`
+            drawer = `everycomp:hc/${mod_id}/${woodType}_drawer`
+            signPost = `supplementaries:${mod_id}/sign_post_${woodType}`
         }
-        else{
+        if (mod_id !== "minecraft" && mod_id !== "twilightforest") {
+            banister = `everycomp:tf/${mod_id}/${woodType}_banister`
+        }
 
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_from_log.json`,{
-                "type": "minecraft:stonecutting",
-                "count": 3,
-                "ingredient": {
-                    "tag": logTag
-                },
-                "result": plank
-            })
+        if (mod_id !== "minecraft" && mod_id !== "quark" && mod_id !== "twilightforest") {
+            ladder = `everycomp:q/${mod_id}/${woodType}_ladder`
+            chest = `everycomp:q/${mod_id}/${woodType}_chest`
+        }
 
-            /*
-            JsonIO.write(`kubejs/data/${mod_id}/recipes/${itemName}`.replace("planks","stairs")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "# ",
-                    "##"
-                ],
-                "key": {
-                    "#": {
-                    "item": plank
-                    }
-                },
-                "result": {
-                    "item": stairs,
-                    "count": 4
-                }
-            })
+        if (mod_id !== "minecraft" && mod_id !== "quark" && mod_id) {
+            ladder = `everycomp:q/${mod_id}/${woodType}_ladder`
+        }
 
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","pressure_plate")+`.json`,{
-            "type": "minecraft:crafting_shapeless",
-            "ingredients": [
-                {
-                "item": slab
-                }
-            ],
-            "result": {
-                "item": pressurePlate,
-                "count": 1
-            }
+        if (mod_id == "twilightforest") {
+            chest = `twilightforest:${woodType}_chest`
+        }
+
+        if (mod_id == "quark") {
+            stairs = plank + "_stairs"
+            slab = plank + "_slab"
+        }
+        if (itemName == "oak_planks")
+            ladder = `minecraft:ladder`
+
+        if (itemName == "poplar_planks" || itemName == "pale_oak_planks") {
+            ladder = `everycomp:q/${mod_id}/${woodType}_ladder`
+            bigShelf = `everycomp:hc/${mod_id}/${woodType}_shelf`
+            chair = `everycomp:hc/${mod_id}/${woodType}_chair`
+            bench = `everycomp:hc/${mod_id}/${woodType}_bench`
+            diningBench = `everycomp:hc/${mod_id}/${woodType}_dining_bench`
+            pillarTrim = `everycomp:hc/${mod_id}/${woodType}_pillar_trim`
+            cornerTrim = `everycomp:hc/${mod_id}/${woodType}_corner_trim`
+            sideTable = `everycomp:hc/${mod_id}/${woodType}_side_table`
+            desk = `everycomp:hc/${mod_id}/${woodType}_desk`
+            nightstand = `everycomp:hc/${mod_id}/${woodType}_nightstand`
+            cupboard = `everycomp:hc/${mod_id}/${woodType}_cupboard`
+            drawer = `everycomp:hc/${mod_id}/${woodType}_drawer`
+            signPost = `supplementaries:${mod_id}/sign_post_${woodType}`
+            banister = `everycomp:tf/${mod_id}/${woodType}_banister`
+            chest = `everycomp:q/${mod_id}/${woodType}_chest`
+        }
+
+
+        if (mod_id == "ars_nouveau") {
+            chest = "ars_nouveau:archwood_chest"
+            //cabinet = "arsdelight:archwood_cabinet"
+        }
+
+
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": plank
         })
 
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","door")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "##",
-                    "##",
-                    "##"
-                ],
-                "key": {
-                    "#": {
-                    "item": slab
-                    }
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": log
+            },
+            "result": strippedLog
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": wood
+            },
+            "result": strippedWood
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 6,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": trapdoor
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_door_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": door
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_pressure_plate_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 6,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": pressurePlate
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_fence_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": fence
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_fence_gate_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": fenceGate
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_slab_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 6,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": slab
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_stairs_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 4,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": stairs
+        })
+
+        if(woodType=="cork_bamboo")
+            return;
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_shelf_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": shelf
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_ladder_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 5,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": ladder
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_banister_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 5,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": banister
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_chair_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": chair
+        })
+        
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_bench_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": bench
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_dining_bench_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": diningBench
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_pillar_trim_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 6,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": pillarTrim
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_corner_trim_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": cornerTrim
+        })
+
+        if (mod_id !== "ars_nouveau") {
+            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_sign_from_log.json`, {
+                "type": "sawmill:woodcutting",
+                "count": 2,
+                "ingredient": {
+                    "tag": logTag
                 },
-                "result": {
-                    "item": door,
-                    "count": 3
-                }
-            }
-            )
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks","trapdoor")+".json",{
-                "type": "minecraft:crafting_shaped",
-                "pattern": [
-                    "###",
-                    "###"
-                ],
-                "key": {
-                    "#": {
-                    "item": slab
-                    }
-                },
-                "result": {
-                    "item": trapdoor,
-                    "count": 6
-                }
-            }
-            )
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/conversion/${itemName}`.replace("planks","pressure_plate")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": pressurePlate
-                    }
-                ],
-                "result": {
-                    "item": slab,
-                    "count": 1
-                }
+                "result": sign
             })
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/conversion/${itemName}`.replace("planks","door")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": door
-                    }
-                ],
-                "result": {
-                    "item": slab,
-                    "count": 2
-                }
-            })
-
-            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/conversion/${itemName}`.replace("planks","trapdoor")+`.json`,{
-                "type": "minecraft:crafting_shapeless",
-                "ingredients": [
-                    {
-                    "item": trapdoor
-                    }
-                ],
-                "result": {
-                    "item": slab,
-                    "count": 1
-                }
-            })*/
         }
+
+        
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_sign_post_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 4,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": signPost
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_big_shelf_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 2,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": bigShelf
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_side_table_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 2,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": sideTable
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_desk_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": desk
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_nightstand_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 2,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": nightstand
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_nightstand_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 4,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": nightstand
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_cupboard_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient_count": 5,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": cupboard
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_drawer_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 5,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": drawer
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_chest_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 5,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": chest
+        })
+        
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": trapdoor
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_door_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": door
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_pressure_plate_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": pressurePlate
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_fence_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": fence
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_fence_gate_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": fenceGate
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_slab_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": slab
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_stairs_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 4,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": stairs
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_shelf_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": shelf
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_ladder_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 5,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": ladder
+        })
+        
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_banister_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 5,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": banister
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_chair_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": chair
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_bench_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": bench
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_dining_bench_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": diningBench
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_pillar_trim_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": pillarTrim
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_corner_trim_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": cornerTrim
+        })
+
+        if (mod_id !== "ars_nouveau") {
+            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_sign_from_plank.json`, {
+                "type": "sawmill:woodcutting",
+                "count": 2,
+                "ingredient_count": 3,
+                "ingredient": {
+                    "tag": plank
+                },
+                "result": sign
+            })
+        }
+
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_sign_post_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 4,
+            "ingredient_count": 3,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": signPost
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_big_shelf_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 6,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": bigShelf
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_side_table_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 6,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": sideTable
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_desk_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 9,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": desk
+        })
+
+
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_nightstand_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 6,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": nightstand
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_cupboard_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient_count": 5,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": cupboard
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_drawer_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 15,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": drawer
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_chest_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 15,
+            "ingredient": {
+                "tag": plank
+            },
+            "result": chest
+        })
+        
+
+
 
     })
 
