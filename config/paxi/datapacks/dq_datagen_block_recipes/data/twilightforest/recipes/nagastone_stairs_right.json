@@ -1,12 +1,12 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"pattern": [
-		"# ",
-		"##"
+		"##",
+		" #"
 	],
 	"key": {
 		"#": {
-			"item": "twilightforest:nagastone_right"
+			"item": "twilightforest:etched_nagastone"
 		}
 	},
 	"result": {
