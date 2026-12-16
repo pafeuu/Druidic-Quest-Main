@@ -45,7 +45,7 @@ ServerEvents.recipes(event => {
     event.remove({id:"wizards_reborn:integration/create/crushing/arcanum"})
     event.remove({id:"wizards_reborn:shapeless/arcanum_dust_with_redstone"})
 
-    MillingWithExtras(1, 'create:wheat_flour', 2, 1, 'create:wheat_flour', 0.5, 'minecraft:wheat', 2, 'create:milling/wheat')
+    MillingWithExtras(1, 'create:wheat_flour', 2, 1, 'create:wheat_flour', 0.5, 'minecraft:wheat', 1, 'create:milling/wheat')
     MillingWithExtras(1, "vintagedelight:raw_oats", 2, 1, "vintagedelight:raw_oats", 0.5, 'vintagedelight:oat', 2, 'vintagedelight:create/milling/oat')
     
     
