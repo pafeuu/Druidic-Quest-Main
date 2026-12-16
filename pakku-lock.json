@@ -2033,7 +2033,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "collective-1.20.1-9.0.jar",
+                    "file_name": "collective-1.20.1-9.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2044,16 +2044,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10342/124/collective-1.20.1-9.0.jar",
-                    "id": "10342124",
+                    "url": "https://edge.forgecdn.net/files/10354/98/collective-1.20.1-9.1.jar",
+                    "id": "10354098",
                     "parent_id": "342584",
                     "hashes": {
-                        "sha1": "48a9c14928402e2bb649b340a1bd65c1f577b988",
-                        "md5": "c0ac34c137fb9b509afd013186a74458"
+                        "sha1": "b7ca3bebd7091f11e7acb13b340427a633e38581",
+                        "md5": "b7b7284140d18017c4b51a14541a7a1f"
                     },
                     "required_dependencies": [],
-                    "size": 1223962,
-                    "date_published": "2026-12-15T22:27:58.193Z"
+                    "size": 1229404,
+                    "date_published": "2026-12-16T12:07:48.580Z"
                 }
             ]
         },

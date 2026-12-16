@@ -5702,7 +5702,29 @@ Patch 6.0.0
 
 ### Updated Mods:
     -ReliableRemover
-    -
+    -ChronosBackups
+    -FancyMenu
+    -InControl
+    -TooltipOverhaul
+    -Collective
+    -ClothConfig
+    -StructureEssential
+    -SophisticatedStorage
+    -SophisticatedCore
+    -SophisticatedBackpacks
+    -Fragmentum
+    -EmberQuesting
+    -ReliableRecipes
+    -ReliableRecipes
+    -REMI
+    -LootJournal
+    -IntegratedAPI
+    -ArsNFlavoursNDelight
+    -FastAsyncWorldSave
+    -ArmorSetBonuses
+    -DrippyLoadingScreen
+    -EmbersAtlas
+
 
 ### Removed Mods:
     -XaeroWorldMap
@@ -5712,6 +5734,7 @@ Patch 6.0.0
 ### Added Mods:
     -EmbersAtlas
     -EmbersTeamsAndClaims
+    -EmbersRestrictionsLib
     -TrashSlot
     -SawmillOnAStick
 
@@ -5738,6 +5761,71 @@ Patch 6.0.0
     -Removed duplicate calcite blocks between twigs and quark
     -Removed pancake from the emi music discs group
 
+# Patch 6.2.0a
+
+### Removed test quest styling and reverted back to the original theme
+
+# Patch 6.2.1
+
+### Removed Mods:
+    -Controlling
+    -RawVisualKeybinder
+
+### Added Mods:
+    -ControlFreak
+
+### Updated Mods:
+    -ReliableReplacer
+    -REMI
+    -ImmediatelyFast
+    -Collective
+
+### Removed Items:
+    -Twig's tables(remapped to handcrafted tables)
+
+### Recipes:
+    -Fixed all the broken tag recipes in the sawmill
+    -Added missing tables recipes to the sawmill
+    -Added missing stripping recipes to the sawmill
+    -Added missing posts recipes to the sawmill
+    -Changed the recipe for the livingwood twigs to match regular sticks
+    -Removed the vanilla plank recipe left out by accident
+
+# Patch 6.2.2
+
+### Recipes:
+    -Fixed recipes for botania wood blocks
+
+### Quests:
+    -Added a scene for Terrestrial Agglomeration Plate
+
+# Patch 6.2.3
+
+### Updated Mods:
+    -ModernFix
+    -AWI
+    -ACI
+    -ALI
+    -ALICompat
+    -Collective
+    -IronsLib
+
+### Recipes:
+    -Buffed arcane wood branch recipe
+    -Buffed ancient wood rod recipe
+    -Changed the shape for the livingwood twig recipe
+    -Regular sticks cannot be crafted with livingwood, arcanewood or ancient planks anymore
+    -Fixed lodestone recipe to use iron ingot
+    -Added recipes for dq core planks to the sawmill
+    -Added recipes for livingwood twig to the sawmill
+    -Added recipes for arcanewood branch to the sawmill
+    -Added recipes for ancient wood rod to the sawmill
+
+### Other:
+    -Adjusted default keybinds to get rid off the keybinds used for development
+    -Datagen scripts no longer ships with a modpack
+
+TODO - set up Control Freak remove controlling and RawVisualKeybinder
 TODO - Balance Source Alloy tools and armor
 TODO - Add Terra Plate Ponder
 TODO - New outdoors panorama for main menu and indoor panorama for world selection
