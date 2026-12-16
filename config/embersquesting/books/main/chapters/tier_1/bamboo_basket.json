@@ -1,10 +1,10 @@
 {
-  "title": "Bamboo Basket",
+  "title": "Basket",
   "description": [
     "Kind of like a hopper...",
     "The basket picks up items from the block space next to its open side! They can be placed in any direction."
   ],
-  "icon": "farmersdelight:bamboo_basket",
+  "icon": "farmersdelight:wooden_basket",
   "x": 7.5,
   "deps": {
     "all": [
@@ -13,8 +13,12 @@
   },
   "tasks": [
     {
-      "item": "farmersdelight:bamboo_basket",
-      "type": "item"
+      "items": [
+        "farmersdelight:wooden_basket",
+        "farmersdelight:bamboo_basket"
+      ],
+      "type": "item",
+      "title": "Gather Basket"
     }
   ],
   "rewards": [

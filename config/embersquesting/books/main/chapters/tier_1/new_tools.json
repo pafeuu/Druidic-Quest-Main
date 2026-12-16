@@ -24,26 +24,27 @@
     {
       "tag": "forge:tools/iron",
       "type": "item",
-      "title": "Any #forge:tools/iron"
+      "title": "Any Iron Tool"
     },
     {
       "tag": "forge:tools/copper",
       "type": "item",
-      "title": "Any #forge:tools/copper"
+      "title": "Any Copper Tool"
     },
     {
       "tag": "forge:tools/silver",
       "type": "item",
-      "title": "Any #forge:tools/silver"
+      "title": "Any Silver Tool"
     },
     {
       "tag": "forge:tools/lead",
       "type": "item",
-      "title": "Any #forge:tools/lead"
+      "title": "Any Lead Tool"
     },
     {
       "filter": "or(item(kubejs:bronze_pickaxe) item(kubejs:bronze_shovel) item(kubejs:bronze_hoe))",
-      "type": "item"
+      "type": "item",
+      "title": "Any Bronze Tool"
     }
   ],
   "rewards": [

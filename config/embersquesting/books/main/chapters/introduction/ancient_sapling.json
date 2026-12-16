@@ -24,11 +24,11 @@
   ],
   "rewards": [
     {
-      "item": "naturesaura:eye",
+      "item": "thermal:silver_coin",
       "type": "item"
     }
   ],
-  "invisible_until_deps_visible": true,
   "progression": "linear",
-  "shape": "gear"
+  "shape": "gear",
+  "invisible_until_deps_visible": true
 }
