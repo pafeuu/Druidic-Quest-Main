@@ -40,6 +40,9 @@ ServerEvents.recipes(event => {
         let fenceGate = plank.replace("planks", "fence_gate")
         let shelf = `minecraft:${woodType}_shelf`
 
+        if (plank == "naturesaura:ancient_planks")
+            console.log("natures aura found")
+        
         let banister = `twilightforest:${woodType}_banister`
 
         let ladder = `quark:${woodType}_ladder`
@@ -66,8 +69,17 @@ ServerEvents.recipes(event => {
         let drawer = `handcrafted:${woodType}_drawer`
         let table = `handcrafted:${woodType}_table`
 
+        if (mod_id == "naturesaura")
+            itemName = "na_" + itemName
+
         if (mod_id == "everycomp")
             return;
+
+        if (woodType == "innocent_wood")
+        {
+            wood = wood.replace("_wood","") 
+            strippedWood = strippedWood.replace("_wood","")
+        }
 
         if (itemName.startsWith("vertical"))
             return;
@@ -84,6 +96,7 @@ ServerEvents.recipes(event => {
             return;
 
         if (woodType == "crimson" || woodType == "warped") {
+            console.log("warped or crimson wood type found")
             log = log.replace("log", "stem")
             strippedLog = strippedLog.replace("log", "stem")
             wood = wood.replace("wood", "hyphae")
@@ -171,7 +184,7 @@ ServerEvents.recipes(event => {
         if (woodType !== "cork_bamboo") {
             JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_log_stripping.json`, {
                 "type": "sawmill:woodcutting",
-                "count": 3,
+                "count": 1,
                 "ingredient": {
                     "item": log
                 },
@@ -180,7 +193,7 @@ ServerEvents.recipes(event => {
 
             JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_wood_stripping.json`, {
                 "type": "sawmill:woodcutting",
-                "count": 3,
+                "count": 1,
                 "ingredient": {
                     "item": wood
                 },
@@ -197,26 +210,8 @@ ServerEvents.recipes(event => {
             "result": plank
         })
 
-        if(woodType=="shimmerwood")
+        if (woodType == "shimmerwood")
             return;
-        
-        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
-            "type": "sawmill:woodcutting",
-            "count": 1,
-            "ingredient": {
-                "tag": log
-            },
-            "result": strippedLog
-        })
-
-        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
-            "type": "sawmill:woodcutting",
-            "count": 1,
-            "ingredient": {
-                "tag": wood
-            },
-            "result": strippedWood
-        })
 
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
             "type": "sawmill:woodcutting",
