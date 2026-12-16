@@ -5825,6 +5825,22 @@ Patch 6.0.0
     -Adjusted default keybinds to get rid off the keybinds used for development
     -Datagen scripts no longer ships with a modpack
 
+# Patch 6.2.4
+
+### Recipes:
+    -Fixed all of the recipe conflicts(mostly pressure plates and carpets)
+
+# Patch 6.2.5
+
+### Recipes:
+    -Crafting flour from mortar now only deals 1 damage to the mortar
+
+### Quests:
+    -Basket quest now completes with any basket
+    -Ancient sapling quest now gives 1 silver coin as a reward instead of environmental eye
+    -The Big Oven quest now gives environmental eye as a reward
+
+TODO - do something about the amethyst needed for crushing catalyst
 TODO - set up Control Freak remove controlling and RawVisualKeybinder
 TODO - Balance Source Alloy tools and armor
 TODO - Add Terra Plate Ponder
