@@ -5,29 +5,29 @@
     "name": "forge",
     "version": "fmlloader-1.20.1-47.4.28.jar"
   },
-  "AdvancedCoreInfo-forge-1.20.1-1.6.0.jar": {
-    "jarName": "AdvancedCoreInfo-forge-1.20.1-1.6.0.jar",
+  "AdvancedCoreInfo-forge-1.20.1-1.7.0.jar": {
+    "jarName": "AdvancedCoreInfo-forge-1.20.1-1.7.0.jar",
     "modId": "aci",
     "name": "AdvancedCoreInfo",
-    "version": "1.6.0",
-    "curseForgeHash": 1576995825,
-    "modrinthHash": "de52d91e78d17ca443170f3d454bb7710e835099"
+    "version": "1.7.0",
+    "curseForgeHash": 411675660,
+    "modrinthHash": "cbddaf45337a5f7e7f8a0768eddb612e016ae55f"
   },
-  "AdvancedLootInfo-forge-1.20.1-2.6.0.jar": {
-    "jarName": "AdvancedLootInfo-forge-1.20.1-2.6.0.jar",
+  "AdvancedLootInfo-forge-1.20.1-3.0.0.jar": {
+    "jarName": "AdvancedLootInfo-forge-1.20.1-3.0.0.jar",
     "modId": "ali",
     "name": "AdvancedLootInfo",
-    "version": "2.6.0",
-    "curseForgeHash": 935213622,
-    "modrinthHash": "bda582ac4ed71569e2f3c914c538b97ab5b31e47"
+    "version": "3.0.0",
+    "curseForgeHash": 2021154017,
+    "modrinthHash": "88a17af002a9866e6bc36aa8e82f5e1469f25323"
   },
-  "AdvancedWorldgenInfo-forge-1.20.1-1.3.3.jar": {
-    "jarName": "AdvancedWorldgenInfo-forge-1.20.1-1.3.3.jar",
+  "AdvancedWorldgenInfo-forge-1.20.1-1.4.0.jar": {
+    "jarName": "AdvancedWorldgenInfo-forge-1.20.1-1.4.0.jar",
     "modId": "awi",
     "name": "AdvancedWorldgenInfo",
-    "version": "1.3.3",
-    "curseForgeHash": 1196423508,
-    "modrinthHash": "6720cb6be0339f9f0971eb77e4fb351e2f3a20f6"
+    "version": "1.4.0",
+    "curseForgeHash": 264608212,
+    "modrinthHash": "4958f27df275b0429e66683fe6d11799a3ad27d9"
   },
   "advancementframes-1.20-2.2.8.jar": {
     "jarName": "advancementframes-1.20-2.2.8.jar",
@@ -93,13 +93,13 @@
     "curseForgeHash": 1000930585,
     "modrinthHash": "dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f"
   },
-  "ALICompat-forge-1.20.1-1.3.1.jar": {
-    "jarName": "ALICompat-forge-1.20.1-1.3.1.jar",
+  "ALICompat-forge-1.20.1-1.4.1.jar": {
+    "jarName": "ALICompat-forge-1.20.1-1.4.1.jar",
     "modId": "alicompat",
     "name": "ALICompat",
-    "version": "1.3.1",
-    "curseForgeHash": 573820372,
-    "modrinthHash": "28a74f952ceb80106f0aac021e22f746a761a4d0"
+    "version": "1.4.1",
+    "curseForgeHash": 3120403830,
+    "modrinthHash": "e356847332205b3ea04b4248e965309a00f287cb"
   },
   "amendments-1.20-2.2.6.jar": {
     "jarName": "amendments-1.20-2.2.6.jar",
@@ -397,13 +397,13 @@
     "curseForgeHash": 3041669468,
     "modrinthHash": "6f7c0056fece31bf393df450d79482810ed444af"
   },
-  "collective-1.20.1-8.97.jar": {
-    "jarName": "collective-1.20.1-8.97.jar",
+  "collective-1.20.1-9.0.jar": {
+    "jarName": "collective-1.20.1-9.0.jar",
     "modId": "collective",
     "name": "Collective",
-    "version": "8.97",
-    "curseForgeHash": 319082626,
-    "modrinthHash": "9193adf9fabec8aaf281a691030812716c3c569f"
+    "version": "9.0",
+    "curseForgeHash": 24048686,
+    "modrinthHash": "48a9c14928402e2bb649b340a1bd65c1f577b988"
   },
   "combatroll-forge-1.3.3+1.20.1.jar": {
     "jarName": "combatroll-forge-1.3.3+1.20.1.jar",
@@ -453,13 +453,13 @@
     "curseForgeHash": 1817683668,
     "modrinthHash": "80bd5223cd8984dc1038cb9f2d1cb6b97f31998a"
   },
-  "Controlling-forge-1.20.1-12.0.2.jar": {
-    "jarName": "Controlling-forge-1.20.1-12.0.2.jar",
-    "modId": "controlling",
-    "name": "Controlling",
-    "version": "12.0.2",
-    "curseForgeHash": 2144346557,
-    "modrinthHash": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd"
+  "control_freak-forge-1.20.1-1.3.0.jar": {
+    "jarName": "control_freak-forge-1.20.1-1.3.0.jar",
+    "modId": "control_freak",
+    "name": "Control Freak",
+    "version": "1.3.0",
+    "curseForgeHash": 1370731646,
+    "modrinthHash": "f0ac6c2e79859f713184aa3145754767fd18d875"
   },
   "copycats-3.0.10+mc.1.20.1-forge.jar": {
     "jarName": "copycats-3.0.10+mc.1.20.1-forge.jar",
@@ -949,13 +949,13 @@
     "curseForgeHash": 199378283,
     "modrinthHash": "b163fea3a6f5955f83d5a867f832db9f4087d58c"
   },
-  "ImmediatelyFast-Forge-1.5.5+1.20.4.jar": {
-    "jarName": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+  "ImmediatelyFast-Forge-1.5.6-1.20.4.jar": {
+    "jarName": "ImmediatelyFast-Forge-1.5.6-1.20.4.jar",
     "modId": "immediatelyfast",
     "name": "ImmediatelyFast",
-    "version": "1.5.5+1.20.4",
-    "curseForgeHash": 220541488,
-    "modrinthHash": "9eacd407b7dea636d375dc47335d92f616484ea2"
+    "version": "1.5.6+1.20.4",
+    "curseForgeHash": 2227907303,
+    "modrinthHash": "a26bba8e847880a7cfb11aafbd81b0aabd85f19d"
   },
   "immersive_weathering-1.20.1-2.0.5-forge.jar": {
     "jarName": "immersive_weathering-1.20.1-2.0.5-forge.jar",
@@ -1005,13 +1005,13 @@
     "curseForgeHash": 1967356791,
     "modrinthHash": "742296588eb9e47996190481a89ceed1647b75bf"
   },
-  "irons_lib-1.20.1-2.4.0.jar": {
-    "jarName": "irons_lib-1.20.1-2.4.0.jar",
+  "irons_lib-1.20.1-2.5.0.jar": {
+    "jarName": "irons_lib-1.20.1-2.5.0.jar",
     "modId": "irons_lib",
     "name": "Iron\u0027s Lib",
-    "version": "1.20.1-2.4.0",
-    "curseForgeHash": 4083913840,
-    "modrinthHash": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0"
+    "version": "1.20.1-2.5.0",
+    "curseForgeHash": 2740206620,
+    "modrinthHash": "377824e9f0c6ee3085ed616841176e6f9c2fbe6b"
   },
   "irons_spellbooks-1.20.1-3.16.4.jar": {
     "jarName": "irons_spellbooks-1.20.1-3.16.4.jar",
@@ -1282,13 +1282,13 @@
     "curseForgeHash": 2414269586,
     "modrinthHash": "de046bd6e1ab02e9b98b6327dcba98e6caf68b2c"
   },
-  "modernfix-forge-5.28.9-mc1.20.1.jar": {
-    "jarName": "modernfix-forge-5.28.9-mc1.20.1.jar",
+  "modernfix-forge-5.28.10-mc1.20.1.jar": {
+    "jarName": "modernfix-forge-5.28.10-mc1.20.1.jar",
     "modId": "modernfix",
     "name": "ModernFix",
-    "version": "5.28.9+mc1.20.1",
-    "curseForgeHash": 3549882755,
-    "modrinthHash": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
+    "version": "5.28.10+mc1.20.1",
+    "curseForgeHash": 410174711,
+    "modrinthHash": "bc20cfdce8a6155cc03514e6e71c56d61284bc63"
   },
   "moonlight-1.20-2.16.39-forge.jar": {
     "jarName": "moonlight-1.20-2.16.39-forge.jar",
@@ -1610,13 +1610,13 @@
     "curseForgeHash": 200773269,
     "modrinthHash": "5bc5fa6a31baca9878196c072ae0941f4eadd7e3"
   },
-  "reliable_replacer-1.9.1-1.20.1-forge.jar": {
-    "jarName": "reliable_replacer-1.9.1-1.20.1-forge.jar",
+  "reliable_replacer-1.10.0-1.20.1-forge.jar": {
+    "jarName": "reliable_replacer-1.10.0-1.20.1-forge.jar",
     "modId": "reliable_replacer",
     "name": "Reliable Replacer",
-    "version": "1.9.1+1.20.1",
-    "curseForgeHash": 2782963307,
-    "modrinthHash": "d96b91ba79e3fe7e7c014bf97dc3bc1d88a5c78e"
+    "version": "1.10.0+1.20.1",
+    "curseForgeHash": 2442137065,
+    "modrinthHash": "03bd2dd29a3145967740b44ec4ddb65b8e1a956d"
   },
   "reliable_requiem-2.2.0-1.20.1-forge.jar": {
     "jarName": "reliable_requiem-2.2.0-1.20.1-forge.jar",
@@ -1634,13 +1634,13 @@
     "curseForgeHash": 2962444694,
     "modrinthHash": "1ffe0925bb597da1bab48311981b253c1f42676e"
   },
-  "remi-forge-1.20.1-4.9.3.jar": {
-    "jarName": "remi-forge-1.20.1-4.9.3.jar",
+  "remi-forge-1.20.1-4.10.0.jar": {
+    "jarName": "remi-forge-1.20.1-4.10.0.jar",
     "modId": "remi",
     "name": "Reliable EMI",
-    "version": "4.9.3",
-    "curseForgeHash": 2083566167,
-    "modrinthHash": "5e07d5478320d05ab4cef575bde1adac56d990c3"
+    "version": "4.10.0",
+    "curseForgeHash": 1678126840,
+    "modrinthHash": "428fecdf940a286ca61aed71abbfb1c9e91bfbac"
   },
   "resourcefulconfig-forge-1.20.1-2.1.3.jar": {
     "jarName": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
@@ -2089,14 +2089,6 @@
     "version": "0.1.6",
     "curseForgeHash": 1702625402,
     "modrinthHash": "279a68afc8d815e957cabc689e925cdaf7578109"
-  },
-  "visual_keybinder-1.20.1 - 0.1.12.jar": {
-    "jarName": "visual_keybinder-1.20.1 - 0.1.12.jar",
-    "modId": "visual_keybinder",
-    "name": "Raw\u0027s Visual Keybinder",
-    "version": "1.20.1 - 0.1.12",
-    "curseForgeHash": 2820780522,
-    "modrinthHash": "88a524a32d540e49438bab2b28d3f8188eac1fa3"
   },
   "waystones-forge-1.20.1-14.1.21.jar": {
     "jarName": "waystones-forge-1.20.1-14.1.21.jar",
