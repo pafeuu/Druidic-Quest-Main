@@ -1,10 +1,58 @@
+//priority: 99
 ServerEvents.tags("item", (e) => {
   e.add("forge:vegetables/pepper", [
     "mynethersdelight:bullet_pepper",
     "vintagedelight:ghost_pepper",
   ]);
 
-  e.add("dq:flower_staffs",[
+  const planks = e.get('minecraft:planks').getObjectIds()
+  
+  const magicalPlanks = [
+    'everycomp:q/botania/vertical_livingwood_planks', 
+    'botania:livingwood_planks', 
+    'botania:mossy_livingwood_planks', 
+    'botania:framed_livingwood', 
+    'botania:pattern_framed_livingwood',
+    "wizards_reborn:arcane_wood_planks",
+    "everycomp:q/wizards_reborn/vertical_arcane_wood_planks",
+    'everycomp:q/naturesaura/vertical_ancient_planks',
+    'naturesaura:ancient_planks'
+  ]
+
+  planks.forEach(planks => {
+    if (!magicalPlanks.includes(planks.toString())) 
+      e.add('dq:regular_planks', planks.toString())
+  })
+
+  e.add("naturesaura:ancient_logs",[
+    'naturesaura:ancient_log',
+    'naturesaura:stripped_ancient_bark',
+    'naturesaura:stripped_ancient_log',
+    'naturesaura:ancient_bark'
+  ])
+  
+  e.add("wizards_reborn:arcane_wood_planks",[
+    "everycomp:q/wizards_reborn/vertical_arcane_wood_planks"
+  ])
+
+  e.add("naturesaura:ancient_planks",[
+    'everycomp:q/naturesaura/vertical_ancient_planks',
+    'naturesaura:ancient_planks'
+  ])
+
+  e.add("botania:livingwood_planks",[
+    'everycomp:q/botania/vertical_livingwood_planks', 
+    'botania:livingwood_planks', 
+    'botania:mossy_livingwood_planks', 
+    'botania:framed_livingwood', 
+    'botania:pattern_framed_livingwood'
+  ])
+  e.remove("dq:regular_planks", [
+    "botania:mossy_livingwood_planks", 
+    "botania:livingwood_planks", 
+    "wizards_reborn:arcane_wood_planks"
+  ])
+  e.add("dq:flower_staffs", [
     "druidic_quest_core:pure_flower_staff",
     "druidic_quest_core:golden_flower_staff",
     "druidic_quest_core:lush_flower_staff",
@@ -12,16 +60,25 @@ ServerEvents.tags("item", (e) => {
     "druidic_quest_core:cobalt_flower_staff",
     "druidic_quest_core:ebony_flower_staff",
   ])
-  e.add("dq:unbreakables",global.Unbreakables)
-  
-  e.add("dq:source_storage",[
+
+  e.add("dq:basic_storage_upgrades", [
+    'sophisticatedstorage:basic_tier_upgrade',
+    'sophisticatedstorage:basic_to_copper_tier_upgrade',
+    'sophisticatedstorage:basic_to_iron_tier_upgrade',
+    'sophisticatedstorage:basic_to_gold_tier_upgrade',
+    'sophisticatedstorage:basic_to_diamond_tier_upgrade',
+    'sophisticatedstorage:basic_to_netherite_tier_upgrade'
+  ])
+  e.add("dq:unbreakables", global.Unbreakables)
+
+  e.add("dq:source_storage", [
     "botania:mana_tablet",
     "botania:mana_ring",
     "botania:mana_ring_greater",
     "naturesaura_plus:aura_mana_holder"
-    ])
-    
-  e.add("dq:big_source_storage",[
+  ])
+
+  e.add("dq:big_source_storage", [
     "botania:mana_ring_greater",
     "naturesaura_plus:aura_mana_holder"
   ])
@@ -119,13 +176,13 @@ ServerEvents.tags("item", (e) => {
     "ars_nouveau:agronomic_sourcelink",
     "starbunclemania:fluid_sourcelink",
   ]);
-  
+
   e.add("dq:generators/source", [
     "#botania:generating_floating_flowers",
     "#botania:generating_special_flowers"
   ]);
-  
-  
+
+
 
   e.add("dq:generators/wissen", [
     "wizards_reborn:altar_of_drought",
@@ -590,7 +647,7 @@ ServerEvents.tags("item", (e) => {
     }
   });
 
-  e.add("c:glass_blocks","#forge:glass")
+  e.add("c:glass_blocks", "#forge:glass")
   e.add("c:glass_blocks", glassBlocks);
 
   e.add("c:glass_panes", glassPanes);

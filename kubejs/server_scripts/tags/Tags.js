@@ -20,6 +20,7 @@ ServerEvents.tags("item", (event) => {
   ])
   event.add("forge:stripped_blocks", ["#forge:stripped_logs", "#forge:stripped_wood"])
 
+  
   event.add("naturesaura_plus:oven_hammer", "druidic_quest_core:arcanist_hammer")
   event.remove("quark:stone_tool_materials", "flint")
 
@@ -464,7 +465,13 @@ ServerEvents.tags("item", (event) => {
     "#forge:tools/netherite",
   ]);
 
-  event.add("twilightforest:sorting_logs","#twilightforest:sortingwood_logs")
+  event.add("mynethersdelight:powdery_logs",['mynethersdelight:powdery_block', 'mynethersdelight:stripped_powdery_block'])
+  event.add("minecraft:warped_logs",['minecraft:warped_stem', 'minecraft:warped_hyphae', 'minecraft:stripped_warped_stem', 'minecraft:stripped_warped_hyphae'])
+  event.add("minecraft:crimson_logs",['minecraft:crimson_stem', 'minecraft:crimson_hyphae', 'minecraft:stripped_crimson_stem', 'minecraft:stripped_crimson_hyphae'])
+  event.add("wizards_reborn:cork_bamboo_logs","wizards_reborn:cork_bamboo_block")
+  event.add("minecraft:bamboo_logs",["minecraft:bamboo_block","minecraft:stripped_bamboo_block"])
+  event.add("thermal:rubberwood_logs","#forge:rubberwood_logs")
+  event.add("twilightforest:sorting_logs","#twilightforest:sortwood_logs")
   event.add("twilightforest:transformation_logs","#twilightforest:transwood_logs")
   event.add("twilightforest:time_logs","#twilightforest:timewood_logs")
   event.add("twilightforest:dark_logs","#twilightforest:darkwood_logs")
