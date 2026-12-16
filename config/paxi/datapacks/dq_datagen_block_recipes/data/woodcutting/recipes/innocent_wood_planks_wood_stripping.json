@@ -1,8 +1,8 @@
 {
 	"type": "sawmill:woodcutting",
-	"count": 3,
+	"count": 1,
 	"ingredient": {
-		"item": "wizards_reborn:innocent_wood_wood"
+		"item": "wizards_reborn:innocent_wood"
 	},
-	"result": "wizards_reborn:stripped_innocent_wood_wood"
+	"result": "wizards_reborn:stripped_innocent_wood"
 }

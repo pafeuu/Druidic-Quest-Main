@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 15,
+	"ingredient": {
+		"item": "naturesaura:ancient_planks"
+	},
+	"result": "everycomp:hc/naturesaura/ancient_drawer"
+}

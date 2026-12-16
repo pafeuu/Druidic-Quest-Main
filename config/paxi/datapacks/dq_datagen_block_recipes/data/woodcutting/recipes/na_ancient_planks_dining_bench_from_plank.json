@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"item": "naturesaura:ancient_planks"
+	},
+	"result": "everycomp:hc/naturesaura/ancient_dining_bench"
+}
