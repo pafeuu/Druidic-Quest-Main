@@ -2,8 +2,40 @@
   "title": "Agglomeration Plate",
   "description": [
     "",
-    "",
-    "§4§lEverything after this point is extremely unfinished and will most likely be completely changed!§r§r"
+    "§4§lEverything after this point is extremely unfinished and will most likely be completely changed!§r§r",
+    {
+      "pitch": 35.0,
+      "ortho": true,
+      "interactive": true,
+      "loop": false,
+      "yaw": -125.0,
+      "layers": [
+        [
+          "  aaa  ",
+          " aAAAa ",
+          "aAAAAAa",
+          "aAAAAAa",
+          "aAAAAAa",
+          " aAAAa ",
+          "  aaa  "
+        ],
+        [
+          "       ",
+          "       ",
+          "       ",
+          "   t   ",
+          "       ",
+          "       ",
+          "       "
+        ]
+      ],
+      "key": {
+        "A": "druidic_quest_core:arcane_bricks",
+        "t": "botania:terra_plate",
+        "a": "druidic_quest_core:alloy_bricks"
+      },
+      "type": "scene"
+    }
   ],
   "icon": "botania:terra_plate",
   "x": 10,

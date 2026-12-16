@@ -8,5 +8,45 @@
   "defaults": {
     "progression": "flexible",
     "visibility": "full"
-  }
+  },
+  "decorations": [
+    {
+      "width": 3.0,
+      "height": 3.0,
+      "content": {
+        "pitch": 35.0,
+        "ortho": true,
+        "loop": false,
+        "yaw": -125.0,
+        "layers": [
+          [
+            "  aaa  ",
+            " aAAAa ",
+            "aAAAAAa",
+            "aAAAAAa",
+            "aAAAAAa",
+            " aAAAa ",
+            "  aaa  "
+          ],
+          [
+            "       ",
+            "       ",
+            "       ",
+            "   t   ",
+            "       ",
+            "       ",
+            "       "
+          ]
+        ],
+        "key": {
+          "A": "druidic_quest_core:arcane_bricks",
+          "t": "botania:terra_plate",
+          "a": "druidic_quest_core:alloy_bricks"
+        },
+        "type": "scene"
+      },
+      "x": 6.25,
+      "y": -0.75
+    }
+  ]
 }
