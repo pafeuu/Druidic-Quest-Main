@@ -35,6 +35,7 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
             }
 
     }
+
 	StrippedWoodCutting("minecraft:poplar_planks","minecraft:stripped_poplar_log")
 	StrippedWoodCutting("minecraft:pale_oak_planks","minecraft:stripped_pale_oak_log")
     StrippedWoodCutting("minecraft:oak_planks","minecraft:stripped_oak_log")
@@ -82,6 +83,8 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
 	StrippedWoodCutting("ars_nouveau:archwood_planks","ars_nouveau:stripped_red_archwood_log")
 	StrippedWoodCutting("ars_nouveau:archwood_planks","ars_nouveau:stripped_purple_archwood_log")
 	StrippedWoodCutting("wizards_reborn:innocent_wood_planks","wizards_reborn:stripped_innocent_wood_log")
+	StrippedWoodCutting("wizards_reborn:arcane_wood_planks","wizards_reborn:stripped_arcane_wood_log")
+	StrippedWoodCutting("botania:livingwood_planks","botania:stripped_livingwood_log")
 	StrippedWoodCutting("wizards_reborn:arcane_wood_planks","wizards_reborn:stripped_arcane_wood_log")
 
 	let naturesSpiritWoodTypes = [
@@ -160,6 +163,7 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
 	StrippedWoodCutting("wizards_reborn:arcane_wood_planks","wizards_reborn:stripped_arcane_wood")
 	StrippedWoodCutting("naturesaura:ancient_planks","naturesaura:stripped_ancient_bark")
 	StrippedWoodCutting("naturesaura:ancient_planks","naturesaura:stripped_ancient_log")
+	StrippedWoodCutting("botania:livingwood_planks","botania:stripped_livingwood")
 	
 
 
@@ -268,5 +272,6 @@ ItemEvents.rightClicked(['kubejs:primitive_saw',"kubejs:basic_saw"], event => {
 	WoodCutting("naturesaura:ancient_planks","naturesaura:ancient_log")
 	WoodCutting("naturesaura:ancient_planks","naturesaura:ancient_bark")
 	WoodCutting("wizards_reborn:cork_bamboo_planks","wizards_reborn:cork_bamboo_block")
+	WoodCutting("botania:livingwood_planks","botania:stripped_livingwood")
   
 });

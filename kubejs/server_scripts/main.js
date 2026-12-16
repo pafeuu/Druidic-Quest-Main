@@ -306,6 +306,27 @@ ServerEvents.recipes(event => {
 
 
 	/// ======================================================================= Tier 0 Components ========================================================================
+
+	event.shaped("4x stick",
+		[
+			"X",
+			"X"
+		],
+		{
+			X: "#dq:regular_planks"
+		}
+	).id("minecraft:stick")
+
+	event.shaped("4x naturesaura:ancient_stick",
+		[
+			"X",
+			"X"
+		],
+		{
+			X: "#naturesaura:ancient_planks"
+		}
+	)
+
 	event.shaped("ars_nouveau:ritual_cloudshaping",
 		[
 			"GPG",

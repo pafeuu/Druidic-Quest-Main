@@ -95,7 +95,7 @@ ItemEvents.rightClicked(event => {
 			return;
 		StrippedWoodCutting(`natures_spirit:${woodType}_planks`,`natures_spirit:stripped_${woodType}_wood`)	
 	});
-
+	
 	StrippedWoodCutting("minecraft:poplar_planks","minecraft:stripped_poplar_wood")
 	StrippedWoodCutting("minecraft:oak_planks","minecraft:stripped_oak_wood")
 	StrippedWoodCutting("minecraft:pale_oak_planks","minecraft:stripped_pale_oak_wood")
@@ -146,4 +146,6 @@ ItemEvents.rightClicked(event => {
 	StrippedWoodCutting("wizards_reborn:arcane_wood_planks","wizards_reborn:stripped_arcane_wood")
 	StrippedWoodCutting("naturesaura:ancient_planks","naturesaura:stripped_ancient_bark")
 	StrippedWoodCutting("naturesaura:ancient_planks","naturesaura:stripped_ancient_log")
+	StrippedWoodCutting("botania:livingwood_planks","botania:stripped_livingwood")
+	StrippedWoodCutting("botania:livingwood_planks","botania:stripped_livingwood_log")
 })
