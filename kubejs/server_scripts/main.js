@@ -74,6 +74,18 @@ ServerEvents.recipes(event => {
 
 	/// ======================================================================= Tier 0 Machines ========================================================================
 
+	event.shaped("minecraft:lodestone",
+		[
+			"CCC",
+			"CIC",
+			"CCC"
+		],
+		{
+			C: "minecraft:chiseled_stone_bricks",
+			I: "#forge:ingots/iron"
+		}
+	).id("minecraft:lodestone")
+	
 	event.shaped("botania:cocoon",
 		[
 			" F ",
