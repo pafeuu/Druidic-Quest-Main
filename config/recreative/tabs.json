@@ -26,6 +26,7 @@
       "everycomp:everycomp",
       "enigmaticlegacy:tab_potions",
       "wizards_reborn:tab",
+      "sawmill_on_a_stick:sawmill_on_a_stick_tab",
       "twilightforest:items",
       "vintagedelight:vintage_tab",
       "waystones:waystones",
@@ -7679,7 +7680,8 @@
       "wizards_reborn:pitcher_turnip",
       "wizards_reborn:underground_grape",
       "alexsmobs:boiled_emu_egg",
-      "wizards_reborn:feral_fruit"
+      "wizards_reborn:feral_fruit",
+      "botania:mana_cookie"
     ],
     "order": []
   },
@@ -11690,7 +11692,9 @@
       "crafting_on_a_stick:anvil",
       "crafting_on_a_stick:chipped_anvil",
       "crafting_on_a_stick:damaged_anvil",
+      "sawmill_on_a_stick:sawmill",
       "naturescompass:naturescompass",
+      "explorerscompass:explorerscompass",
       "kubejs:emerald_lunchbox",
       "kubejs:life_lunchbox",
       "kubejs:warp_scroll",
@@ -11817,7 +11821,6 @@
         "item": "minecraft:flint_and_steel",
         "nbt": "{Damage:0}"
       },
-      "explorerscompass:explorerscompass",
       {
         "item": "druidic_quest_core:arcanist_hammer",
         "nbt": "{Damage:0}"
@@ -12245,14 +12248,6 @@
       "naturesaura:outpost_finder",
       "naturesaura:pet_reviver",
       "naturesaura:netherite_finder",
-      {
-        "item": "wizards_reborn:arcane_wood_fishing_rod",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_shears",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
       "alexsmobs:maraca",
       {
         "item": "alexsmobs:echolocator",
@@ -13297,52 +13292,8 @@
         "nbt": "{Damage:0}"
       },
       {
-        "item": "wizards_reborn:arcane_gold_helmet",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_chestplate",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_leggings",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_gold_boots",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_helmet",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_chestplate",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_leggings",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:arcane_fortress_boots",
-        "nbt": "{Damage:0,arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_hat",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_costume",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_trousers",
-        "nbt": "{arcaneEnchantments:{}}"
-      },
-      {
-        "item": "wizards_reborn:inventor_wizard_boots",
-        "nbt": "{arcaneEnchantments:{}}"
+        "item": "alexsmobs:flying_fish_boots",
+        "nbt": "{Damage:0}"
       }
     ],
     "order": []
@@ -14809,9 +14760,6 @@
       "wizards_reborn:alchemy_vial",
       "wizards_reborn:alchemy_flask",
       "wizards_reborn:alchemy_bottle",
-      "aether:ambrosium_shard",
-      "aether:swet_ball",
-      "minecraft:redstone",
       "wizards_reborn:arcanum_seed",
       "wizards_reborn:earth_crystal_seed",
       "wizards_reborn:water_crystal_seed",
@@ -14946,9 +14894,6 @@
       "naturesaura:sky_ingot",
       "naturesaura:tainted_gold",
       "naturesaura:depth_ingot",
-      "minecraft:armadillo_scute",
-      "minecraft:resin_clump",
-      "minecraft:resin_brick",
       {
         "item": "naturesaura:aura_bottle",
         "nbt": "{stored_type:\"naturesaura:nether\"}"
@@ -14991,7 +14936,15 @@
       "create:transmitter",
       "create:pulp",
       "create:cardboard",
-      "create:precision_mechanism"
+      "create:precision_mechanism",
+      "alexsmobs:mosquito_proboscis",
+      "alexsmobs:komodo_spit_bottle",
+      "alexsmobs:warped_muscle",
+      "alexsmobs:hemolymph_sac",
+      "alexsmobs:serrated_shark_tooth",
+      "alexsmobs:froststalker_horn",
+      "twilightforest:fiery_blood",
+      "minecraft:string"
     ],
     "order": []
   },
@@ -15175,16 +15128,12 @@
       "minecraft:end_crystal",
       "alexsmobs:animal_dictionary",
       "alexsmobs:ancient_dart",
-      "alexsmobs:mosquito_proboscis",
-      "alexsmobs:komodo_spit_bottle",
       "alexsmobs:poison_bottle",
       "alexsmobs:mimicream",
       {
         "item": "alexsmobs:pocket_sand",
         "nbt": "{Damage:0}"
       },
-      "alexsmobs:warped_muscle",
-      "alexsmobs:hemolymph_sac",
       "alexsmobs:warped_mixture",
       "alexsmobs:straddlite",
       {
@@ -15202,16 +15151,10 @@
         "item": "alexsmobs:shattered_dimensional_carver",
         "nbt": "{Damage:0}"
       },
-      "alexsmobs:serrated_shark_tooth",
-      "alexsmobs:froststalker_horn",
       "alexsmobs:pigshoes",
       "alexsmobs:straddle_helmet",
       "alexsmobs:straddle_saddle",
       "alexsmobs:large_catfish_bucket",
-      {
-        "item": "alexsmobs:flying_fish_boots",
-        "nbt": "{Damage:0}"
-      },
       "alexsmobs:farseer_arm",
       {
         "item": "alexsmobs:tendon_whip",
@@ -15256,14 +15199,12 @@
       "twilightforest:maze_map",
       "twilightforest:ore_map",
       "twilightforest:moon_dial",
-      "twilightforest:fiery_blood",
       "twilightforest:red_thread",
       "twilightforest:magic_beans",
       "twilightforest:cube_talisman",
       "aether:aether_portal_frame",
       "minecraft:amethyst_block",
       "minecraft:tripwire_hook",
-      "minecraft:string",
       "mbd2:mbd_gadgets",
       "quark:gravisand",
       "wizards_reborn:arcanemicon",
@@ -15653,7 +15594,6 @@
         "nbt": "{Fluid:{Amount:1000,FluidName:\"minecraft:water\"}}"
       },
       "botania:cacophonium",
-      "botania:mana_cookie",
       "botania:mana_bottle",
       "botania:laputa_shard",
       {
@@ -40591,6 +40531,19 @@
         "item": "wizards_reborn:wissen_keychain",
         "nbt": "{wissen:0}"
       }
+    ],
+    "add_items": [
+      "minecraft:bedrock"
+    ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "sawmill_on_a_stick:sawmill_on_a_stick_tab"
+    ],
+    "remove_items": [
+      "sawmill_on_a_stick:sawmill"
     ],
     "add_items": [
       "minecraft:bedrock"
