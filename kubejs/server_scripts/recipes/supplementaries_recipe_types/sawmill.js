@@ -41,10 +41,10 @@ ServerEvents.recipes(event=>{
     sawmillRecipeTag("druidic_quest_core:packed_planks",1,
         "minecraft:logs",2)
 
-    sawmillRecipeTag("druidic_quest_core:stacked_planks",3,
+    sawmillRecipeTag("druidic_quest_core:stacked_planks",1,
         "minecraft:planks")
 
-    sawmillRecipeTag("druidic_quest_core:polished_planks",3,
+    sawmillRecipeTag("druidic_quest_core:polished_planks",1,
         "minecraft:planks")
     
     sawmillRecipeTag("druidic_quest_core:packed_planks",1,

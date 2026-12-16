@@ -1,5 +1,18 @@
 ServerEvents.recipes(event=>{
 
+    global.colors.forEach(color => {
+        event.shaped(`3x minecraft:${color}_carpet`,
+            [
+                "SS"
+            ],
+            {
+                S: `minecraft:${color}_wool_slab`
+            }
+        ).id(`minecraft:${color}_carpet`)
+        console.log("wool color:"+color)
+        
+    });
+
     event.shaped("twigs:paper_lantern",
         [
             " P ",
