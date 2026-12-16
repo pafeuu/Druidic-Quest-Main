@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 1,
+	"ingredient": {
+		"tag": "minecraft:birch_logs"
+	},
+	"result": "handcrafted:birch_table"
+}

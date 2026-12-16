@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "twilightforest:sorting_logs"
+	},
+	"result": "everycomp:q/twilightforest/sorting_vertical_slab"
+}

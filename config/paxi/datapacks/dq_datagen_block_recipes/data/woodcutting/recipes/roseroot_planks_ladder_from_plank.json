@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "deep_aether:roseroot_logs"
+		"item": "deep_aether:roseroot_planks"
 	},
 	"result": "everycomp:q/deep_aether/roseroot_ladder"
 }

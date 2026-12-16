@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "minecraft:oak_logs"
+	},
+	"result": "quark:hollow_oak_log"
+}

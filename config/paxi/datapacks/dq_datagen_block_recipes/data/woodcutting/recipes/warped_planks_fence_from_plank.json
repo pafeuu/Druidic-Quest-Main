@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "minecraft:warped_planks"
+		"item": "minecraft:warped_planks"
 	},
 	"result": "minecraft:warped_fence"
 }

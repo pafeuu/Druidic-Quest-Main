@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:spruce_logs"
+		"item": "minecraft:spruce_planks"
 	},
 	"result": "quark:spruce_ladder"
 }

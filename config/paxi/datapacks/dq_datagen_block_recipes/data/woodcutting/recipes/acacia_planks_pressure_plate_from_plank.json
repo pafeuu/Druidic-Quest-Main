@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "minecraft:acacia_planks"
+		"item": "minecraft:acacia_planks"
 	},
 	"result": "minecraft:acacia_pressure_plate"
 }

@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:joshua_logs"
+		"item": "natures_spirit:joshua_planks"
 	},
 	"result": "everycomp:q/natures_spirit/joshua_ladder"
 }

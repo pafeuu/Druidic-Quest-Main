@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "twilightforest:mangrove_planks"
+		"item": "twilightforest:mangrove_planks"
 	},
 	"result": "twilightforest:mangrove_trapdoor"
 }

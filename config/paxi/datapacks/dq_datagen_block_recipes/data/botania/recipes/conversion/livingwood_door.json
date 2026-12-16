@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "botania:livingwood_door"
+		}
+	],
+	"result": {
+		"item": "botania:livingwood_planks_slab",
+		"count": 2
+	}
+}

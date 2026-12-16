@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"item": "twilightforest:mangrove_planks"
+	},
+	"result": "everycomp:q/twilightforest/mangrove_vertical_slab"
+}

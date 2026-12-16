@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "natures_spirit:sugi_planks"
+		"item": "natures_spirit:sugi_planks"
 	},
 	"result": "natures_spirit:sugi_slab"
 }

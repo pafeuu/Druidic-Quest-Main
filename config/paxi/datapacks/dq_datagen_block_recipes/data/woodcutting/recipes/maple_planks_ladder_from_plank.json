@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:maple_logs"
+		"item": "natures_spirit:maple_planks"
 	},
 	"result": "everycomp:q/natures_spirit/maple_ladder"
 }

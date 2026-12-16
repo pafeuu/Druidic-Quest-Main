@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 5,
+	"ingredient": {
+		"item": "botania:dreamwood_planks"
+	},
+	"result": "everycomp:hc/botania/dreamwood_cupboard"
+}

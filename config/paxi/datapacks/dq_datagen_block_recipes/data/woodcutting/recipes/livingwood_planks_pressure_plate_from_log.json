@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "botania:livingwood_logs"
+	},
+	"result": "botania:livingwood_pressure_plate"
+}

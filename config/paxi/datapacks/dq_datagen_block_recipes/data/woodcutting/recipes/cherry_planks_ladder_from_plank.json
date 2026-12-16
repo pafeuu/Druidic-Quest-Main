@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:cherry_logs"
+		"item": "minecraft:cherry_planks"
 	},
 	"result": "quark:cherry_ladder"
 }

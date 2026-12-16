@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"item": "minecraft:acacia_planks"
+	},
+	"result": "quark:acacia_vertical_slab"
+}

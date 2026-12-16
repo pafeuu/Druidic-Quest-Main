@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "botania:shimmerwood_door"
+		}
+	],
+	"result": {
+		"item": "botania:shimmerwood_planks_slab",
+		"count": 2
+	}
+}

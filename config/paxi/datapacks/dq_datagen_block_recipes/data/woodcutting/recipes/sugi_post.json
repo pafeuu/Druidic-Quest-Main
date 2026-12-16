@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:sugi_logs"
+	},
+	"result": "everycomp:q/natures_spirit/stripped_sugi_post"
+}

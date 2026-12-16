@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##",
+		"##",
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "botania:shimmerwood_planks_slab"
+		}
+	},
+	"result": {
+		"item": "botania:shimmerwood_door",
+		"count": 3
+	}
+}

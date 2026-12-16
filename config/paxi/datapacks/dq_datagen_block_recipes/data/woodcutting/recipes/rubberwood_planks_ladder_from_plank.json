@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "thermal:rubberwood_logs"
+		"item": "thermal:rubberwood_planks"
 	},
 	"result": "everycomp:q/thermal/rubberwood_ladder"
 }

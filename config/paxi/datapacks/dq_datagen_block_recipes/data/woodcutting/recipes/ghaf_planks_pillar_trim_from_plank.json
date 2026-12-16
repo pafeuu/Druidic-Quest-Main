@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "natures_spirit:ghaf_planks"
+		"item": "natures_spirit:ghaf_planks"
 	},
 	"result": "everycomp:hc/natures_spirit/ghaf_pillar_trim"
 }

@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 1,
+	"ingredient": {
+		"tag": "minecraft:warped_logs"
+	},
+	"result": "handcrafted:warped_table"
+}

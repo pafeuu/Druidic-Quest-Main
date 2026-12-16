@@ -3,7 +3,7 @@
 	"count": 2,
 	"ingredient_count": 15,
 	"ingredient": {
-		"tag": "minecraft:spruce_planks"
+		"item": "minecraft:spruce_planks"
 	},
 	"result": "handcrafted:spruce_drawer"
 }

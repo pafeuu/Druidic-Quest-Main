@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"item": "twilightforest:sorting_wood"
+	},
+	"result": "twilightforest:stripped_sorting_wood"
+}

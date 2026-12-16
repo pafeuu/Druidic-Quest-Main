@@ -3,7 +3,7 @@
 	"count": 5,
 	"ingredient_count": 3,
 	"ingredient": {
-		"tag": "minecraft:poplar_planks"
+		"item": "minecraft:poplar_planks"
 	},
 	"result": "everycomp:tf/minecraft/poplar_banister"
 }

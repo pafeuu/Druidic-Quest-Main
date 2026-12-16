@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "natures_spirit:coconut_planks"
+		"item": "natures_spirit:coconut_planks"
 	},
 	"result": "everycomp:hc/natures_spirit/coconut_pillar_trim"
 }

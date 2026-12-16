@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:oak_logs"
+		"item": "minecraft:oak_planks"
 	},
 	"result": "minecraft:ladder"
 }

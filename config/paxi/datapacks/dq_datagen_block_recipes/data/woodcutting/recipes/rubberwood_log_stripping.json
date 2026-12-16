@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"item": "thermal:rubberwood_log"
+	},
+	"result": "thermal:stripped_rubberwood_log"
+}

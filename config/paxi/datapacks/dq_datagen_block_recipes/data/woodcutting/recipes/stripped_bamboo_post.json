@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "minecraft:bamboo_logs"
+	},
+	"result": "quark:bamboo_post"
+}

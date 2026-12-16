@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "minecraft:birch_planks"
+		"item": "minecraft:birch_planks"
 	},
 	"result": "minecraft:birch_trapdoor"
 }

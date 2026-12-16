@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "twilightforest:time_planks"
+		"item": "twilightforest:time_planks"
 	},
 	"result": "twilightforest:time_pressure_plate"
 }

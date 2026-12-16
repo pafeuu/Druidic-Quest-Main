@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "ancient_aether:sakura_planks"
+		"item": "ancient_aether:sakura_planks"
 	},
 	"result": "ancient_aether:sakura_pressure_plate"
 }

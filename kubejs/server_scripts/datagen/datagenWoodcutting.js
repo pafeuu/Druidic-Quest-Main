@@ -28,9 +28,9 @@ ServerEvents.recipes(event => {
         let woodType = itemName.replace("_planks", "")
         let logTag = plank.replace("planks", "logs")
         let log = plank.replace("planks", "log")
-        let strippedLog = plank.replace("planks", "stripped_log")
+        let strippedLog = log.replace(":", ":stripped_")
         let wood = plank.replace("planks", "wood")
-        let strippedWood = plank.replace("planks", "stripped_wood")
+        let strippedWood = wood.replace(":", ":stripped_")
         let slab = plank.replace("planks", "slab")
         let pressurePlate = plank.replace("planks", "pressure_plate")
         let stairs = plank.replace("planks", "stairs")
@@ -44,6 +44,10 @@ ServerEvents.recipes(event => {
 
         let ladder = `quark:${woodType}_ladder`
         let chest = `quark:${woodType}_chest`
+        let hollowLog = `quark:hollow_${woodType}_log`
+        let post = `quark:${woodType}_post`
+        let strippedPost = `quark:stripped_${woodType}_post`
+        let verticalSlab = `quark:${woodType}_vertical_slab`
 
         let sign = `${mod_id}:${woodType}_sign`
 
@@ -60,21 +64,35 @@ ServerEvents.recipes(event => {
         let nightstand = `handcrafted:${woodType}_nightstand`
         let cupboard = `handcrafted:${woodType}_cupboard`
         let drawer = `handcrafted:${woodType}_drawer`
+        let table = `handcrafted:${woodType}_table`
 
         if (mod_id == "everycomp")
             return;
 
-        if (mod_id == "botania")
-            return;
-
         if (itemName.startsWith("vertical"))
             return;
-
+        if (itemName.startsWith("mossy"))
+            return;
+        if (itemName.startsWith("framed"))
+            return;
+        if (itemName.startsWith("pattern"))
+            return;
         if (itemName.includes("towerwood"))
             return;
 
         if (itemName.includes("chiseled"))
             return;
+
+        if (woodType == "crimson" || woodType == "warped") {
+            log = log.replace("log", "stem")
+            strippedLog = strippedLog.replace("log", "stem")
+            wood = wood.replace("wood", "hyphae")
+            strippedWood = strippedWood.replace("wood", "hyphae")
+        }
+
+        if (woodType == "bamboo" || woodType == "powdery") {
+            log = log.replace("log", "block")
+        }
 
         if (mod_id !== "minecraft") {
             shelf = `everycomp:vanillabackport/${mod_id}/${woodType}_shelf`
@@ -89,6 +107,7 @@ ServerEvents.recipes(event => {
             nightstand = `everycomp:hc/${mod_id}/${woodType}_nightstand`
             cupboard = `everycomp:hc/${mod_id}/${woodType}_cupboard`
             drawer = `everycomp:hc/${mod_id}/${woodType}_drawer`
+            table = `everycomp:hc/${mod_id}/${woodType}_table`
             signPost = `supplementaries:${mod_id}/sign_post_${woodType}`
         }
         if (mod_id !== "minecraft" && mod_id !== "twilightforest") {
@@ -102,15 +121,20 @@ ServerEvents.recipes(event => {
 
         if (mod_id !== "minecraft" && mod_id !== "quark" && mod_id) {
             ladder = `everycomp:q/${mod_id}/${woodType}_ladder`
+            hollowLog = `everycomp:q/${mod_id}/hollow_${woodType}_log`
+            post = `everycomp:q/${mod_id}/${woodType}_post`
+            strippedPost = `everycomp:q/${mod_id}/stripped_${woodType}_post`
+            verticalSlab = `everycomp:q/${mod_id}/${woodType}_vertical_slab`
         }
 
         if (mod_id == "twilightforest") {
             chest = `twilightforest:${woodType}_chest`
         }
 
-        if (mod_id == "quark") {
+        if (mod_id == "quark" || mod_id == "botania") {
             stairs = plank + "_stairs"
             slab = plank + "_slab"
+            verticalSlab = `quark:${woodType}_plank_vertical_slab`
         }
         if (itemName == "oak_planks")
             ladder = `minecraft:ladder`
@@ -131,6 +155,11 @@ ServerEvents.recipes(event => {
             signPost = `supplementaries:${mod_id}/sign_post_${woodType}`
             banister = `everycomp:tf/${mod_id}/${woodType}_banister`
             chest = `everycomp:q/${mod_id}/${woodType}_chest`
+            table = `everycomp:hc/${mod_id}/${woodType}_table`
+            hollowLog = `everycomp:q/${mod_id}/hollow_${woodType}_log`
+            post = `everycomp:q/${mod_id}/${woodType}_post`
+            strippedPost = `everycomp:q/${mod_id}/stripped_${woodType}_post`
+            verticalSlab = `everycomp:q/${mod_id}/${woodType}_vertical_slab`
         }
 
 
@@ -139,7 +168,25 @@ ServerEvents.recipes(event => {
             //cabinet = "arsdelight:archwood_cabinet"
         }
 
+        if (woodType !== "cork_bamboo") {
+            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_log_stripping.json`, {
+                "type": "sawmill:woodcutting",
+                "count": 3,
+                "ingredient": {
+                    "item": log
+                },
+                "result": strippedLog
+            })
 
+            JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_wood_stripping.json`, {
+                "type": "sawmill:woodcutting",
+                "count": 3,
+                "ingredient": {
+                    "item": wood
+                },
+                "result": strippedWood
+            })
+        }
 
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_from_log.json`, {
             "type": "sawmill:woodcutting",
@@ -150,6 +197,9 @@ ServerEvents.recipes(event => {
             "result": plank
         })
 
+        if(woodType=="shimmerwood")
+            return;
+        
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_log.json`, {
             "type": "sawmill:woodcutting",
             "count": 1,
@@ -231,7 +281,7 @@ ServerEvents.recipes(event => {
             "result": stairs
         })
 
-        if(woodType=="cork_bamboo")
+        if (woodType == "cork_bamboo")
             return;
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_shelf_from_log.json`, {
             "type": "sawmill:woodcutting",
@@ -268,7 +318,7 @@ ServerEvents.recipes(event => {
             },
             "result": chair
         })
-        
+
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_bench_from_log.json`, {
             "type": "sawmill:woodcutting",
             "count": 1,
@@ -316,7 +366,7 @@ ServerEvents.recipes(event => {
             })
         }
 
-        
+
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_sign_post_from_log.json`, {
             "type": "sawmill:woodcutting",
             "count": 4,
@@ -344,6 +394,16 @@ ServerEvents.recipes(event => {
                 "tag": logTag
             },
             "result": sideTable
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_table_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 1,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": table
         })
 
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_desk_from_log.json`, {
@@ -405,12 +465,48 @@ ServerEvents.recipes(event => {
             },
             "result": chest
         })
-        
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${woodType}_hollow_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 1,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": hollowLog
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${woodType}_post.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": strippedPost
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/stripped_${woodType}_post.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 3,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": post
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_vertical_slab_from_log.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 6,
+            "ingredient": {
+                "tag": logTag
+            },
+            "result": verticalSlab
+        })
+
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_trapdoor_from_plank.json`, {
             "type": "sawmill:woodcutting",
             "count": 2,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": trapdoor
         })
@@ -419,7 +515,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 1,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": door
         })
@@ -428,7 +524,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 2,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": pressurePlate
         })
@@ -437,7 +533,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 1,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": fence
         })
@@ -447,7 +543,7 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": fenceGate
         })
@@ -456,7 +552,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 2,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": slab
         })
@@ -466,7 +562,7 @@ ServerEvents.recipes(event => {
             "count": 4,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": stairs
         })
@@ -476,7 +572,7 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": shelf
         })
@@ -485,17 +581,17 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 5,
             "ingredient": {
-                "tag": logTag
+                "item": plank
             },
             "result": ladder
         })
-        
+
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_banister_from_plank.json`, {
             "type": "sawmill:woodcutting",
             "count": 5,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": banister
         })
@@ -504,7 +600,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 1,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": chair
         })
@@ -514,7 +610,7 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": bench
         })
@@ -524,7 +620,7 @@ ServerEvents.recipes(event => {
             "count": 2,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": diningBench
         })
@@ -533,7 +629,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 2,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": pillarTrim
         })
@@ -542,7 +638,7 @@ ServerEvents.recipes(event => {
             "type": "sawmill:woodcutting",
             "count": 1,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": cornerTrim
         })
@@ -553,7 +649,7 @@ ServerEvents.recipes(event => {
                 "count": 2,
                 "ingredient_count": 3,
                 "ingredient": {
-                    "tag": plank
+                    "item": plank
                 },
                 "result": sign
             })
@@ -565,7 +661,7 @@ ServerEvents.recipes(event => {
             "count": 4,
             "ingredient_count": 3,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": signPost
         })
@@ -575,7 +671,7 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 6,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": bigShelf
         })
@@ -585,9 +681,19 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 6,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": sideTable
+        })
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_table_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient_count": 3,
+            "ingredient": {
+                "item": plank
+            },
+            "result": table
         })
 
         JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_desk_from_plank.json`, {
@@ -595,7 +701,7 @@ ServerEvents.recipes(event => {
             "count": 2,
             "ingredient_count": 9,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": desk
         })
@@ -607,7 +713,7 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 6,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": nightstand
         })
@@ -617,7 +723,7 @@ ServerEvents.recipes(event => {
             "count": 1,
             "ingredient_count": 5,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": cupboard
         })
@@ -627,7 +733,7 @@ ServerEvents.recipes(event => {
             "count": 2,
             "ingredient_count": 15,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": drawer
         })
@@ -637,11 +743,20 @@ ServerEvents.recipes(event => {
             "count": 2,
             "ingredient_count": 15,
             "ingredient": {
-                "tag": plank
+                "item": plank
             },
             "result": chest
         })
-        
+
+        JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/woodcutting/recipes/${itemName}_vertical_slab_from_plank.json`, {
+            "type": "sawmill:woodcutting",
+            "count": 2,
+            "ingredient": {
+                "item": plank
+            },
+            "result": verticalSlab
+        })
+
 
 
 

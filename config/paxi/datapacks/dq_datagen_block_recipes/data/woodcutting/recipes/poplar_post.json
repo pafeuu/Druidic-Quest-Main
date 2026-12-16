@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "minecraft:poplar_logs"
+	},
+	"result": "everycomp:q/minecraft/stripped_poplar_post"
+}

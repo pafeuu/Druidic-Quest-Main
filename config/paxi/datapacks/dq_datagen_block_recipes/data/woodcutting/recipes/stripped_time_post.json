@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "twilightforest:time_logs"
+	},
+	"result": "everycomp:q/twilightforest/time_post"
+}

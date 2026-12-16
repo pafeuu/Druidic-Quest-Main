@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "natures_spirit:mahogany_planks"
+		"item": "natures_spirit:mahogany_planks"
 	},
 	"result": "everycomp:hc/natures_spirit/mahogany_pillar_trim"
 }

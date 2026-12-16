@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"item": "minecraft:spruce_wood"
+	},
+	"result": "minecraft:stripped_spruce_wood"
+}

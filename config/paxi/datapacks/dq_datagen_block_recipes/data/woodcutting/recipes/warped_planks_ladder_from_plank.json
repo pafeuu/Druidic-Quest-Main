@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:warped_logs"
+		"item": "minecraft:warped_planks"
 	},
 	"result": "quark:warped_ladder"
 }

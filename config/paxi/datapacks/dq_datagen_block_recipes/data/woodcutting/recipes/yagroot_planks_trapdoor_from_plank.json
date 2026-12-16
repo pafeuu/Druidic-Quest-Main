@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "deep_aether:yagroot_planks"
+		"item": "deep_aether:yagroot_planks"
 	},
 	"result": "deep_aether:yagroot_trapdoor"
 }

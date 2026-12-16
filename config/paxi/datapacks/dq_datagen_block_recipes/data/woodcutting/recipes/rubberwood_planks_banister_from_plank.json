@@ -3,7 +3,7 @@
 	"count": 5,
 	"ingredient_count": 3,
 	"ingredient": {
-		"tag": "thermal:rubberwood_planks"
+		"item": "thermal:rubberwood_planks"
 	},
 	"result": "everycomp:tf/thermal/rubberwood_banister"
 }

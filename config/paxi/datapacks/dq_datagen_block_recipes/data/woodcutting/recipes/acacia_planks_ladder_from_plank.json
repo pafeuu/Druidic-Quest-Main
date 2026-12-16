@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:acacia_logs"
+		"item": "minecraft:acacia_planks"
 	},
 	"result": "quark:acacia_ladder"
 }

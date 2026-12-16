@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 2,
+	"ingredient": {
+		"tag": "botania:livingwood_logs"
+	},
+	"result": "everycomp:hc/botania/livingwood_shelf"
+}

@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"item": "minecraft:pale_oak_planks"
+	},
+	"result": "everycomp:q/minecraft/pale_oak_vertical_slab"
+}

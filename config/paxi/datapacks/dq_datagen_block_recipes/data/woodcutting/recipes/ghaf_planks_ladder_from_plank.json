@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:ghaf_logs"
+		"item": "natures_spirit:ghaf_planks"
 	},
 	"result": "everycomp:q/natures_spirit/ghaf_ladder"
 }

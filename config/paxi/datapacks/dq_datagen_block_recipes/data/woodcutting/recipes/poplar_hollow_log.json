@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient": {
+		"tag": "minecraft:poplar_logs"
+	},
+	"result": "everycomp:q/minecraft/hollow_poplar_log"
+}

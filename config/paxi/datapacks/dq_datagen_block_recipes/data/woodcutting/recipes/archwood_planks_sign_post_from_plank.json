@@ -3,7 +3,7 @@
 	"count": 4,
 	"ingredient_count": 3,
 	"ingredient": {
-		"tag": "ars_nouveau:archwood_planks"
+		"item": "ars_nouveau:archwood_planks"
 	},
 	"result": "supplementaries:ars_nouveau/sign_post_archwood"
 }

@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "natures_spirit:cedar_planks"
+		"item": "natures_spirit:cedar_planks"
 	},
 	"result": "everycomp:hc/natures_spirit/cedar_chair"
 }

@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "twilightforest:canopy_planks"
+		"item": "twilightforest:canopy_planks"
 	},
 	"result": "twilightforest:canopy_pressure_plate"
 }

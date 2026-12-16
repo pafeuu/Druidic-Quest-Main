@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{
+			"item": "botania:shimmerwood_planks_slab"
+		}
+	],
+	"result": {
+		"item": "botania:shimmerwood_pressure_plate",
+		"count": 1
+	}
+}

@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:palo_verde_logs"
+		"item": "natures_spirit:palo_verde_planks"
 	},
 	"result": "everycomp:q/natures_spirit/palo_verde_ladder"
 }

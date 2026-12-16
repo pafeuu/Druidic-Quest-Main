@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "natures_spirit:cedar_logs"
+	},
+	"result": "everycomp:q/natures_spirit/cedar_post"
+}

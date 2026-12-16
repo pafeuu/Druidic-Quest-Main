@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "minecraft:pale_oak_logs"
+	},
+	"result": "everycomp:q/minecraft/pale_oak_vertical_slab"
+}

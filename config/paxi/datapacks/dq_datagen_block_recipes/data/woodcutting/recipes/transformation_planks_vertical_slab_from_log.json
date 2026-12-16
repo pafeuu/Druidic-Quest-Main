@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "twilightforest:transformation_logs"
+	},
+	"result": "everycomp:q/twilightforest/transformation_vertical_slab"
+}

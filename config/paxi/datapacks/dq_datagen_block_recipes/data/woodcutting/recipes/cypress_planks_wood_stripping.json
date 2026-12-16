@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"item": "natures_spirit:cypress_wood"
+	},
+	"result": "natures_spirit:stripped_cypress_wood"
+}

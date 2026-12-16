@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "minecraft:cherry_planks"
+		"item": "minecraft:cherry_planks"
 	},
 	"result": "handcrafted:cherry_pillar_trim"
 }

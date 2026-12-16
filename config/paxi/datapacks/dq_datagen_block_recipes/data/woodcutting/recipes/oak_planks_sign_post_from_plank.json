@@ -3,7 +3,7 @@
 	"count": 4,
 	"ingredient_count": 3,
 	"ingredient": {
-		"tag": "minecraft:oak_planks"
+		"item": "minecraft:oak_planks"
 	},
 	"result": "supplementaries:sign_post_oak"
 }

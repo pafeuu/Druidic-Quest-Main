@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"item": "thermal:rubberwood_planks"
+	},
+	"result": "everycomp:q/thermal/rubberwood_vertical_slab"
+}

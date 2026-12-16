@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "ars_nouveau:archwood_logs"
+		"item": "ars_nouveau:archwood_planks"
 	},
 	"result": "everycomp:q/ars_nouveau/archwood_ladder"
 }

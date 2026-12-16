@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:poplar_logs"
+		"item": "minecraft:poplar_planks"
 	},
 	"result": "everycomp:q/minecraft/poplar_ladder"
 }

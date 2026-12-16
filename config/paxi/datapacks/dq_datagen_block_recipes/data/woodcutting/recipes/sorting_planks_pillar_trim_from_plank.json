@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "twilightforest:sorting_planks"
+		"item": "twilightforest:sorting_planks"
 	},
 	"result": "everycomp:hc/twilightforest/sorting_pillar_trim"
 }

@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "deep_aether:roseroot_planks"
+		"item": "deep_aether:roseroot_planks"
 	},
 	"result": "deep_aether:roseroot_door"
 }

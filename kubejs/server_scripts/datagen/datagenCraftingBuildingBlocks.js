@@ -54,15 +54,14 @@ ServerEvents.recipes(event => {
             return;
 
         if (IWCrackedBlocks.includes(originalBlock))
-            originalBlock = originalBlock.replace("immersive_weathering","minecraft")
+            originalBlock = originalBlock.replace("immersive_weathering", "minecraft")
 
-        if (itemName.includes("left") || itemName.includes("right"))
-        {
-            originalBlock = originalBlock.replace("_right","")
-            originalBlock = originalBlock.replace("_left","")
-            originalBlock = originalBlock.replace("nagastone","etched_nagastone")
+        if (itemName.includes("left") || itemName.includes("right")) {
+            originalBlock = originalBlock.replace("_right", "")
+            originalBlock = originalBlock.replace("_left", "")
+            originalBlock = originalBlock.replace("nagastone", "etched_nagastone")
         }
-            
+
 
         if (!ModsThatNameBricksWeirdly.includes(mod_id))
             originalBlock = originalBlock.replace("brick", "bricks")
@@ -70,14 +69,14 @@ ServerEvents.recipes(event => {
         if (!ModsThatNameTilesWeirdly.includes(mod_id))
             originalBlock = originalBlock.replace("tile", "tiles")
 
-        if (originalBlock=="deep_aether:mossy_holystone_brick")
-            originalBlock = originalBlock+"s" // I hate you deep aether
+        if (originalBlock == "deep_aether:mossy_holystone_brick")
+            originalBlock = originalBlock + "s" // I hate you deep aether
 
         if (NeedsBlockAddition.includes(originalBlock))
-            originalBlock = originalBlock+"_block"
+            originalBlock = originalBlock + "_block"
 
         if (NeedsStoneAddition.includes(originalBlock))
-            originalBlock = originalBlock+"_stone"
+            originalBlock = originalBlock + "_stone"
 
         if (originalBlock == "quark:calcite" || originalBlock == "quark:dripstone_block" || originalBlock == "quark:tuff")
             originalBlock = originalBlock.replace("quark", "minecraft")
@@ -87,18 +86,17 @@ ServerEvents.recipes(event => {
 
         if (itemName == "corporea_stairs")
             originalBlock = "botania:corporea_block"
-        
+
         if (itemName == "charred_stairs")
             originalBlock = "immersive_weathering:charred_planks"
 
         if (itemName == "bold_castle_brick_stairs")
             originalBlock = "twilightforest:bold_castle_brick_tile"
-        
-        if (itemName == "encased_castle_brick_stairs")
-            originalBlock = "twilightforest:encased_castle_brick_tile" 
 
-        if(itemName.includes("right"))
-        {
+        if (itemName == "encased_castle_brick_stairs")
+            originalBlock = "twilightforest:encased_castle_brick_tile"
+
+        if (itemName.includes("right")) {
             JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}` + ".json", {
                 "type": "minecraft:crafting_shaped",
                 "pattern": [
@@ -117,8 +115,7 @@ ServerEvents.recipes(event => {
             }
             )
         }
-        else
-        {
+        else {
             JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}` + ".json", {
                 "type": "minecraft:crafting_shaped",
                 "pattern": [
@@ -164,13 +161,13 @@ ServerEvents.recipes(event => {
             return;
 
         if (IWCrackedBlocks.includes(originalBlock))
-            originalBlock = originalBlock.replace("immersive_weathering","minecraft")
+            originalBlock = originalBlock.replace("immersive_weathering", "minecraft")
 
         if (NeedsBlockAddition.includes(originalBlock))
-            originalBlock = originalBlock+"_block"
+            originalBlock = originalBlock + "_block"
 
         if (NeedsStoneAddition.includes(originalBlock))
-            originalBlock = originalBlock+"_stone"
+            originalBlock = originalBlock + "_stone"
 
         if (originalBlock == "quark:calcite" || originalBlock == "quark:dripstone_block" || originalBlock == "quark:tuff")
             originalBlock = originalBlock.replace("quark", "minecraft")
@@ -178,8 +175,8 @@ ServerEvents.recipes(event => {
         if (!ModsThatNameBricksWeirdly.includes(mod_id))
             originalBlock = originalBlock.replace("brick", "bricks")
 
-        if (originalBlock=="deep_aether:mossy_holystone_brick")
-            originalBlock = originalBlock+"s" // I hate you deep aether
+        if (originalBlock == "deep_aether:mossy_holystone_brick")
+            originalBlock = originalBlock + "s" // I hate you deep aether
 
         if (!ModsThatNameTilesWeirdly.includes(mod_id))
             originalBlock = originalBlock.replace("tile", "tiles")
@@ -220,7 +217,13 @@ ServerEvents.recipes(event => {
         if (mod_id == "everycomp")
             return;
 
-        if (mod_id == "botania")
+        if (itemName.startsWith("mossy"))
+            return;
+
+        if (itemName.startsWith("framed"))
+            return;
+
+        if (itemName.startsWith("pattern"))
             return;
 
         if (itemName.startsWith("vertical"))
@@ -231,7 +234,7 @@ ServerEvents.recipes(event => {
 
         if (itemName.includes("towerwood"))
             return;
-        if (mod_id == "quark") {
+        if (mod_id == "quark" || mod_id == "botania") {
             JsonIO.write(`config/paxi/datapacks/dq_datagen_block_recipes/data/${mod_id}/recipes/${itemName}`.replace("planks", "slab") + ".json", {
                 "type": "minecraft:crafting_shaped",
                 "pattern": [

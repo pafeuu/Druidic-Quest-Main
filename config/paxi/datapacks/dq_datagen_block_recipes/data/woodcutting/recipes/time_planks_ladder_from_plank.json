@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "twilightforest:time_logs"
+		"item": "twilightforest:time_planks"
 	},
 	"result": "everycomp:q/twilightforest/time_ladder"
 }

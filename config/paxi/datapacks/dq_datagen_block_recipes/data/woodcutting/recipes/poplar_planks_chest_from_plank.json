@@ -3,7 +3,7 @@
 	"count": 2,
 	"ingredient_count": 15,
 	"ingredient": {
-		"tag": "minecraft:poplar_planks"
+		"item": "minecraft:poplar_planks"
 	},
 	"result": "everycomp:q/minecraft/poplar_chest"
 }

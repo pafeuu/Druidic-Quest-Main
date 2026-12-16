@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 3,
+	"ingredient": {
+		"item": "botania:livingwood_planks"
+	},
+	"result": "botania:livingwood_fence_gate"
+}

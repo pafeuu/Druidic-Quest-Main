@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "quark:ancient_planks"
+		"item": "quark:ancient_planks"
 	},
 	"result": "everycomp:hc/quark/ancient_corner_trim"
 }

@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "twilightforest:twilight_oak_logs"
+	},
+	"result": "everycomp:q/twilightforest/twilight_oak_vertical_slab"
+}

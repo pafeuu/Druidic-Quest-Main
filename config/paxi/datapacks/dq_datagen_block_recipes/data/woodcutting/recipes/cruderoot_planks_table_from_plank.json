@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"item": "deep_aether:cruderoot_planks"
+	},
+	"result": "everycomp:hc/deep_aether/cruderoot_table"
+}

@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "minecraft:bamboo_planks"
+		"item": "minecraft:bamboo_planks"
 	},
 	"result": "handcrafted:bamboo_chair"
 }

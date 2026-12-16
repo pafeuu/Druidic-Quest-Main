@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "twilightforest:mining_planks"
+		"item": "twilightforest:mining_planks"
 	},
 	"result": "twilightforest:mining_slab"
 }

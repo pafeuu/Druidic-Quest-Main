@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "mynethersdelight:powdery_logs"
+		"item": "mynethersdelight:powdery_planks"
 	},
 	"result": "everycomp:q/mynethersdelight/powdery_ladder"
 }

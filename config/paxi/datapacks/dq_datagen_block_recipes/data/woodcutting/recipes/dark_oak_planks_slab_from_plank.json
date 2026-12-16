@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "minecraft:dark_oak_planks"
+		"item": "minecraft:dark_oak_planks"
 	},
 	"result": "minecraft:dark_oak_slab"
 }

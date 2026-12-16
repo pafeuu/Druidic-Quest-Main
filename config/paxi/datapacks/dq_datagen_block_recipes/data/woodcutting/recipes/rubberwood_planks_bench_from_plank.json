@@ -3,7 +3,7 @@
 	"count": 1,
 	"ingredient_count": 3,
 	"ingredient": {
-		"tag": "thermal:rubberwood_planks"
+		"item": "thermal:rubberwood_planks"
 	},
 	"result": "everycomp:hc/thermal/rubberwood_bench"
 }

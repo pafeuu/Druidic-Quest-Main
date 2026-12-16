@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:redwood_logs"
+		"item": "natures_spirit:redwood_planks"
 	},
 	"result": "everycomp:q/natures_spirit/redwood_ladder"
 }

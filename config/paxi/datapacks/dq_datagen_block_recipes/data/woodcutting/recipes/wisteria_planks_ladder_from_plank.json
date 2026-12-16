@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:wisteria_logs"
+		"item": "natures_spirit:wisteria_planks"
 	},
 	"result": "everycomp:q/natures_spirit/wisteria_ladder"
 }

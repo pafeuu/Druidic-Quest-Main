@@ -3,7 +3,7 @@
 	"count": 4,
 	"ingredient_count": 3,
 	"ingredient": {
-		"tag": "minecraft:poplar_planks"
+		"item": "minecraft:poplar_planks"
 	},
 	"result": "supplementaries:minecraft/sign_post_poplar"
 }

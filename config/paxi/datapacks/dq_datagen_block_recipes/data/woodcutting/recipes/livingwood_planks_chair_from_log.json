@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 3,
+	"ingredient": {
+		"tag": "botania:livingwood_logs"
+	},
+	"result": "everycomp:hc/botania/livingwood_chair"
+}

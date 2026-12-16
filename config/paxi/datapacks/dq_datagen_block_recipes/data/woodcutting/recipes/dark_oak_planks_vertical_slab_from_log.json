@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "minecraft:dark_oak_logs"
+	},
+	"result": "quark:dark_oak_vertical_slab"
+}

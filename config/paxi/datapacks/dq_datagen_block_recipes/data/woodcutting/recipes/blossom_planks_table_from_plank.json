@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 3,
+	"ingredient": {
+		"item": "quark:blossom_planks"
+	},
+	"result": "everycomp:hc/quark/blossom_table"
+}

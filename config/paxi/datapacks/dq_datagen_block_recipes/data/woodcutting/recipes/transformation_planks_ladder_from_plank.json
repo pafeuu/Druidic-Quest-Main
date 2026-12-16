@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "twilightforest:transformation_logs"
+		"item": "twilightforest:transformation_planks"
 	},
 	"result": "everycomp:q/twilightforest/transformation_ladder"
 }

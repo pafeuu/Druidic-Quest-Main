@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "ancient_aether:sakura_logs"
+		"item": "ancient_aether:sakura_planks"
 	},
 	"result": "everycomp:q/ancient_aether/sakura_ladder"
 }

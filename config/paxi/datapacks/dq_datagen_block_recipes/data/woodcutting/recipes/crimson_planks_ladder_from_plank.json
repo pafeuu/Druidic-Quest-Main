@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "minecraft:crimson_logs"
+		"item": "minecraft:crimson_planks"
 	},
 	"result": "quark:crimson_ladder"
 }

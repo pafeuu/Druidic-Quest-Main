@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "natures_spirit:larch_planks"
+		"item": "natures_spirit:larch_planks"
 	},
 	"result": "everycomp:hc/natures_spirit/larch_chair"
 }

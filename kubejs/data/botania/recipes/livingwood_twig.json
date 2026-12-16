@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "tag": "botania:livingwood_planks"
+    }
+  },
+  "result": {
+    "item": "botania:livingwood_twig",
+    "count": 4
+  }
+}

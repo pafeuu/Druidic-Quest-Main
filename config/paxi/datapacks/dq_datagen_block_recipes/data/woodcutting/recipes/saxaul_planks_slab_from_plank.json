@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "natures_spirit:saxaul_planks"
+		"item": "natures_spirit:saxaul_planks"
 	},
 	"result": "natures_spirit:saxaul_slab"
 }

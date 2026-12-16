@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "twilightforest:dark_logs"
+		"item": "twilightforest:dark_planks"
 	},
 	"result": "everycomp:q/twilightforest/dark_ladder"
 }

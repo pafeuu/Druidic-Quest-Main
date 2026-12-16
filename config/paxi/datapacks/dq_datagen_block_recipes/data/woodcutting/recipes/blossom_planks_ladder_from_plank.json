@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "quark:blossom_logs"
+		"item": "quark:blossom_planks"
 	},
 	"result": "quark:blossom_ladder"
 }

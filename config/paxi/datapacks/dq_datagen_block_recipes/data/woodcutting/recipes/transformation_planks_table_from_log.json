@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient_count": 1,
+	"ingredient": {
+		"tag": "twilightforest:transformation_logs"
+	},
+	"result": "everycomp:hc/twilightforest/transformation_table"
+}

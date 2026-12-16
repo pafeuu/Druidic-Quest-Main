@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 2,
+	"ingredient": {
+		"item": "ars_nouveau:archwood_planks"
+	},
+	"result": "everycomp:q/ars_nouveau/archwood_vertical_slab"
+}

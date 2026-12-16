@@ -1,0 +1,8 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 6,
+	"ingredient": {
+		"tag": "natures_spirit:willow_logs"
+	},
+	"result": "everycomp:q/natures_spirit/willow_vertical_slab"
+}

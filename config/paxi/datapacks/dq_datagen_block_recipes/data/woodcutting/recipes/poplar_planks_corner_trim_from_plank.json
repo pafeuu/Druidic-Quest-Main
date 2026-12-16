@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "minecraft:poplar_planks"
+		"item": "minecraft:poplar_planks"
 	},
 	"result": "everycomp:hc/minecraft/poplar_corner_trim"
 }

@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"##"
+	],
+	"key": {
+		"#": {
+			"item": "botania:livingwood_planks"
+		}
+	},
+	"result": {
+		"item": "botania:livingwood_planks_slab",
+		"count": 4
+	}
+}

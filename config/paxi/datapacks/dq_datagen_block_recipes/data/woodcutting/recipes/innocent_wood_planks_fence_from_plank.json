@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "wizards_reborn:innocent_wood_planks"
+		"item": "wizards_reborn:innocent_wood_planks"
 	},
 	"result": "wizards_reborn:innocent_wood_fence"
 }

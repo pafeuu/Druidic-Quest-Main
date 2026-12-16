@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 5,
 	"ingredient": {
-		"tag": "natures_spirit:saxaul_logs"
+		"item": "natures_spirit:saxaul_planks"
 	},
 	"result": "everycomp:q/natures_spirit/saxaul_ladder"
 }

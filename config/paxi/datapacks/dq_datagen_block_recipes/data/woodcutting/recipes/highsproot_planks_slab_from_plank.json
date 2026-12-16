@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 2,
 	"ingredient": {
-		"tag": "ancient_aether:highsproot_planks"
+		"item": "ancient_aether:highsproot_planks"
 	},
 	"result": "ancient_aether:highsproot_slab"
 }

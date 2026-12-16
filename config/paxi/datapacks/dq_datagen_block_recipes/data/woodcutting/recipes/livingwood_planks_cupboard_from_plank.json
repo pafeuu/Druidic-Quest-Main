@@ -1,0 +1,9 @@
+{
+	"type": "sawmill:woodcutting",
+	"count": 1,
+	"ingredient_count": 5,
+	"ingredient": {
+		"item": "botania:livingwood_planks"
+	},
+	"result": "everycomp:hc/botania/livingwood_cupboard"
+}

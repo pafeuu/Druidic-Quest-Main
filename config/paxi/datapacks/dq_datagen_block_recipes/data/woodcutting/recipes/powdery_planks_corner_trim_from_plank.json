@@ -2,7 +2,7 @@
 	"type": "sawmill:woodcutting",
 	"count": 1,
 	"ingredient": {
-		"tag": "mynethersdelight:powdery_planks"
+		"item": "mynethersdelight:powdery_planks"
 	},
 	"result": "everycomp:hc/mynethersdelight/powdery_corner_trim"
 }
