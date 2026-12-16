@@ -1,10 +1,11 @@
 {
     "name": "Druidic Quest Expert",
-    "version": "6.2.0",
+    "version": "6.2.2",
     "overrides": [
         "config",
         "kubejs",
         "!kubejs/probe",
+        "!kubejs/server_scripts/datagen",
         "ldlib",
         "defaultconfigs",
         "globalresources",
