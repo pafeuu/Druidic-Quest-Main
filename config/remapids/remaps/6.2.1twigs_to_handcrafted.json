@@ -1,0 +1,10 @@
+{
+    "remaps": [
+        {
+            "source": "twigs:*_table",
+            "target": "handcrafted:*_table",
+            "types": ["item","block"]
+        }
+    
+    ]
+}
