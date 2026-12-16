@@ -1,0 +1,16 @@
+{
+  "layout": "map",
+  "lines": {
+    "default": {
+      "color": { "locked": "#80555555", "active": "#ffaa00", "complete": "#55ff55" },
+      "width": 2
+    },
+    "conveyor": {
+      "texture": "mypack:textures/lines/conveyor.png",
+      "width": 8,
+      "speed": 16,
+      "arrows": "end",
+      "direction": "forward"
+    }
+  }
+}
