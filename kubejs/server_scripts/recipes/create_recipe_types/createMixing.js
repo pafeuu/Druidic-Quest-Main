@@ -22,8 +22,8 @@ ServerEvents.recipes(event => {
 
     mixing(Fluid.of("kubejs:pizza_sauce", 250), [
         "16x #forge:crops/tomato",
-        "16x sugar",
-        "16x #forge:crops/onion",
+        "12x sugar",
+        "12x #forge:crops/onion",
         "8x vintagedelight:salt_dust"
     ]).heated()
 })
