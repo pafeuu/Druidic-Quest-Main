@@ -801,7 +801,7 @@ ServerEvents.recipes(event => {
 	).id("vintagedelight:evaporator")
 
 	event.shapeless("craftingstation:crafting_station_slab", "craftingstation:crafting_station").id("craftingstation:crafting_station_slab")
-	event.shapeless("6x wizards_reborn:flower_fertilizer", ["4x thermal:compost", "5x wizards_reborn:petals"]).id("wizards_reborn:shapeless/flower_fertilizer")
+	event.shapeless("6x wizards_reborn:flower_fertilizer", ["4x thermal:compost", "5x #minecraft:small_flowers"]).id("wizards_reborn:shapeless/flower_fertilizer")
 
 	event.shaped("3x create:shaft",
 		[
