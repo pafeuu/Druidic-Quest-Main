@@ -8,5 +8,6 @@
 	"drawShadow": true,
 	"nameAliases": {
 		"Satchel": "disabled!"
-	}
+	},
+	"detectNameAliases": true
 }
