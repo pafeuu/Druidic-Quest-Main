@@ -703,6 +703,202 @@
     "everycomp:hc/wizards_reborn/innocent_wood_shelf": {
       "key": "block.everycomp.hc.wizards_reborn.innocent_wood_shelf",
       "name": "Big Innocent Wood Shelf"
+    },
+    "minecraft:wooden_axe": {
+      "key": "item.minecraft.wooden_axe",
+      "name": "Flint Axe"
+    },
+    "minecraft:wooden_hoe": {
+      "key": "item.minecraft.wooden_hoe",
+      "name": "Flint Hoe"
+    },
+    "minecraft:wooden_pickaxe": {
+      "key": "item.minecraft.wooden_pickaxe",
+      "name": "Flint Pickaxe"
+    },
+    "minecraft:wooden_shovel": {
+      "key": "item.minecraft.wooden_shovel",
+      "name": "Flint Shovel"
+    },
+    "minecraft:wooden_sword": {
+      "key": "item.minecraft.wooden_sword",
+      "name": "Flint Sword"
+    },
+    "naturesaura:grated_chute": {
+      "key": "block.naturesaura.grated_chute",
+      "name": "Filtered Hopper"
+    },
+    "thermal:ruby_block": {
+      "key": "block.thermal.ruby_block",
+      "name": "Block of Infused Ruby"
+    },
+    "thermal:ruby": {
+      "key": "item.thermal.ruby",
+      "name": "Infused Ruby"
+    },
+    "thermal:sapphire": {
+      "key": "item.thermal.sapphire",
+      "name": "Infused Sapphire"
+    },
+    "thermal:sapphire_block": {
+      "key": "block.thermal.sapphire_block",
+      "name": "Block of Infused Sapphire"
+    },
+    "sophisticatedstorage:basic_to_diamond_tier_upgrade": {
+      "key": "item.sophisticatedstorage.basic_to_diamond_tier_upgrade",
+      "name": "Basic to Gravitite Tier Upgrade"
+    },
+    "sophisticatedbackpacks:diamond_backpack": {
+      "key": "item.sophisticatedbackpacks.diamond_backpack",
+      "name": "Gravitite Backpack"
+    },
+    "sophisticatedstorage:copper_to_diamond_tier_upgrade": {
+      "key": "item.sophisticatedstorage.copper_to_diamond_tier_upgrade",
+      "name": "Copper to Gravitite Tier Upgrade"
+    },
+    "sophisticatedstorage:diamond_barrel": {
+      "key": "block.sophisticatedstorage.diamond_barrel",
+      "name": "Gravitite Barrel"
+    },
+    "sophisticatedstorage:diamond_chest": {
+      "key": "block.sophisticatedstorage.diamond_chest",
+      "name": "Gravitite Chest"
+    },
+    "sophisticatedstorage:diamond_shulker_box": {
+      "key": "block.sophisticatedstorage.diamond_shulker_box",
+      "name": "Gravitite Shulker Box"
+    },
+    "sophisticatedstorage:diamond_tank": {
+      "key": "block.sophisticatedstorage.diamond_tank",
+      "name": "Gravitite Tank"
+    },
+    "sophisticatedstorage:diamond_to_netherite_tier_upgrade": {
+      "key": "item.sophisticatedstorage.diamond_to_netherite_tier_upgrade",
+      "name": "Gravitite to Steel Tier Upgrade"
+    },
+    "sophisticatedstorage:iron_to_diamond_tier_upgrade": {
+      "key": "item.sophisticatedstorage.iron_to_diamond_tier_upgrade",
+      "name": "Iron to Gravitite Tier Upgrade"
+    },
+    "sophisticatedstorage:gold_to_diamond_tier_upgrade": {
+      "key": "item.sophisticatedstorage.gold_to_diamond_tier_upgrade",
+      "name": "Tainted Gold to Gravitite Tier Upgrade"
+    },
+    "sophisticatedstorage:limited_diamond_barrel_1": {
+      "key": "block.sophisticatedstorage.limited_diamond_barrel_1",
+      "name": "Limited Gravitite Barrel I"
+    },
+    "sophisticatedstorage:limited_diamond_barrel_2": {
+      "key": "block.sophisticatedstorage.limited_diamond_barrel_2",
+      "name": "Limited Gravitite Barrel II"
+    },
+    "sophisticatedstorage:limited_diamond_barrel_3": {
+      "key": "block.sophisticatedstorage.limited_diamond_barrel_3",
+      "name": "Limited Gravitite Barrel III"
+    },
+    "sophisticatedstorage:limited_diamond_barrel_4": {
+      "key": "block.sophisticatedstorage.limited_diamond_barrel_4",
+      "name": "Limited Gravitite Barrel IV"
+    },
+    "sophisticatedbackpacks:netherite_backpack": {
+      "key": "item.sophisticatedbackpacks.netherite_backpack",
+      "name": "Steel Backpack"
+    },
+    "sophisticatedstorage:basic_to_netherite_tier_upgrade": {
+      "key": "item.sophisticatedstorage.basic_to_netherite_tier_upgrade",
+      "name": "Basic to Steel Tier Upgrade"
+    },
+    "sophisticatedstorage:copper_to_netherite_tier_upgrade": {
+      "key": "item.sophisticatedstorage.copper_to_netherite_tier_upgrade",
+      "name": "Copper to Steel Tier Upgrade"
+    },
+    "sophisticatedstorage:gold_to_netherite_tier_upgrade": {
+      "key": "item.sophisticatedstorage.gold_to_netherite_tier_upgrade",
+      "name": "Tainted Gold to Steel Tier Upgrade"
+    },
+    "sophisticatedstorage:iron_to_netherite_tier_upgrade": {
+      "key": "item.sophisticatedstorage.iron_to_netherite_tier_upgrade",
+      "name": "Iron to Steel Tier Upgrade"
+    },
+    "sophisticatedstorage:limited_netherite_barrel_1": {
+      "key": "block.sophisticatedstorage.limited_netherite_barrel_1",
+      "name": "Limited Steel Barrel I"
+    },
+    "sophisticatedstorage:limited_netherite_barrel_2": {
+      "key": "block.sophisticatedstorage.limited_netherite_barrel_2",
+      "name": "Limited Steel Barrel II"
+    },
+    "sophisticatedstorage:limited_netherite_barrel_3": {
+      "key": "block.sophisticatedstorage.limited_netherite_barrel_3",
+      "name": "Limited Steel Barrel III"
+    },
+    "sophisticatedstorage:limited_netherite_barrel_4": {
+      "key": "block.sophisticatedstorage.limited_netherite_barrel_4",
+      "name": "Limited Steel Barrel IV"
+    },
+    "sophisticatedstorage:netherite_barrel": {
+      "key": "block.sophisticatedstorage.netherite_barrel",
+      "name": "Steel Barrel"
+    },
+    "sophisticatedstorage:netherite_chest": {
+      "key": "block.sophisticatedstorage.netherite_chest",
+      "name": "Steel Chest"
+    },
+    "sophisticatedstorage:netherite_shulker_box": {
+      "key": "block.sophisticatedstorage.netherite_shulker_box",
+      "name": "Steel Shulker Box"
+    },
+    "sophisticatedstorage:netherite_tank": {
+      "key": "block.sophisticatedstorage.netherite_tank",
+      "name": "Steel Tank"
+    },
+    "sophisticatedbackpacks:gold_backpack": {
+      "key": "item.sophisticatedbackpacks.gold_backpack",
+      "name": "Tainted Gold Backpack"
+    },
+    "sophisticatedstorage:basic_to_gold_tier_upgrade": {
+      "key": "item.sophisticatedstorage.basic_to_gold_tier_upgrade",
+      "name": "Basic to Tainted Gold Tier Upgrade"
+    },
+    "sophisticatedstorage:copper_to_gold_tier_upgrade": {
+      "key": "item.sophisticatedstorage.copper_to_gold_tier_upgrade",
+      "name": "Copper to Tainted Gold Tier Upgrade"
+    },
+    "sophisticatedstorage:gold_barrel": {
+      "key": "block.sophisticatedstorage.gold_barrel",
+      "name": "Tainted Gold Barrel"
+    },
+    "sophisticatedstorage:gold_chest": {
+      "key": "block.sophisticatedstorage.gold_chest",
+      "name": "Tainted Gold Chest"
+    },
+    "sophisticatedstorage:gold_shulker_box": {
+      "key": "block.sophisticatedstorage.gold_shulker_box",
+      "name": "Tainted Gold Shulker Box"
+    },
+    "sophisticatedstorage:gold_tank": {
+      "key": "block.sophisticatedstorage.gold_tank",
+      "name": "Tainted Gold Tank"
+    },
+    "sophisticatedstorage:iron_to_gold_tier_upgrade": {
+      "key": "item.sophisticatedstorage.iron_to_gold_tier_upgrade",
+      "name": "Iron to Tainted Gold Tier Upgrade"
+    },
+    "sophisticatedstorage:limited_gold_barrel_1": {
+      "key": "block.sophisticatedstorage.limited_gold_barrel_1",
+      "name": "Limited Tainted Gold Barrel I"
+    },
+    "sophisticatedstorage:limited_gold_barrel_2": {
+      "key": "block.sophisticatedstorage.limited_gold_barrel_2",
+      "name": "Limited Tainted Gold Barrel II"
+    },
+    "sophisticatedstorage:limited_gold_barrel_3": {
+      "key": "block.sophisticatedstorage.limited_gold_barrel_3",
+      "name": "Limited Tainted Gold Barrel III"
+    },
+    "sophisticatedstorage:limited_gold_barrel_4": {
+      "key": "block.sophisticatedstorage.limited_gold_barrel_4",
+      "name": "Limited Tainted Gold Barrel IV"
     }
   }
 }
