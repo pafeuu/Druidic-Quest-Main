@@ -556,6 +556,17 @@ ServerEvents.recipes(event => {
 	)
 	///=============================================================== Tier 0 Tools ==========================================================
 
+	event.shaped("minecraft:bundle",
+		[
+			"S",
+			"L"
+		],
+		{
+			S: "string",
+			L: ["leather","minecraft:rabbit_hide","alexsmobs:bison_fur"]
+		}
+	)
+
 	event.shaped("botania:sextant",
 		[
 			" SP",
