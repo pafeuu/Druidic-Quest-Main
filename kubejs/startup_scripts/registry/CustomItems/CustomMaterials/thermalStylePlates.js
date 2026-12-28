@@ -18,7 +18,6 @@ StartupEvents.registry('item', item => {
     plate("arcanum_alloy",2)
     plate("infused_iron",2)
     plate("tainted_gold",2)
-    plate("uranium",2)
     plate("fiery",2)
     plate("storm",3)
     plate("gravitite",3)

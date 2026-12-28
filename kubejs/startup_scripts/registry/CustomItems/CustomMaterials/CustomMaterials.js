@@ -9,7 +9,6 @@ StartupEvents.registry('item', item => {
   item.create('infused_iron_gear').tag('forge:gears/infused_iron').tag('forge:gears').tag("dq:tier2/component")
   item.create('tainted_gold_gear').tag('forge:gears/tainted_gold').tag('forge:gears').tag("dq:tier2/component")
   item.create('ironwood_gear').tag('forge:gears/ironwood').tag('forge:gears').tag("dq:tier2/component")  
-  item.create('uranium_gear').tag('forge:gears/uranium').tag('forge:gears').tag("dq:tier2/component")
 
   item.create('andesite_gear').tag('forge:gears/andesite').tag('forge:gears').tag("dq:tier3/component")
   item.create('brass_gear').tag('forge:gears/brass').tag('forge:gears').tag("dq:tier3/component")
@@ -54,7 +53,6 @@ StartupEvents.registry('item', item => {
   registerRod("arcanum_alloy",2)
   registerRod("infused_iron",2)
   registerRod("tainted_gold",2)
-  registerRod("uranium",2)
 
  
   registerRod("netherite",3)
