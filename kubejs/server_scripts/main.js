@@ -1141,13 +1141,13 @@ ServerEvents.recipes(event => {
 			" P "
 		],
 		{
-			P: "wizards_reborn:arcane_wood_planks",
+			P: "#botania:livingwood_planks",
 			F: "create:filter"
 		}
 	).id("naturesaura:grated_chute")
 
 	event.shapeless("naturesaura:grated_chute", [
-		"wizards_reborn:arcane_wood_planks",
+		"#botania:livingwood_planks",
 		"woodenhopper:wooden_hopper",
 		"create:filter"])
 
@@ -2338,7 +2338,7 @@ ServerEvents.recipes(event => {
 			' P '
 		],
 		{
-			P: 'botania:livingwood_planks',
+			P: "#wizards_reborn:arcane_wood_planks",
 			T: 'druidic_quest_core:livingwood_gear'
 		}
 	)
