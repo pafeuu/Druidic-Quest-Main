@@ -23,6 +23,12 @@ ServerEvents.tags("item", (event) => {
   
   event.add("naturesaura_plus:oven_hammer", "druidic_quest_core:arcanist_hammer")
   event.remove("quark:stone_tool_materials", "flint")
+  event.add("forge:tools/flint","farmersdelight:flint_knife")
+  event.add("forge:tools/iron","farmersdelight:iron_knife")
+  event.add("forge:tools/gold","farmersdelight:golden_knife")
+  event.add("forge:tools/diamond","farmersdelight:diamond_knife")
+  event.add("forge:tools/netherite","farmersdelight:netherite_knife")
+  event.add("forge:tools/arcane_gold","wizards_reborn:arcane_gold_knife")
 
   event.add("forge:stripped_logs", [
     'aether:stripped_skyroot_log',
